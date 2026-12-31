@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.vite/
+coverage/
+*.pdf
+!public/downloads/Livro-de-Canto-da-IECLB-com-indice.pdf
+.DS_Store
+*.log
+.env
+.env.*
+__pycache__/
+*.pyc

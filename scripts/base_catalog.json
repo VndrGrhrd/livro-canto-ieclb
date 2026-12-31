@@ -1,0 +1,5138 @@
+[
+  {
+    "orig_page": 3,
+    "raw_num": 1,
+    "name": "Saudação apostólica",
+    "raw_title": "LCI 1 Saudação apostólica",
+    "lci_num": 1,
+    "version": null
+  },
+  {
+    "orig_page": 4,
+    "raw_num": 2,
+    "name": "Bênção",
+    "raw_title": "LCI 2 Bênção",
+    "lci_num": 2,
+    "version": null
+  },
+  {
+    "orig_page": 5,
+    "raw_num": 3,
+    "name": "Deus Trino",
+    "raw_title": "LCI 3 Deus Trino",
+    "lci_num": 3,
+    "version": null
+  },
+  {
+    "orig_page": 6,
+    "raw_num": 4,
+    "name": "Onde reina amor",
+    "raw_title": "LCI 4 Onde reina amor",
+    "lci_num": 4,
+    "version": null
+  },
+  {
+    "orig_page": 7,
+    "raw_num": 5,
+    "name": "Aqui chegando, Senhor",
+    "raw_title": "LCI 5 Aqui chegando, Senhor",
+    "lci_num": 5,
+    "version": null
+  },
+  {
+    "orig_page": 8,
+    "raw_num": 6,
+    "name": "Aqui você tem lugar",
+    "raw_title": "LCI 6 Aqui você tem lugar",
+    "lci_num": 6,
+    "version": null
+  },
+  {
+    "orig_page": 9,
+    "raw_num": 7,
+    "name": "Bom é estarmos unidos",
+    "raw_title": "LCI 7 Bom é estarmos unidos",
+    "lci_num": 7,
+    "version": null
+  },
+  {
+    "orig_page": 10,
+    "raw_num": 8,
+    "name": "Canção da chegada",
+    "raw_title": "LCI 8 Canção da chegada",
+    "lci_num": 8,
+    "version": null
+  },
+  {
+    "orig_page": 11,
+    "raw_num": 9,
+    "name": "Esta é tua casa",
+    "raw_title": "LCI 9 Esta é tua casa",
+    "lci_num": 9,
+    "version": null
+  },
+  {
+    "orig_page": 12,
+    "raw_num": 10,
+    "name": "Esta é hora abençoada",
+    "raw_title": "LCI 10 Esta é hora abençoada",
+    "lci_num": 10,
+    "version": null
+  },
+  {
+    "orig_page": 13,
+    "raw_num": 11,
+    "name": "Chegou o dia do Senhor",
+    "raw_title": "LCI 11 Chegou o dia do Senhor",
+    "lci_num": 11,
+    "version": null
+  },
+  {
+    "orig_page": 14,
+    "raw_num": 12,
+    "name": "Ó, vem a nós, Senhor Jesus",
+    "raw_title": "LCI 12 Ó, vem a nós, Senhor Jesus",
+    "lci_num": 12,
+    "version": null
+  },
+  {
+    "orig_page": 15,
+    "raw_num": 13,
+    "name": "Corações em fé unidos",
+    "raw_title": "LCI 13 Corações em fé unidos",
+    "lci_num": 13,
+    "version": null
+  },
+  {
+    "orig_page": 16,
+    "raw_num": 14,
+    "name": "Desus está presente",
+    "raw_title": "LCI 14 Desus está presente",
+    "lci_num": 14,
+    "version": null
+  },
+  {
+    "orig_page": 17,
+    "raw_num": 15,
+    "name": "Em tuas mãos",
+    "raw_title": "LCI 15 Em tuas mãos",
+    "lci_num": 15,
+    "version": null
+  },
+  {
+    "orig_page": 18,
+    "raw_num": 16,
+    "name": "Leite e mel",
+    "raw_title": "LCI 16 Leite e mel",
+    "lci_num": 16,
+    "version": null
+  },
+  {
+    "orig_page": 19,
+    "raw_num": 17,
+    "name": "Nós estamos hoje aqui",
+    "raw_title": "LCI 17 Nós estamos hoje aqui",
+    "lci_num": 17,
+    "version": null
+  },
+  {
+    "orig_page": 20,
+    "raw_num": 18,
+    "name": "O nosso encontro",
+    "raw_title": "LCI 18 O nosso encontro",
+    "lci_num": 18,
+    "version": null
+  },
+  {
+    "orig_page": 21,
+    "raw_num": 19,
+    "name": "Senhor, Pai de Jesus",
+    "raw_title": "LCI 19 Senhor, Pai de Jesus",
+    "lci_num": 19,
+    "version": null
+  },
+  {
+    "orig_page": 22,
+    "raw_num": 20,
+    "name": "Em tua presença",
+    "raw_title": "LCI 20 Em tua presença",
+    "lci_num": 20,
+    "version": null
+  },
+  {
+    "orig_page": 24,
+    "raw_num": 21,
+    "name": "Um grande anseio",
+    "raw_title": "LCI 21 Um grande anseio",
+    "lci_num": 21,
+    "version": null
+  },
+  {
+    "orig_page": 25,
+    "raw_num": 22,
+    "name": "Os teus servos reunidos",
+    "raw_title": "LCI 22 Os teus servos reunidos",
+    "lci_num": 22,
+    "version": null
+  },
+  {
+    "orig_page": 26,
+    "raw_num": 23,
+    "name": "Ó Cristo bendito",
+    "raw_title": "LCI 23 Ó Cristo bendito",
+    "lci_num": 23,
+    "version": null
+  },
+  {
+    "orig_page": 27,
+    "raw_num": 24,
+    "name": "Vinde abri-me a Porta Bela",
+    "raw_title": "LCI 24 Vinde abri-me a Porta Bela",
+    "lci_num": 24,
+    "version": null
+  },
+  {
+    "orig_page": 28,
+    "raw_num": 25,
+    "name": "Quando o povo se reúne",
+    "raw_title": "LCI 25 Quando o povo se reúne",
+    "lci_num": 25,
+    "version": null
+  },
+  {
+    "orig_page": 29,
+    "raw_num": 26,
+    "name": "Reunidos aqui",
+    "raw_title": "LCI 26 Reunidos aqui",
+    "lci_num": 26,
+    "version": null
+  },
+  {
+    "orig_page": 30,
+    "raw_num": 27,
+    "name": "Teu povo",
+    "raw_title": "LCI 27 Teu povo",
+    "lci_num": 27,
+    "version": null
+  },
+  {
+    "orig_page": 32,
+    "raw_num": 28,
+    "name": "Vinde todos os povos",
+    "raw_title": "LCI 28 Vinde todos os povos",
+    "lci_num": 28,
+    "version": null
+  },
+  {
+    "orig_page": 33,
+    "raw_num": 29,
+    "name": "Senhor, tu nos chamaste",
+    "raw_title": "LCI 29 Senhor, tu nos chamaste",
+    "lci_num": 29,
+    "version": null
+  },
+  {
+    "orig_page": 34,
+    "raw_num": 30,
+    "name": "Ó querido e bom Jesus",
+    "raw_title": "LCI 30 Ó querido e bom Jesus",
+    "lci_num": 30,
+    "version": null
+  },
+  {
+    "orig_page": 35,
+    "raw_num": 31,
+    "name": "Tem misericórdia de mim",
+    "raw_title": "LCI 31 Tem misericórdia de mim",
+    "lci_num": 31,
+    "version": null
+  },
+  {
+    "orig_page": 36,
+    "raw_num": 32,
+    "name": "Tem piedade de nós",
+    "raw_title": "LCI 32 Tem piedade de nós",
+    "lci_num": 32,
+    "version": null
+  },
+  {
+    "orig_page": 37,
+    "raw_num": 33,
+    "name": "Vaso novo",
+    "raw_title": "LCI 33 Vaso novo",
+    "lci_num": 33,
+    "version": null
+  },
+  {
+    "orig_page": 38,
+    "raw_num": 34,
+    "name": "Concede o teu perdão",
+    "raw_title": "LCI 34 Concede o teu perdão",
+    "lci_num": 34,
+    "version": null
+  },
+  {
+    "orig_page": 39,
+    "raw_num": 35,
+    "name": "Perdão, Senhor, perdão",
+    "raw_title": "LCI 35 Perdão, Senhor, perdão",
+    "lci_num": 35,
+    "version": null
+  },
+  {
+    "orig_page": 40,
+    "raw_num": 36,
+    "name": "Se sofrimento te causei, Senhor",
+    "raw_title": "LCI 36 Se sofrimento te causei, Senhor",
+    "lci_num": 36,
+    "version": null
+  },
+  {
+    "orig_page": 41,
+    "raw_num": 37,
+    "name": "Em tuas mãos me entrego",
+    "raw_title": "LCI 37 Em tuas mãos me entrego",
+    "lci_num": 37,
+    "version": null
+  },
+  {
+    "orig_page": 43,
+    "raw_num": 38,
+    "name": "Se na maior angústia",
+    "raw_title": "LCI 38 Se na maior angústia",
+    "lci_num": 38,
+    "version": null
+  },
+  {
+    "orig_page": 44,
+    "raw_num": 39,
+    "name": "Para onde hei de fugir",
+    "raw_title": "LCI 39 Para onde hei de fugir",
+    "lci_num": 39,
+    "version": null
+  },
+  {
+    "orig_page": 45,
+    "raw_num": 40,
+    "name": "Deus, dá-me um puro coração",
+    "raw_title": "LCI 40 Deus, dá-me um puro coração",
+    "lci_num": 40,
+    "version": null
+  },
+  {
+    "orig_page": 46,
+    "raw_num": 41,
+    "name": "Infinita graça",
+    "raw_title": "LCI 41 Infinita graça",
+    "lci_num": 41,
+    "version": null
+  },
+  {
+    "orig_page": 48,
+    "raw_num": 42,
+    "name": "Liberta-nos, fiel Senhor",
+    "raw_title": "LCI 42 Liberta-nos, fiel Senhor",
+    "lci_num": 42,
+    "version": null
+  },
+  {
+    "orig_page": 49,
+    "raw_num": 43,
+    "name": "Das profundezas clamo a ti",
+    "raw_title": "LCI 43 Das profundezas clamo a ti",
+    "lci_num": 43,
+    "version": null
+  },
+  {
+    "orig_page": 50,
+    "raw_num": 44,
+    "name": "Perante ti",
+    "raw_title": "LCI 44 Perante ti",
+    "lci_num": 44,
+    "version": null
+  },
+  {
+    "orig_page": 51,
+    "raw_num": 45,
+    "name": "A misericórdia do Senhor",
+    "raw_title": "LCI 45 A misericórdia do Senhor",
+    "lci_num": 45,
+    "version": null
+  },
+  {
+    "orig_page": 52,
+    "raw_num": 46,
+    "name": "Louvai a Deus de coração",
+    "raw_title": "LCI 46 Louvai a Deus de coração",
+    "lci_num": 46,
+    "version": null
+  },
+  {
+    "orig_page": 53,
+    "raw_num": 47,
+    "name": "Achei um firme ancoradouro",
+    "raw_title": "LCI 47 Achei um firme ancoradouro",
+    "lci_num": 47,
+    "version": null
+  },
+  {
+    "orig_page": 54,
+    "raw_num": 48,
+    "name": "A Graça eterna de Deus",
+    "raw_title": "LCI 48 A Graça eterna de Deus",
+    "lci_num": 48,
+    "version": null
+  },
+  {
+    "orig_page": 55,
+    "raw_num": 49,
+    "name": "Se confessarmos",
+    "raw_title": "LCI 49 Se confessarmos",
+    "lci_num": 49,
+    "version": null
+  },
+  {
+    "orig_page": 56,
+    "raw_num": 50,
+    "name": "Justiça e sangue de Jesus",
+    "raw_title": "LCI 50 Justiça e sangue de Jesus",
+    "lci_num": 50,
+    "version": null
+  },
+  {
+    "orig_page": 57,
+    "raw_num": 51,
+    "name": "Cristo acolhe o pecador",
+    "raw_title": "LCI 51 Cristo acolhe o pecador",
+    "lci_num": 51,
+    "version": null
+  },
+  {
+    "orig_page": 58,
+    "raw_num": 52,
+    "name": "Kyrie",
+    "raw_title": "LCI 52 Kyrie",
+    "lci_num": 52,
+    "version": null
+  },
+  {
+    "orig_page": 59,
+    "raw_num": 53,
+    "name": "Kyrie",
+    "raw_title": "LCI 53 Kyrie",
+    "lci_num": 53,
+    "version": null
+  },
+  {
+    "orig_page": 60,
+    "raw_num": 54,
+    "name": "Litania",
+    "raw_title": "LCI 54 Litania",
+    "lci_num": 54,
+    "version": null
+  },
+  {
+    "orig_page": 61,
+    "raw_num": 55,
+    "name": "Kyrie",
+    "raw_title": "LCI 55 Kyrie",
+    "lci_num": 55,
+    "version": null
+  },
+  {
+    "orig_page": 62,
+    "raw_num": 56,
+    "name": "Pelas dores deste mundo",
+    "raw_title": "LCI 56 Pelas dores deste mundo",
+    "lci_num": 56,
+    "version": null
+  },
+  {
+    "orig_page": 64,
+    "raw_num": 57,
+    "name": "Penitência",
+    "raw_title": "LCI 57 Penitência",
+    "lci_num": 57,
+    "version": null
+  },
+  {
+    "orig_page": 65,
+    "raw_num": 58,
+    "name": "Tem piedade, Senhor",
+    "raw_title": "LCI 58 Tem piedade, Senhor",
+    "lci_num": 58,
+    "version": null
+  },
+  {
+    "orig_page": 66,
+    "raw_num": 59,
+    "name": "Senhor, tem piedade de nós",
+    "raw_title": "LCI 59 Senhor, tem piedade de nós",
+    "lci_num": 59,
+    "version": null
+  },
+  {
+    "orig_page": 67,
+    "raw_num": 60,
+    "name": "Tem piedade, Senhor",
+    "raw_title": "LCI 60 Tem piedade, Senhor",
+    "lci_num": 60,
+    "version": null
+  },
+  {
+    "orig_page": 68,
+    "raw_num": 61,
+    "name": "Compadece-te de teu povo",
+    "raw_title": "LCI 61 Compadece-te de teu povo",
+    "lci_num": 61,
+    "version": null
+  },
+  {
+    "orig_page": 69,
+    "raw_num": 62,
+    "name": "Kyrie eleison",
+    "raw_title": "LCI 62 Kyrie eleison",
+    "lci_num": 62,
+    "version": null
+  },
+  {
+    "orig_page": 70,
+    "raw_num": 63,
+    "name": "Ouve, Senhor",
+    "raw_title": "LCI 63 Ouve, Senhor",
+    "lci_num": 63,
+    "version": null
+  },
+  {
+    "orig_page": 71,
+    "raw_num": 64,
+    "name": "Kyrie",
+    "raw_title": "LCI 64 Kyrie",
+    "lci_num": 64,
+    "version": null
+  },
+  {
+    "orig_page": 72,
+    "raw_num": 65,
+    "name": "Gloria in Excelsis",
+    "raw_title": "LCI 65 Gloria in Excelsis",
+    "lci_num": 65,
+    "version": null
+  },
+  {
+    "orig_page": 73,
+    "raw_num": 66,
+    "name": "Glória",
+    "raw_title": "LCI 66 Glória",
+    "lci_num": 66,
+    "version": null
+  },
+  {
+    "orig_page": 75,
+    "raw_num": 67,
+    "name": "Gloria in Excelsis",
+    "raw_title": "LCI 67 Gloria in Excelsis",
+    "lci_num": 67,
+    "version": null
+  },
+  {
+    "orig_page": 77,
+    "raw_num": 68,
+    "name": "Glória in Excelsis",
+    "raw_title": "LCI 68 Glória in Excelsis",
+    "lci_num": 68,
+    "version": null
+  },
+  {
+    "orig_page": 80,
+    "raw_num": 69,
+    "name": "Povos da terra",
+    "raw_title": "LCI 69 Povos da terra",
+    "lci_num": 69,
+    "version": null
+  },
+  {
+    "orig_page": 81,
+    "raw_num": 70,
+    "name": "Glória",
+    "raw_title": "LCI 70 Glória",
+    "lci_num": 70,
+    "version": null
+  },
+  {
+    "orig_page": 82,
+    "raw_num": 71,
+    "name": "Glória a Deus",
+    "raw_title": "LCI 71 Glória a Deus",
+    "lci_num": 71,
+    "version": null
+  },
+  {
+    "orig_page": 83,
+    "raw_num": 72,
+    "name": "Glória",
+    "raw_title": "LCI 72 Glória",
+    "lci_num": 72,
+    "version": null
+  },
+  {
+    "orig_page": 84,
+    "raw_num": 73,
+    "name": "Ontem, hoje e para sempre",
+    "raw_title": "LCI 73 Ontem, hoje e para sempre",
+    "lci_num": 73,
+    "version": null
+  },
+  {
+    "orig_page": 85,
+    "raw_num": 74,
+    "name": "Tua é a glória",
+    "raw_title": "LCI 74 Tua é a glória",
+    "lci_num": 74,
+    "version": null
+  },
+  {
+    "orig_page": 86,
+    "raw_num": 75,
+    "name": "Água cristalina",
+    "raw_title": "LCI 75 Água cristalina",
+    "lci_num": 75,
+    "version": null
+  },
+  {
+    "orig_page": 87,
+    "raw_num": 76,
+    "name": "Glória a ti, Senhor",
+    "raw_title": "LCI 76 Glória a ti, Senhor",
+    "lci_num": 76,
+    "version": null
+  },
+  {
+    "orig_page": 88,
+    "raw_num": 77,
+    "name": "Canta, minha alma, ao Senhor",
+    "raw_title": "LCI 77 Canta, minha alma, ao Senhor",
+    "lci_num": 77,
+    "version": null
+  },
+  {
+    "orig_page": 89,
+    "raw_num": 78,
+    "name": "A ti, ó Deus, fiel e bom Senhor",
+    "raw_title": "LCI 78 A ti, ó Deus, fiel e bom Senhor",
+    "lci_num": 78,
+    "version": null
+  },
+  {
+    "orig_page": 90,
+    "raw_num": 79,
+    "name": "Louvo, eu te louvo, ó Deus",
+    "raw_title": "LCI 79 Louvo, eu te louvo, ó Deus",
+    "lci_num": 79,
+    "version": null
+  },
+  {
+    "orig_page": 91,
+    "raw_num": 80,
+    "name": "Louvarei a Deus",
+    "raw_title": "LCI 80 Louvarei a Deus",
+    "lci_num": 80,
+    "version": null
+  },
+  {
+    "orig_page": 92,
+    "raw_num": 81,
+    "name": "Louvemos todos juntos",
+    "raw_title": "LCI 81 Louvemos todos juntos",
+    "lci_num": 81,
+    "version": null
+  },
+  {
+    "orig_page": 93,
+    "raw_num": 82,
+    "name": "Reina sobre nós",
+    "raw_title": "LCI 82 Reina sobre nós",
+    "lci_num": 82,
+    "version": null
+  },
+  {
+    "orig_page": 94,
+    "raw_num": 83,
+    "name": "Louvarei",
+    "raw_title": "LCI 83 Louvarei",
+    "lci_num": 83,
+    "version": null
+  },
+  {
+    "orig_page": 95,
+    "raw_num": 84,
+    "name": "Te agradeço",
+    "raw_title": "LCI 84 Te agradeço",
+    "lci_num": 84,
+    "version": null
+  },
+  {
+    "orig_page": 97,
+    "raw_num": 85,
+    "name": "Salmo 4.3",
+    "raw_title": "LCI 85 Salmo 4.3",
+    "lci_num": 85,
+    "version": null
+  },
+  {
+    "orig_page": 98,
+    "raw_num": 86,
+    "name": "Salmo 8",
+    "raw_title": "LCI 86 Salmo 8",
+    "lci_num": 86,
+    "version": null
+  },
+  {
+    "orig_page": 99,
+    "raw_num": 87,
+    "name": "Salmo 19",
+    "raw_title": "LCI 87 Salmo 19",
+    "lci_num": 87,
+    "version": null
+  },
+  {
+    "orig_page": 102,
+    "raw_num": 88,
+    "name": "Salmo 19.7",
+    "raw_title": "LCI 88 Salmo 19.7",
+    "lci_num": 88,
+    "version": null
+  },
+  {
+    "orig_page": 103,
+    "raw_num": 89,
+    "name": "Salmo 23",
+    "raw_title": "LCI 89 Salmo 23",
+    "lci_num": 89,
+    "version": null
+  },
+  {
+    "orig_page": 105,
+    "raw_num": 90,
+    "name": "Pelos prados e campinas",
+    "raw_title": "LCI 90 Pelos prados e campinas",
+    "lci_num": 90,
+    "version": 1
+  },
+  {
+    "orig_page": 107,
+    "raw_num": 90,
+    "name": "Pelos prados e campinas",
+    "raw_title": "LCI 90 Pelos prados e campinas",
+    "lci_num": 90,
+    "version": 2
+  },
+  {
+    "orig_page": 109,
+    "raw_num": 91,
+    "name": "Salmo 23",
+    "raw_title": "LCI 91 Salmo 23",
+    "lci_num": 91,
+    "version": null
+  },
+  {
+    "orig_page": 110,
+    "raw_num": 92,
+    "name": "Exaltar-te-ei/Levantai, ó portas",
+    "raw_title": "LCI 92 Exaltar-te-ei/Levantai, ó portas",
+    "lci_num": 92,
+    "version": null
+  },
+  {
+    "orig_page": 112,
+    "raw_num": 93,
+    "name": "Salmo 25",
+    "raw_title": "LCI 93 Salmo 25",
+    "lci_num": 93,
+    "version": null
+  },
+  {
+    "orig_page": 113,
+    "raw_num": 94,
+    "name": "Salmo 25.1",
+    "raw_title": "LCI 94 Salmo 25.1",
+    "lci_num": 94,
+    "version": null
+  },
+  {
+    "orig_page": 114,
+    "raw_num": 95,
+    "name": "Salmo 27",
+    "raw_title": "LCI 95 Salmo 27",
+    "lci_num": 95,
+    "version": null
+  },
+  {
+    "orig_page": 116,
+    "raw_num": 96,
+    "name": "Tributai ao Senhor",
+    "raw_title": "LCI 96 Tributai ao Senhor",
+    "lci_num": 96,
+    "version": null
+  },
+  {
+    "orig_page": 117,
+    "raw_num": 97,
+    "name": "Salmo 30",
+    "raw_title": "LCI 97 Salmo 30",
+    "lci_num": 97,
+    "version": null
+  },
+  {
+    "orig_page": 119,
+    "raw_num": 98,
+    "name": "Salmo 31.5",
+    "raw_title": "LCI 98 Salmo 31.5",
+    "lci_num": 98,
+    "version": null
+  },
+  {
+    "orig_page": 120,
+    "raw_num": 99,
+    "name": "Salmo 32",
+    "raw_title": "LCI 99 Salmo 32",
+    "lci_num": 99,
+    "version": null
+  },
+  {
+    "orig_page": 122,
+    "raw_num": 100,
+    "name": "Salmo 33",
+    "raw_title": "LCI 100 Salmo 33",
+    "lci_num": 100,
+    "version": null
+  },
+  {
+    "orig_page": 123,
+    "raw_num": 101,
+    "name": "Salmo 34",
+    "raw_title": "LCI 101 Salmo 34",
+    "lci_num": 101,
+    "version": null
+  },
+  {
+    "orig_page": 124,
+    "raw_num": 102,
+    "name": "Salmo 36",
+    "raw_title": "LCI 102 Salmo 36",
+    "lci_num": 102,
+    "version": null
+  },
+  {
+    "orig_page": 125,
+    "raw_num": 103,
+    "name": "Salmo 37.5",
+    "raw_title": "LCI 103 Salmo 37.5",
+    "lci_num": 103,
+    "version": null
+  },
+  {
+    "orig_page": 126,
+    "raw_num": 104,
+    "name": "Salmo 41.4",
+    "raw_title": "LCI 104 Salmo 41.4",
+    "lci_num": 104,
+    "version": null
+  },
+  {
+    "orig_page": 127,
+    "raw_num": 105,
+    "name": "Salmo 43.3",
+    "raw_title": "LCI 105 Salmo 43.3",
+    "lci_num": 105,
+    "version": null
+  },
+  {
+    "orig_page": 128,
+    "raw_num": 106,
+    "name": "Salmo 51.1",
+    "raw_title": "LCI 106 Salmo 51.1",
+    "lci_num": 106,
+    "version": null
+  },
+  {
+    "orig_page": 129,
+    "raw_num": 107,
+    "name": "Salmo 51.10",
+    "raw_title": "LCI 107 Salmo 51.10",
+    "lci_num": 107,
+    "version": null
+  },
+  {
+    "orig_page": 130,
+    "raw_num": 108,
+    "name": "Salmo 66",
+    "raw_title": "LCI 108 Salmo 66",
+    "lci_num": 108,
+    "version": null
+  },
+  {
+    "orig_page": 131,
+    "raw_num": 109,
+    "name": "Salmo 73.28",
+    "raw_title": "LCI 109 Salmo 73.28",
+    "lci_num": 109,
+    "version": null
+  },
+  {
+    "orig_page": 132,
+    "raw_num": 110,
+    "name": "Salmo 80.7",
+    "raw_title": "LCI 110 Salmo 80.7",
+    "lci_num": 110,
+    "version": null
+  },
+  {
+    "orig_page": 133,
+    "raw_num": 111,
+    "name": "Salmo 85.7",
+    "raw_title": "LCI 111 Salmo 85.7",
+    "lci_num": 111,
+    "version": null
+  },
+  {
+    "orig_page": 134,
+    "raw_num": 112,
+    "name": "Ensina-nos, Senhor",
+    "raw_title": "LCI 112 Ensina-nos, Senhor",
+    "lci_num": 112,
+    "version": null
+  },
+  {
+    "orig_page": 136,
+    "raw_num": 113,
+    "name": "Salmo 90.1,2",
+    "raw_title": "LCI 113 Salmo 90.1,2",
+    "lci_num": 113,
+    "version": null
+  },
+  {
+    "orig_page": 137,
+    "raw_num": 114,
+    "name": "Salmo 91.1 e 2",
+    "raw_title": "LCI 114 Salmo 91.1 e 2",
+    "lci_num": 114,
+    "version": null
+  },
+  {
+    "orig_page": 138,
+    "raw_num": 115,
+    "name": "O que habita no abrigo de Deus",
+    "raw_title": "LCI 115 O que habita no abrigo de Deus",
+    "lci_num": 115,
+    "version": null
+  },
+  {
+    "orig_page": 140,
+    "raw_num": 116,
+    "name": "Salmo 91",
+    "raw_title": "LCI 116 Salmo 91",
+    "lci_num": 116,
+    "version": null
+  },
+  {
+    "orig_page": 141,
+    "raw_num": 117,
+    "name": "Como a palmeira",
+    "raw_title": "LCI 117 Como a palmeira",
+    "lci_num": 117,
+    "version": null
+  },
+  {
+    "orig_page": 142,
+    "raw_num": 118,
+    "name": "Salmo 95.1",
+    "raw_title": "LCI 118 Salmo 95.1",
+    "lci_num": 118,
+    "version": null
+  },
+  {
+    "orig_page": 143,
+    "raw_num": 119,
+    "name": "Salmo 96",
+    "raw_title": "LCI 119 Salmo 96",
+    "lci_num": 119,
+    "version": null
+  },
+  {
+    "orig_page": 145,
+    "raw_num": 120,
+    "name": "Salmo 97.12",
+    "raw_title": "LCI 120 Salmo 97.12",
+    "lci_num": 120,
+    "version": null
+  },
+  {
+    "orig_page": 146,
+    "raw_num": 121,
+    "name": "Salmo 98",
+    "raw_title": "LCI 121 Salmo 98",
+    "lci_num": 121,
+    "version": null
+  },
+  {
+    "orig_page": 147,
+    "raw_num": 122,
+    "name": "Celebrai com júbilo",
+    "raw_title": "LCI 122 Celebrai com júbilo",
+    "lci_num": 122,
+    "version": null
+  },
+  {
+    "orig_page": 149,
+    "raw_num": 123,
+    "name": "Salmo 103.8",
+    "raw_title": "LCI 123 Salmo 103.8",
+    "lci_num": 123,
+    "version": null
+  },
+  {
+    "orig_page": 150,
+    "raw_num": 124,
+    "name": "Salmo 104",
+    "raw_title": "LCI 124 Salmo 104",
+    "lci_num": 124,
+    "version": null
+  },
+  {
+    "orig_page": 151,
+    "raw_num": 125,
+    "name": "Salmo 106",
+    "raw_title": "LCI 125 Salmo 106",
+    "lci_num": 125,
+    "version": null
+  },
+  {
+    "orig_page": 153,
+    "raw_num": 126,
+    "name": "Salmo 107.19",
+    "raw_title": "LCI 126 Salmo 107.19",
+    "lci_num": 126,
+    "version": null
+  },
+  {
+    "orig_page": 154,
+    "raw_num": 127,
+    "name": "Salmo 116.13",
+    "raw_title": "LCI 127 Salmo 116.13",
+    "lci_num": 127,
+    "version": null
+  },
+  {
+    "orig_page": 155,
+    "raw_num": 128,
+    "name": "Salmo 118",
+    "raw_title": "LCI 128 Salmo 118",
+    "lci_num": 128,
+    "version": null
+  },
+  {
+    "orig_page": 157,
+    "raw_num": 129,
+    "name": "Salmo 121",
+    "raw_title": "LCI 129 Salmo 121",
+    "lci_num": 129,
+    "version": null
+  },
+  {
+    "orig_page": 159,
+    "raw_num": 130,
+    "name": "Para os montes olharei",
+    "raw_title": "LCI 130 Para os montes olharei",
+    "lci_num": 130,
+    "version": null
+  },
+  {
+    "orig_page": 160,
+    "raw_num": 131,
+    "name": "Salmo 121",
+    "raw_title": "LCI 131 Salmo 121",
+    "lci_num": 131,
+    "version": null
+  },
+  {
+    "orig_page": 161,
+    "raw_num": 132,
+    "name": "Salmo 130",
+    "raw_title": "LCI 132 Salmo 130",
+    "lci_num": 132,
+    "version": null
+  },
+  {
+    "orig_page": 162,
+    "raw_num": 133,
+    "name": "Salmo 138.8",
+    "raw_title": "LCI 133 Salmo 138.8",
+    "lci_num": 133,
+    "version": null
+  },
+  {
+    "orig_page": 163,
+    "raw_num": 134,
+    "name": "Salmo 139",
+    "raw_title": "LCI 134 Salmo 139",
+    "lci_num": 134,
+    "version": null
+  },
+  {
+    "orig_page": 166,
+    "raw_num": 135,
+    "name": "Salmo 139.1",
+    "raw_title": "LCI 135 Salmo 139.1",
+    "lci_num": 135,
+    "version": null
+  },
+  {
+    "orig_page": 167,
+    "raw_num": 136,
+    "name": "Salmo 145.15",
+    "raw_title": "LCI 136 Salmo 145.15",
+    "lci_num": 136,
+    "version": null
+  },
+  {
+    "orig_page": 168,
+    "raw_num": 137,
+    "name": "Salmo 146.5",
+    "raw_title": "LCI 137 Salmo 146.5",
+    "lci_num": 137,
+    "version": null
+  },
+  {
+    "orig_page": 169,
+    "raw_num": 138,
+    "name": "Salmo 146.8",
+    "raw_title": "LCI 138 Salmo 146.8",
+    "lci_num": 138,
+    "version": null
+  },
+  {
+    "orig_page": 170,
+    "raw_num": 139,
+    "name": "Salmos de louvor",
+    "raw_title": "LCI 139 Salmos de louvor",
+    "lci_num": 139,
+    "version": null
+  },
+  {
+    "orig_page": 172,
+    "raw_num": 140,
+    "name": "Gloria Patri",
+    "raw_title": "LCI 140 Gloria Patri",
+    "lci_num": 140,
+    "version": null
+  },
+  {
+    "orig_page": 173,
+    "raw_num": 141,
+    "name": "Gloria Patri",
+    "raw_title": "LCI 141 Gloria Patri",
+    "lci_num": 141,
+    "version": null
+  },
+  {
+    "orig_page": 174,
+    "raw_num": 142,
+    "name": "Glória",
+    "raw_title": "LCI 142 Glória",
+    "lci_num": 142,
+    "version": null
+  },
+  {
+    "orig_page": 175,
+    "raw_num": 143,
+    "name": "Bendito seja o Deus do amor",
+    "raw_title": "LCI 143 Bendito seja o Deus do amor",
+    "lci_num": 143,
+    "version": null
+  },
+  {
+    "orig_page": 176,
+    "raw_num": 144,
+    "name": "Senhor, rendemos gratidão",
+    "raw_title": "LCI 144 Senhor, rendemos gratidão",
+    "lci_num": 144,
+    "version": null
+  },
+  {
+    "orig_page": 177,
+    "raw_num": 135,
+    "name": "A ti, Senhor, meu Deus, exalto",
+    "raw_title": "LCI 135 A ti, Senhor, meu Deus, exalto",
+    "lci_num": 145,
+    "version": null
+  },
+  {
+    "orig_page": 179,
+    "raw_num": 146,
+    "name": "Louvado seja Deus",
+    "raw_title": "LCI 146 Louvado seja Deus",
+    "lci_num": 146,
+    "version": null
+  },
+  {
+    "orig_page": 180,
+    "raw_num": 147,
+    "name": "Somente a Deus no céu louvor",
+    "raw_title": "LCI 147 Somente a Deus no céu louvor",
+    "lci_num": 147,
+    "version": null
+  },
+  {
+    "orig_page": 181,
+    "raw_num": 148,
+    "name": "Felizes os que ouvem",
+    "raw_title": "LCI 148 Felizes os que ouvem",
+    "lci_num": 148,
+    "version": null
+  },
+  {
+    "orig_page": 182,
+    "raw_num": 149,
+    "name": "É como a chuva que lava",
+    "raw_title": "LCI 149 É como a chuva que lava",
+    "lci_num": 149,
+    "version": null
+  },
+  {
+    "orig_page": 183,
+    "raw_num": 150,
+    "name": "Buscai primeiro o Reino de Deus",
+    "raw_title": "LCI 150 Buscai primeiro o Reino de Deus",
+    "lci_num": 150,
+    "version": null
+  },
+  {
+    "orig_page": 184,
+    "raw_num": 151,
+    "name": "Tua Palavra é lâmpada",
+    "raw_title": "LCI 151 Tua Palavra é lâmpada",
+    "lci_num": 151,
+    "version": null
+  },
+  {
+    "orig_page": 185,
+    "raw_num": 152,
+    "name": "Pela palavra de Deus",
+    "raw_title": "LCI 152 Pela palavra de Deus",
+    "lci_num": 152,
+    "version": null
+  },
+  {
+    "orig_page": 186,
+    "raw_num": 153,
+    "name": "Alegrai-vos sempre no Senhor",
+    "raw_title": "LCI 153 Alegrai-vos sempre no Senhor",
+    "lci_num": 153,
+    "version": null
+  },
+  {
+    "orig_page": 187,
+    "raw_num": 154,
+    "name": "Palavra de Deus",
+    "raw_title": "LCI 154 Palavra de Deus",
+    "lci_num": 154,
+    "version": null
+  },
+  {
+    "orig_page": 189,
+    "raw_num": 155,
+    "name": "Deus é meu amparo",
+    "raw_title": "LCI 155 Deus é meu amparo",
+    "lci_num": 155,
+    "version": null
+  },
+  {
+    "orig_page": 190,
+    "raw_num": 156,
+    "name": "1 Coríntios 13",
+    "raw_title": "LCI 156 1 Coríntios 13",
+    "lci_num": 156,
+    "version": null
+  },
+  {
+    "orig_page": 192,
+    "raw_num": 157,
+    "name": "Buscai-me e vivei",
+    "raw_title": "LCI 157 Buscai-me e vivei",
+    "lci_num": 157,
+    "version": null
+  },
+  {
+    "orig_page": 193,
+    "raw_num": 158,
+    "name": "Canta minha alma, canta I",
+    "raw_title": "LCI 158 Canta minha alma, canta I",
+    "lci_num": 158,
+    "version": null
+  },
+  {
+    "orig_page": 194,
+    "raw_num": 159,
+    "name": "Meu mandamento é este",
+    "raw_title": "LCI 159 Meu mandamento é este",
+    "lci_num": 159,
+    "version": null
+  },
+  {
+    "orig_page": 195,
+    "raw_num": 160,
+    "name": "Como tu queres",
+    "raw_title": "LCI 160 Como tu queres",
+    "lci_num": 160,
+    "version": null
+  },
+  {
+    "orig_page": 196,
+    "raw_num": 151,
+    "name": "Cantem, pois a vitória é ganha",
+    "raw_title": "LCI 151 Cantem, pois a vitória é ganha",
+    "lci_num": 161,
+    "version": null
+  },
+  {
+    "orig_page": 197,
+    "raw_num": 162,
+    "name": "Meu bom pastor é Cristo",
+    "raw_title": "LCI 162 Meu bom pastor é Cristo",
+    "lci_num": 162,
+    "version": null
+  },
+  {
+    "orig_page": 198,
+    "raw_num": 163,
+    "name": "Cântico do amanhã",
+    "raw_title": "LCI 163 Cântico do amanhã",
+    "lci_num": 163,
+    "version": null
+  },
+  {
+    "orig_page": 200,
+    "raw_num": 164,
+    "name": "Seu nome é Maravilhoso",
+    "raw_title": "LCI 164 Seu nome é Maravilhoso",
+    "lci_num": 164,
+    "version": null
+  },
+  {
+    "orig_page": 201,
+    "raw_num": 165,
+    "name": "Estou pronto, Senhor",
+    "raw_title": "LCI 165 Estou pronto, Senhor",
+    "lci_num": 165,
+    "version": null
+  },
+  {
+    "orig_page": 202,
+    "raw_num": 166,
+    "name": "O Senhor é a minha força",
+    "raw_title": "LCI 166 O Senhor é a minha força",
+    "lci_num": 166,
+    "version": null
+  },
+  {
+    "orig_page": 203,
+    "raw_num": 167,
+    "name": "Ao que está sentado",
+    "raw_title": "LCI 167 Ao que está sentado",
+    "lci_num": 167,
+    "version": null
+  },
+  {
+    "orig_page": 204,
+    "raw_num": 168,
+    "name": "Vede que grande amor",
+    "raw_title": "LCI 168 Vede que grande amor",
+    "lci_num": 168,
+    "version": null
+  },
+  {
+    "orig_page": 205,
+    "raw_num": 169,
+    "name": "Cântico de Zacarias",
+    "raw_title": "LCI 169 Cântico de Zacarias",
+    "lci_num": 169,
+    "version": null
+  },
+  {
+    "orig_page": 207,
+    "raw_num": 170,
+    "name": "Meu irmão, tu precisas falar com Jesus",
+    "raw_title": "LCI 170 Meu irmão, tu precisas falar com Jesus",
+    "lci_num": 170,
+    "version": null
+  },
+  {
+    "orig_page": 208,
+    "raw_num": 171,
+    "name": "Ontem, hoje e sempre",
+    "raw_title": "LCI 171 Ontem, hoje e sempre",
+    "lci_num": 171,
+    "version": null
+  },
+  {
+    "orig_page": 209,
+    "raw_num": 172,
+    "name": "Não temas, pois que eu te remi",
+    "raw_title": "LCI 172 Não temas, pois que eu te remi",
+    "lci_num": 172,
+    "version": null
+  },
+  {
+    "orig_page": 210,
+    "raw_num": 173,
+    "name": "Nome sobre todo o nome",
+    "raw_title": "LCI 173 Nome sobre todo o nome",
+    "lci_num": 173,
+    "version": null
+  },
+  {
+    "orig_page": 212,
+    "raw_num": 174,
+    "name": "Cântico de Simeão",
+    "raw_title": "LCI 174 Cântico de Simeão",
+    "lci_num": 174,
+    "version": null
+  },
+  {
+    "orig_page": 214,
+    "raw_num": 175,
+    "name": "Salvação",
+    "raw_title": "LCI 175 Salvação",
+    "lci_num": 175,
+    "version": null
+  },
+  {
+    "orig_page": 215,
+    "raw_num": 176,
+    "name": "Dizei aos cativos: \"Saí!\"",
+    "raw_title": "LCI 176 Dizei aos cativos: \"Saí!\"",
+    "lci_num": 176,
+    "version": null
+  },
+  {
+    "orig_page": 217,
+    "raw_num": 177,
+    "name": "Aleluia",
+    "raw_title": "LCI 177 Aleluia",
+    "lci_num": 177,
+    "version": null
+  },
+  {
+    "orig_page": 218,
+    "raw_num": 178,
+    "name": "Aleluia",
+    "raw_title": "LCI 178 Aleluia",
+    "lci_num": 178,
+    "version": null
+  },
+  {
+    "orig_page": 219,
+    "raw_num": 179,
+    "name": "Aleluia",
+    "raw_title": "LCI 179 Aleluia",
+    "lci_num": 179,
+    "version": null
+  },
+  {
+    "orig_page": 220,
+    "raw_num": 180,
+    "name": "Canta o céu de alegria",
+    "raw_title": "LCI 180 Canta o céu de alegria",
+    "lci_num": 180,
+    "version": null
+  },
+  {
+    "orig_page": 221,
+    "raw_num": 181,
+    "name": "Aleluia",
+    "raw_title": "LCI 181 Aleluia",
+    "lci_num": 181,
+    "version": null
+  },
+  {
+    "orig_page": 222,
+    "raw_num": 182,
+    "name": "Aleluia",
+    "raw_title": "LCI 182 Aleluia",
+    "lci_num": 182,
+    "version": null
+  },
+  {
+    "orig_page": 223,
+    "raw_num": 183,
+    "name": "Glorificado seja teu nome",
+    "raw_title": "LCI 183 Glorificado seja teu nome",
+    "lci_num": 183,
+    "version": null
+  },
+  {
+    "orig_page": 224,
+    "raw_num": 184,
+    "name": "Louvado sejas, Cristo",
+    "raw_title": "LCI 184 Louvado sejas, Cristo",
+    "lci_num": 184,
+    "version": null
+  },
+  {
+    "orig_page": 225,
+    "raw_num": 185,
+    "name": "Aleluia",
+    "raw_title": "LCI 185 Aleluia",
+    "lci_num": 185,
+    "version": null
+  },
+  {
+    "orig_page": 226,
+    "raw_num": 186,
+    "name": "Aleluia",
+    "raw_title": "LCI 186 Aleluia",
+    "lci_num": 186,
+    "version": null
+  },
+  {
+    "orig_page": 227,
+    "raw_num": 187,
+    "name": "Aleluia",
+    "raw_title": "LCI 187 Aleluia",
+    "lci_num": 187,
+    "version": null
+  },
+  {
+    "orig_page": 228,
+    "raw_num": 188,
+    "name": "Aleluia",
+    "raw_title": "LCI 188 Aleluia",
+    "lci_num": 188,
+    "version": null
+  },
+  {
+    "orig_page": 229,
+    "raw_num": 189,
+    "name": "Aleluia",
+    "raw_title": "LC 189 Aleluia",
+    "lci_num": 189,
+    "version": null
+  },
+  {
+    "orig_page": 230,
+    "raw_num": 190,
+    "name": "Nova luz",
+    "raw_title": "LCI 190 Nova luz",
+    "lci_num": 190,
+    "version": null
+  },
+  {
+    "orig_page": 232,
+    "raw_num": 191,
+    "name": "Vem ouvir a Palavra de Deus",
+    "raw_title": "LCI 191 Vem ouvir a Palavra de Deus",
+    "lci_num": 191,
+    "version": null
+  },
+  {
+    "orig_page": 233,
+    "raw_num": 192,
+    "name": "Creio, Senhor, que és Deus",
+    "raw_title": "LCI 192 Creio, Senhor, que és Deus",
+    "lci_num": 192,
+    "version": null
+  },
+  {
+    "orig_page": 234,
+    "raw_num": 193,
+    "name": "Nós cremos todos num só Deus CREDO",
+    "raw_title": "LCI 193 Nós cremos todos num só Deus CREDO",
+    "lci_num": 193,
+    "version": null
+  },
+  {
+    "orig_page": 236,
+    "raw_num": 194,
+    "name": "Cremos em Deus, o Criador",
+    "raw_title": "LCI 194 Cremos em Deus, o Criador",
+    "lci_num": 194,
+    "version": null
+  },
+  {
+    "orig_page": 237,
+    "raw_num": 195,
+    "name": "Senhor, vê a aflição do teu povo",
+    "raw_title": "LCI 195 Senhor, vê a aflição do teu povo",
+    "lci_num": 195,
+    "version": null
+  },
+  {
+    "orig_page": 238,
+    "raw_num": 196,
+    "name": "Ouve nossa oração",
+    "raw_title": "LCI 196 Ouve nossa oração",
+    "lci_num": 196,
+    "version": null
+  },
+  {
+    "orig_page": 239,
+    "raw_num": 197,
+    "name": "Atende, Senhor",
+    "raw_title": "LCI 197 Atende, Senhor",
+    "lci_num": 197,
+    "version": null
+  },
+  {
+    "orig_page": 240,
+    "raw_num": 198,
+    "name": "Inclina, Senhor, teu ouvido",
+    "raw_title": "LCI 198 Inclina, Senhor, teu ouvido",
+    "lci_num": 198,
+    "version": null
+  },
+  {
+    "orig_page": 241,
+    "raw_num": 199,
+    "name": "A quem mais clamaremos?",
+    "raw_title": "LCI 199 A quem mais clamaremos?",
+    "lci_num": 199,
+    "version": null
+  },
+  {
+    "orig_page": 242,
+    "raw_num": 200,
+    "name": "Graças a Deus",
+    "raw_title": "LCI 200 Graças a Deus",
+    "lci_num": 200,
+    "version": null
+  },
+  {
+    "orig_page": 243,
+    "raw_num": 201,
+    "name": "Teu mar é tão vasto",
+    "raw_title": "LCI 201 Teu mar é tão vasto",
+    "lci_num": 201,
+    "version": null
+  },
+  {
+    "orig_page": 244,
+    "raw_num": 202,
+    "name": "Graças, Senhor",
+    "raw_title": "LCI 202 Graças, Senhor",
+    "lci_num": 202,
+    "version": null
+  },
+  {
+    "orig_page": 245,
+    "raw_num": 203,
+    "name": "A nossa oração escuta",
+    "raw_title": "LCI 203 A nossa oração escuta",
+    "lci_num": 203,
+    "version": null
+  },
+  {
+    "orig_page": 246,
+    "raw_num": 294,
+    "name": "Agradecemos ao Senhor",
+    "raw_title": "LCI 294 Agradecemos ao Senhor",
+    "lci_num": 204,
+    "version": null
+  },
+  {
+    "orig_page": 247,
+    "raw_num": 205,
+    "name": "Oração da Igreja",
+    "raw_title": "LCI 205 Oração da Igreja",
+    "lci_num": 205,
+    "version": null
+  },
+  {
+    "orig_page": 249,
+    "raw_num": 206,
+    "name": "O pão nosso de cada dia",
+    "raw_title": "LCI 206 O pão nosso de cada dia",
+    "lci_num": 206,
+    "version": null
+  },
+  {
+    "orig_page": 251,
+    "raw_num": 207,
+    "name": "Ó Deus onipotente",
+    "raw_title": "LCI 207 Ó Deus onipotente",
+    "lci_num": 207,
+    "version": null
+  },
+  {
+    "orig_page": 252,
+    "raw_num": 208,
+    "name": "Enquanto oramos",
+    "raw_title": "LCI 208 Enquanto oramos",
+    "lci_num": 208,
+    "version": null
+  },
+  {
+    "orig_page": 253,
+    "raw_num": 209,
+    "name": "Pai Nosso",
+    "raw_title": "LCI 209 Pai Nosso",
+    "lci_num": 209,
+    "version": null
+  },
+  {
+    "orig_page": 254,
+    "raw_num": 210,
+    "name": "Amém",
+    "raw_title": "LCI 210 Amém",
+    "lci_num": 210,
+    "version": null
+  },
+  {
+    "orig_page": 255,
+    "raw_num": 211,
+    "name": "Amém",
+    "raw_title": "LCI 211 Amém",
+    "lci_num": 211,
+    "version": null
+  },
+  {
+    "orig_page": 256,
+    "raw_num": 212,
+    "name": "Amém",
+    "raw_title": "LCI 212 Amém",
+    "lci_num": 212,
+    "version": null
+  },
+  {
+    "orig_page": 257,
+    "raw_num": 213,
+    "name": "Amém",
+    "raw_title": "LCI 213 Amém",
+    "lci_num": 213,
+    "version": null
+  },
+  {
+    "orig_page": 258,
+    "raw_num": 214,
+    "name": "Amém",
+    "raw_title": "LCI 214 Amém",
+    "lci_num": 214,
+    "version": null
+  },
+  {
+    "orig_page": 259,
+    "raw_num": 215,
+    "name": "Amém",
+    "raw_title": "LCI 215 Amém",
+    "lci_num": 215,
+    "version": null
+  },
+  {
+    "orig_page": 260,
+    "raw_num": 216,
+    "name": "Amém",
+    "raw_title": "LCI 216 Amém",
+    "lci_num": 216,
+    "version": null
+  },
+  {
+    "orig_page": 261,
+    "raw_num": 217,
+    "name": "Te ofertamos nossos dons",
+    "raw_title": "LCI 217 Te ofertamos nossos dons",
+    "lci_num": 217,
+    "version": null
+  },
+  {
+    "orig_page": 262,
+    "raw_num": 218,
+    "name": "Trazemos os frutos da terra",
+    "raw_title": "LCI 218 Trazemos os frutos da terra",
+    "lci_num": 218,
+    "version": null
+  },
+  {
+    "orig_page": 263,
+    "raw_num": 219,
+    "name": "Dai louvor ao Senhor",
+    "raw_title": "LCI 219 Dai louvor ao Senhor",
+    "lci_num": 219,
+    "version": null
+  },
+  {
+    "orig_page": 264,
+    "raw_num": 220,
+    "name": "Tudo vem de ti, Senhor",
+    "raw_title": "LCI 220 Tudo vem de ti, Senhor",
+    "lci_num": 220,
+    "version": null
+  },
+  {
+    "orig_page": 265,
+    "raw_num": 221,
+    "name": "Oferta do coração",
+    "raw_title": "LCI 221 Oferta do coração",
+    "lci_num": 221,
+    "version": null
+  },
+  {
+    "orig_page": 266,
+    "raw_num": 222,
+    "name": "Responso do Ofertório",
+    "raw_title": "LCI 222 Responso do Ofertório",
+    "lci_num": 222,
+    "version": null
+  },
+  {
+    "orig_page": 267,
+    "raw_num": 223,
+    "name": "Oração do Ofertório",
+    "raw_title": "LCI 223 Oração do Ofertório",
+    "lci_num": 223,
+    "version": null
+  },
+  {
+    "orig_page": 268,
+    "raw_num": 224,
+    "name": "Partilha",
+    "raw_title": "LCI 224 Partilha",
+    "lci_num": 224,
+    "version": null
+  },
+  {
+    "orig_page": 270,
+    "raw_num": 225,
+    "name": "Este pão já foi semente",
+    "raw_title": "LCI 225 Este pão já foi semente",
+    "lci_num": 225,
+    "version": null
+  },
+  {
+    "orig_page": 272,
+    "raw_num": 226,
+    "name": "Recebe, Deus amigo",
+    "raw_title": "LCI 226 Recebe, Deus amigo",
+    "lci_num": 226,
+    "version": null
+  },
+  {
+    "orig_page": 273,
+    "raw_num": 227,
+    "name": "Bendito sejas, Senhor Deus",
+    "raw_title": "LCI 227 Bendito sejas, Senhor Deus",
+    "lci_num": 227,
+    "version": null
+  },
+  {
+    "orig_page": 275,
+    "raw_num": 228,
+    "name": "Diálogo",
+    "raw_title": "LCI 228 Diálogo",
+    "lci_num": 228,
+    "version": null
+  },
+  {
+    "orig_page": 276,
+    "raw_num": 229,
+    "name": "Diálogo",
+    "raw_title": "LCI 229 Diálogo",
+    "lci_num": 229,
+    "version": null
+  },
+  {
+    "orig_page": 277,
+    "raw_num": 230,
+    "name": "Sursum Corda",
+    "raw_title": "LCI 230 Sursum Corda",
+    "lci_num": 230,
+    "version": null
+  },
+  {
+    "orig_page": 278,
+    "raw_num": 231,
+    "name": "Prefácio",
+    "raw_title": "LCI 231 Prefácio",
+    "lci_num": 231,
+    "version": null
+  },
+  {
+    "orig_page": 279,
+    "raw_num": 232,
+    "name": "Diálogo e Prefácio Eucarístico",
+    "raw_title": "LCI 232 Diálogo e Prefácio Eucarístico",
+    "lci_num": 232,
+    "version": null
+  },
+  {
+    "orig_page": 280,
+    "raw_num": 233,
+    "name": "Sanctus",
+    "raw_title": "LCI 233 Sanctus",
+    "lci_num": 233,
+    "version": null
+  },
+  {
+    "orig_page": 281,
+    "raw_num": 234,
+    "name": "Santo",
+    "raw_title": "LCI 234 Santo",
+    "lci_num": 234,
+    "version": null
+  },
+  {
+    "orig_page": 282,
+    "raw_num": 235,
+    "name": "Santo é você, Senhor",
+    "raw_title": "LCI 235 Santo é você, Senhor",
+    "lci_num": 235,
+    "version": null
+  },
+  {
+    "orig_page": 284,
+    "raw_num": 236,
+    "name": "Santo, santo, santo",
+    "raw_title": "LCI 236 Santo, santo, santo",
+    "lci_num": 236,
+    "version": null
+  },
+  {
+    "orig_page": 285,
+    "raw_num": 237,
+    "name": "Santo, santo, santo",
+    "raw_title": "LCI 237 Santo, santo, santo",
+    "lci_num": 237,
+    "version": null
+  },
+  {
+    "orig_page": 286,
+    "raw_num": 238,
+    "name": "Santo, santo, santo, é o Senhor",
+    "raw_title": "LCI 238 Santo, santo, santo, é o Senhor",
+    "lci_num": 238,
+    "version": null
+  },
+  {
+    "orig_page": 288,
+    "raw_num": 239,
+    "name": "Santo salvadorenho",
+    "raw_title": "LCI 239 Santo salvadorenho",
+    "lci_num": 239,
+    "version": null
+  },
+  {
+    "orig_page": 289,
+    "raw_num": 240,
+    "name": "Santo",
+    "raw_title": "LCI 240 Santo",
+    "lci_num": 240,
+    "version": null
+  },
+  {
+    "orig_page": 291,
+    "raw_num": 241,
+    "name": "Santo és tu, Senhor",
+    "raw_title": "LCI 241 Santo és tu, Senhor",
+    "lci_num": 241,
+    "version": null
+  },
+  {
+    "orig_page": 293,
+    "raw_num": 242,
+    "name": "Santo, santo, santo",
+    "raw_title": "LCI 242 Santo, santo, santo",
+    "lci_num": 242,
+    "version": null
+  },
+  {
+    "orig_page": 294,
+    "raw_num": 243,
+    "name": "Santo",
+    "raw_title": "LCI 243 Santo",
+    "lci_num": 243,
+    "version": null
+  },
+  {
+    "orig_page": 295,
+    "raw_num": 244,
+    "name": "Santo, santo, santo é o Senhor",
+    "raw_title": "LCI 244 Santo, santo, santo é o Senhor",
+    "lci_num": 244,
+    "version": null
+  },
+  {
+    "orig_page": 296,
+    "raw_num": 245,
+    "name": "Anunciamos, Senhor",
+    "raw_title": "LCI 245 Anunciamos, Senhor",
+    "lci_num": 245,
+    "version": null
+  },
+  {
+    "orig_page": 297,
+    "raw_num": 246,
+    "name": "Jesus, tua morte anunciamos",
+    "raw_title": "LCI 246 Jesus, tua morte anunciamos",
+    "lci_num": 246,
+    "version": null
+  },
+  {
+    "orig_page": 298,
+    "raw_num": 247,
+    "name": "Cristo morreu",
+    "raw_title": "LCI 247 Cristo morreu",
+    "lci_num": 247,
+    "version": null
+  },
+  {
+    "orig_page": 299,
+    "raw_num": 248,
+    "name": "Ó, vem, Jesus",
+    "raw_title": "LCI 248 Ó, vem, Jesus",
+    "lci_num": 248,
+    "version": null
+  },
+  {
+    "orig_page": 300,
+    "raw_num": 249,
+    "name": "Vem, ó, vem, Senhor Jesus",
+    "raw_title": "LCI 249 Vem, ó, vem, Senhor Jesus",
+    "lci_num": 249,
+    "version": null
+  },
+  {
+    "orig_page": 301,
+    "raw_num": 250,
+    "name": "Envia teu Espírito",
+    "raw_title": "LCI 250 Envia teu Espírito",
+    "lci_num": 250,
+    "version": null
+  },
+  {
+    "orig_page": 302,
+    "raw_num": 251,
+    "name": "Renova a criação",
+    "raw_title": "LCI 251 Renova a criação",
+    "lci_num": 251,
+    "version": null
+  },
+  {
+    "orig_page": 303,
+    "raw_num": 252,
+    "name": "Vem, Espiríto Santo",
+    "raw_title": "LCI 252 Vem, Espiríto Santo",
+    "lci_num": 252,
+    "version": null
+  },
+  {
+    "orig_page": 304,
+    "raw_num": 253,
+    "name": "Vem, Espírito, vem, Espírito",
+    "raw_title": "LCI 253 Vem, Espírito, vem, Espírito",
+    "lci_num": 253,
+    "version": null
+  },
+  {
+    "orig_page": 305,
+    "raw_num": 254,
+    "name": "Espírito de Deus",
+    "raw_title": "LCI 254 Espírito de Deus",
+    "lci_num": 254,
+    "version": null
+  },
+  {
+    "orig_page": 306,
+    "raw_num": 255,
+    "name": "Doxologia",
+    "raw_title": "LCI 255 Doxologia",
+    "lci_num": 255,
+    "version": null
+  },
+  {
+    "orig_page": 307,
+    "raw_num": 256,
+    "name": "Doxologia",
+    "raw_title": "LCI 256 Doxologia",
+    "lci_num": 256,
+    "version": null
+  },
+  {
+    "orig_page": 308,
+    "raw_num": 257,
+    "name": "Pai nosso",
+    "raw_title": "LCI 257 Pai nosso",
+    "lci_num": 257,
+    "version": null
+  },
+  {
+    "orig_page": 310,
+    "raw_num": 258,
+    "name": "Pai Nosso sertanejo",
+    "raw_title": "LCI 258 Pai Nosso sertanejo",
+    "lci_num": 258,
+    "version": null
+  },
+  {
+    "orig_page": 312,
+    "raw_num": 259,
+    "name": "Deus Pai no Reino celestial",
+    "raw_title": "LCI 259 Deus Pai no Reino celestial",
+    "lci_num": 259,
+    "version": null
+  },
+  {
+    "orig_page": 313,
+    "raw_num": 260,
+    "name": "Gesto da Paz",
+    "raw_title": "LCI 260 Gesto da Paz",
+    "lci_num": 260,
+    "version": null
+  },
+  {
+    "orig_page": 314,
+    "raw_num": 261,
+    "name": "A paz",
+    "raw_title": "LCI 261 A paz",
+    "lci_num": 261,
+    "version": null
+  },
+  {
+    "orig_page": 315,
+    "raw_num": 262,
+    "name": "A paz do Senhor",
+    "raw_title": "LCI 262 A paz do Senhor",
+    "lci_num": 262,
+    "version": null
+  },
+  {
+    "orig_page": 316,
+    "raw_num": 263,
+    "name": "Paz, paz de Cristo",
+    "raw_title": "LCI 263 Paz, paz de Cristo",
+    "lci_num": 263,
+    "version": null
+  },
+  {
+    "orig_page": 318,
+    "raw_num": 264,
+    "name": "Tu, Deus, és amor",
+    "raw_title": "LCI 264 Tu, Deus, és amor",
+    "lci_num": 264,
+    "version": null
+  },
+  {
+    "orig_page": 319,
+    "raw_num": 265,
+    "name": "Nós, embora muitos",
+    "raw_title": "LCI 265 Nós, embora muitos",
+    "lci_num": 265,
+    "version": null
+  },
+  {
+    "orig_page": 320,
+    "raw_num": 266,
+    "name": "Ó Jesus, Cordeiro",
+    "raw_title": "LCI 266 Ó Jesus, Cordeiro",
+    "lci_num": 266,
+    "version": null
+  },
+  {
+    "orig_page": 321,
+    "raw_num": 267,
+    "name": "Ó Jesus, Cordeiro",
+    "raw_title": "LCI 267 Ó Jesus, Cordeiro",
+    "lci_num": 267,
+    "version": null
+  },
+  {
+    "orig_page": 322,
+    "raw_num": 268,
+    "name": "Cordeiro de Deus",
+    "raw_title": "LCI 268 Cordeiro de Deus",
+    "lci_num": 268,
+    "version": null
+  },
+  {
+    "orig_page": 323,
+    "raw_num": 269,
+    "name": "Ó Jesus, Cordeiro de Deus",
+    "raw_title": "LCI 269 Ó Jesus, Cordeiro de Deus",
+    "lci_num": 269,
+    "version": null
+  },
+  {
+    "orig_page": 324,
+    "raw_num": 270,
+    "name": "Cordeiro imaculado",
+    "raw_title": "LCI 270 Cordeiro imaculado",
+    "lci_num": 270,
+    "version": null
+  },
+  {
+    "orig_page": 325,
+    "raw_num": 271,
+    "name": "A mesa posta",
+    "raw_title": "LCI 271 A mesa posta",
+    "lci_num": 271,
+    "version": null
+  },
+  {
+    "orig_page": 326,
+    "raw_num": 272,
+    "name": "Nosso Pai nos põe a mesa",
+    "raw_title": "LCI 272 Nosso Pai nos põe a mesa",
+    "lci_num": 272,
+    "version": null
+  },
+  {
+    "orig_page": 327,
+    "raw_num": 273,
+    "name": "Narrativa da instituição",
+    "raw_title": "LCI 273 Narrativa da instituição",
+    "lci_num": 273,
+    "version": null
+  },
+  {
+    "orig_page": 328,
+    "raw_num": 274,
+    "name": "Em noite tenebrosa",
+    "raw_title": "LCI 274 Em noite tenebrosa",
+    "lci_num": 274,
+    "version": null
+  },
+  {
+    "orig_page": 329,
+    "raw_num": 275,
+    "name": "Convite",
+    "raw_title": "LCI 275 Convite",
+    "lci_num": 275,
+    "version": null
+  },
+  {
+    "orig_page": 330,
+    "raw_num": 276,
+    "name": "Vinde convidados",
+    "raw_title": "LCI 276 Vinde convidados",
+    "lci_num": 276,
+    "version": null
+  },
+  {
+    "orig_page": 331,
+    "raw_num": 277,
+    "name": "Grão",
+    "raw_title": "277 Grão",
+    "lci_num": 277,
+    "version": null
+  },
+  {
+    "orig_page": 332,
+    "raw_num": 278,
+    "name": "Tu queres ver unido",
+    "raw_title": "LCI 278 Tu queres ver unido",
+    "lci_num": 278,
+    "version": null
+  },
+  {
+    "orig_page": 333,
+    "raw_num": 279,
+    "name": "Comam do pão",
+    "raw_title": "LCI 279 Comam do pão",
+    "lci_num": 279,
+    "version": null
+  },
+  {
+    "orig_page": 334,
+    "raw_num": 280,
+    "name": "Em gratidão nós chegamos a ti",
+    "raw_title": "LCI 280 Em gratidão nós chegamos a ti",
+    "lci_num": 280,
+    "version": null
+  },
+  {
+    "orig_page": 335,
+    "raw_num": 281,
+    "name": "Orna-te, minha alma",
+    "raw_title": "LCI 281 Orna-te, minha alma",
+    "lci_num": 281,
+    "version": null
+  },
+  {
+    "orig_page": 337,
+    "raw_num": 282,
+    "name": "Santo ministério",
+    "raw_title": "LCI 282 Santo ministério",
+    "lci_num": 282,
+    "version": null
+  },
+  {
+    "orig_page": 338,
+    "raw_num": 283,
+    "name": "Bênção",
+    "raw_title": "LCI 283 Bênção",
+    "lci_num": 283,
+    "version": null
+  },
+  {
+    "orig_page": 339,
+    "raw_num": 284,
+    "name": "Abençoa, Pai Celeste",
+    "raw_title": "LCI 284 Abençoa, Pai Celeste",
+    "lci_num": 284,
+    "version": null
+  },
+  {
+    "orig_page": 340,
+    "raw_num": 285,
+    "name": "Que a luz de Cristo brilhe",
+    "raw_title": "LCI 285 Que a luz de Cristo brilhe",
+    "lci_num": 285,
+    "version": null
+  },
+  {
+    "orig_page": 341,
+    "raw_num": 286,
+    "name": "Deus te abençoe",
+    "raw_title": "LCI 286 Deus te abençoe",
+    "lci_num": 286,
+    "version": null
+  },
+  {
+    "orig_page": 342,
+    "raw_num": 287,
+    "name": "Cuida bem",
+    "raw_title": "LCI 287 Cuida bem",
+    "lci_num": 287,
+    "version": null
+  },
+  {
+    "orig_page": 343,
+    "raw_num": 288,
+    "name": "Vem, derrama a paz",
+    "raw_title": "LCI 288 Vem, derrama a paz",
+    "lci_num": 288,
+    "version": null
+  },
+  {
+    "orig_page": 345,
+    "raw_num": 289,
+    "name": "Bênção da Irlanda",
+    "raw_title": "LCI 289 Bênção da Irlanda",
+    "lci_num": 289,
+    "version": null
+  },
+  {
+    "orig_page": 347,
+    "raw_num": 290,
+    "name": "Chuvas de bênçãos",
+    "raw_title": "LCI 290 Chuvas de bênçãos",
+    "lci_num": 290,
+    "version": null
+  },
+  {
+    "orig_page": 348,
+    "raw_num": 291,
+    "name": "Abençoa tu, Senhor",
+    "raw_title": "LCI 291 Abençoa tu, Senhor",
+    "lci_num": 291,
+    "version": null
+  },
+  {
+    "orig_page": 349,
+    "raw_num": 292,
+    "name": "Bênção-Envio",
+    "raw_title": "LCI 292 Bênção-Envio",
+    "lci_num": 292,
+    "version": null
+  },
+  {
+    "orig_page": 350,
+    "raw_num": 293,
+    "name": "Dá-nos esperança e paz",
+    "raw_title": "LCI 293 Dá-nos esperança e paz",
+    "lci_num": 293,
+    "version": null
+  },
+  {
+    "orig_page": 351,
+    "raw_num": 294,
+    "name": "Bênção Aaraônica",
+    "raw_title": "LCI 294 Bênção Aaraônica",
+    "lci_num": 294,
+    "version": null
+  },
+  {
+    "orig_page": 352,
+    "raw_num": 295,
+    "name": "O Senhor te abençoe",
+    "raw_title": "LCI 295 O Senhor te abençoe",
+    "lci_num": 295,
+    "version": null
+  },
+  {
+    "orig_page": 353,
+    "raw_num": 296,
+    "name": "Bênção",
+    "raw_title": "LCI 296 Bênção",
+    "lci_num": 296,
+    "version": null
+  },
+  {
+    "orig_page": 354,
+    "raw_num": 297,
+    "name": "Bênção sacerdotal",
+    "raw_title": "LCI 297 Bênção sacerdotal",
+    "lci_num": 297,
+    "version": null
+  },
+  {
+    "orig_page": 355,
+    "raw_num": 298,
+    "name": "Bênção do caminhar",
+    "raw_title": "LCI 298 Bênção do caminhar",
+    "lci_num": 298,
+    "version": null
+  },
+  {
+    "orig_page": 356,
+    "raw_num": 299,
+    "name": "Bênção irlandesa",
+    "raw_title": "LCI 299 Bênção irlandesa",
+    "lci_num": 299,
+    "version": null
+  },
+  {
+    "orig_page": 357,
+    "raw_num": 300,
+    "name": "Deus vos guarde pelo seu poder",
+    "raw_title": "LCI 300 Deus vos guarde pelo seu poder",
+    "lci_num": 300,
+    "version": null
+  },
+  {
+    "orig_page": 358,
+    "raw_num": 301,
+    "name": "Bênçãos virão",
+    "raw_title": "LCI 301 Bênçãos virão",
+    "lci_num": 301,
+    "version": null
+  },
+  {
+    "orig_page": 359,
+    "raw_num": 302,
+    "name": "A paz nos queiras conceder",
+    "raw_title": "LCI 302 A paz nos queiras conceder",
+    "lci_num": 302,
+    "version": null
+  },
+  {
+    "orig_page": 360,
+    "raw_num": 303,
+    "name": "Nada temais",
+    "raw_title": "LCI 303 Nada temais",
+    "lci_num": 303,
+    "version": null
+  },
+  {
+    "orig_page": 361,
+    "raw_num": 304,
+    "name": "Procurando a liberdade",
+    "raw_title": "LCI 304 Procurando a liberdade",
+    "lci_num": 304,
+    "version": null
+  },
+  {
+    "orig_page": 362,
+    "raw_num": 305,
+    "name": "Caminhamos pela luz de Deus",
+    "raw_title": "LCI 305 Caminhamos pela luz de Deus",
+    "lci_num": 305,
+    "version": null
+  },
+  {
+    "orig_page": 363,
+    "raw_num": 306,
+    "name": "Vamos agora em paz",
+    "raw_title": "LCI 306 Vamos agora em paz",
+    "lci_num": 306,
+    "version": null
+  },
+  {
+    "orig_page": 365,
+    "raw_num": 307,
+    "name": "Ide em paz a vossa via",
+    "raw_title": "LCI 307 Ide em paz a vossa via",
+    "lci_num": 307,
+    "version": null
+  },
+  {
+    "orig_page": 366,
+    "raw_num": 308,
+    "name": "Ilumina nossas ruas",
+    "raw_title": "LCI 308 Ilumina nossas ruas",
+    "lci_num": 308,
+    "version": null
+  },
+  {
+    "orig_page": 367,
+    "raw_num": 309,
+    "name": "Despedida",
+    "raw_title": "LCI 309 Despedida",
+    "lci_num": 309,
+    "version": null
+  },
+  {
+    "orig_page": 368,
+    "raw_num": 310,
+    "name": "Trazemos esta criança",
+    "raw_title": "LCI 310 Trazemos esta criança",
+    "lci_num": 310,
+    "version": null
+  },
+  {
+    "orig_page": 369,
+    "raw_num": 311,
+    "name": "Com gratidão e alegria",
+    "raw_title": "LCI 311 Com gratidão e alegria",
+    "lci_num": 311,
+    "version": null
+  },
+  {
+    "orig_page": 370,
+    "raw_num": 312,
+    "name": "Nos braços de Deus",
+    "raw_title": "LCI 312 Nos braços de Deus",
+    "lci_num": 312,
+    "version": null
+  },
+  {
+    "orig_page": 371,
+    "raw_num": 313,
+    "name": "Sopro de Deus",
+    "raw_title": "LCI 313 Sopro de Deus",
+    "lci_num": 313,
+    "version": null
+  },
+  {
+    "orig_page": 372,
+    "raw_num": 314,
+    "name": "Fui em teu nome batizado",
+    "raw_title": "LCI 314 Fui em teu nome batizado",
+    "lci_num": 314,
+    "version": null
+  },
+  {
+    "orig_page": 373,
+    "raw_num": 315,
+    "name": "Nós estamos, Cristo, aqui",
+    "raw_title": "LCI 315 Nós estamos, Cristo, aqui",
+    "lci_num": 315,
+    "version": null
+  },
+  {
+    "orig_page": 374,
+    "raw_num": 316,
+    "name": "Banhados em Cristo",
+    "raw_title": "LCI 316 Banhados em Cristo",
+    "lci_num": 316,
+    "version": null
+  },
+  {
+    "orig_page": 375,
+    "raw_num": 317,
+    "name": "Nascemos do amor de Deus",
+    "raw_title": "LCI 317 Nascemos do amor de Deus",
+    "lci_num": 317,
+    "version": null
+  },
+  {
+    "orig_page": 376,
+    "raw_num": 318,
+    "name": "Algo mais",
+    "raw_title": "LCI 318 Algo mais",
+    "lci_num": 318,
+    "version": null
+  },
+  {
+    "orig_page": 377,
+    "raw_num": 319,
+    "name": "Agora não vou desistir",
+    "raw_title": "LCI 319 Agora não vou desistir",
+    "lci_num": 319,
+    "version": null
+  },
+  {
+    "orig_page": 379,
+    "raw_num": 320,
+    "name": "Senhor, se tu me chamas",
+    "raw_title": "LCI 320 Senhor, se tu me chamas",
+    "lci_num": 320,
+    "version": null
+  },
+  {
+    "orig_page": 380,
+    "raw_num": 321,
+    "name": "Tua vontade",
+    "raw_title": "LCI 321 Tua vontade",
+    "lci_num": 321,
+    "version": null
+  },
+  {
+    "orig_page": 382,
+    "raw_num": 322,
+    "name": "O Profeta",
+    "raw_title": "LCI 322 O Profeta",
+    "lci_num": 322,
+    "version": null
+  },
+  {
+    "orig_page": 384,
+    "raw_num": 323,
+    "name": "Jesus Cristo é meu Senhor",
+    "raw_title": "LCI 323 Jesus Cristo é meu Senhor",
+    "lci_num": 323,
+    "version": null
+  },
+  {
+    "orig_page": 385,
+    "raw_num": 324,
+    "name": "Jesus é minha vida",
+    "raw_title": "LCI 324 Jesus é minha vida",
+    "lci_num": 324,
+    "version": null
+  },
+  {
+    "orig_page": 386,
+    "raw_num": 325,
+    "name": "Antes que as portas se fechem",
+    "raw_title": "LCI 325 Antes que as portas se fechem",
+    "lci_num": 325,
+    "version": null
+  },
+  {
+    "orig_page": 388,
+    "raw_num": 326,
+    "name": "Quão inglória e transitória",
+    "raw_title": "LCI 326 Quão inglória e transitória",
+    "lci_num": 326,
+    "version": null
+  },
+  {
+    "orig_page": 389,
+    "raw_num": 327,
+    "name": "Rocha eterna",
+    "raw_title": "LCI 327 Rocha eterna",
+    "lci_num": 327,
+    "version": null
+  },
+  {
+    "orig_page": 390,
+    "raw_num": 328,
+    "name": "Vem e descansa em paz",
+    "raw_title": "LCI 328 Vem e descansa em paz",
+    "lci_num": 328,
+    "version": null
+  },
+  {
+    "orig_page": 391,
+    "raw_num": 329,
+    "name": "Mais perto quero estar",
+    "raw_title": "LCI 329 Mais perto quero estar",
+    "lci_num": 329,
+    "version": null
+  },
+  {
+    "orig_page": 392,
+    "raw_num": 330,
+    "name": "Morrer em ti, ditoso",
+    "raw_title": "LCI 330 Morrer em ti, ditoso",
+    "lci_num": 330,
+    "version": null
+  },
+  {
+    "orig_page": 393,
+    "raw_num": 331,
+    "name": "Com tua mão segura bem a minha",
+    "raw_title": "LCI 331 Com tua mão segura bem a minha",
+    "lci_num": 331,
+    "version": null
+  },
+  {
+    "orig_page": 394,
+    "raw_num": 332,
+    "name": "Quem sabe o termo desta vida",
+    "raw_title": "LCI 332 Quem sabe o termo desta vida",
+    "lci_num": 332,
+    "version": null
+  },
+  {
+    "orig_page": 395,
+    "raw_num": 333,
+    "name": "Sempre em vossa via",
+    "raw_title": "LCI 333 Sempre em vossa via",
+    "lci_num": 333,
+    "version": null
+  },
+  {
+    "orig_page": 396,
+    "raw_num": 334,
+    "name": "O sol nasceu",
+    "raw_title": "LCI 334 O sol nasceu",
+    "lci_num": 334,
+    "version": null
+  },
+  {
+    "orig_page": 397,
+    "raw_num": 335,
+    "name": "Pai celeste, ao teu lado",
+    "raw_title": "LCI 335 Pai celeste, ao teu lado",
+    "lci_num": 335,
+    "version": null
+  },
+  {
+    "orig_page": 398,
+    "raw_num": 335,
+    "name": "Logo de manhã",
+    "raw_title": "LCI 335 Logo de manhã",
+    "lci_num": 336,
+    "version": null
+  },
+  {
+    "orig_page": 400,
+    "raw_num": 337,
+    "name": "Minha alma, acorda e canta",
+    "raw_title": "LCI 337 Minha alma, acorda e canta",
+    "lci_num": 337,
+    "version": null
+  },
+  {
+    "orig_page": 401,
+    "raw_num": 338,
+    "name": "Louvor rendamos",
+    "raw_title": "LCI 338 Louvor rendamos",
+    "lci_num": 338,
+    "version": null
+  },
+  {
+    "orig_page": 402,
+    "raw_num": 339,
+    "name": "O sol fulgente",
+    "raw_title": "LCI 339 O sol fulgente",
+    "lci_num": 339,
+    "version": null
+  },
+  {
+    "orig_page": 403,
+    "raw_num": 340,
+    "name": "A cada manhã",
+    "raw_title": "LCI 340 A cada manhã",
+    "lci_num": 340,
+    "version": null
+  },
+  {
+    "orig_page": 405,
+    "raw_num": 341,
+    "name": "Amanhecer",
+    "raw_title": "LCI 341 Amanhecer",
+    "lci_num": 341,
+    "version": null
+  },
+  {
+    "orig_page": 407,
+    "raw_num": 341,
+    "name": "Surge alvorada",
+    "raw_title": "LCI 341 Surge alvorada",
+    "lci_num": 342,
+    "version": null
+  },
+  {
+    "orig_page": 408,
+    "raw_num": 343,
+    "name": "Fica conosco",
+    "raw_title": "LCI 343 Fica conosco",
+    "lci_num": 343,
+    "version": null
+  },
+  {
+    "orig_page": 409,
+    "raw_num": 344,
+    "name": "Veio a noite",
+    "raw_title": "LCI 344 Veio a noite",
+    "lci_num": 344,
+    "version": null
+  },
+  {
+    "orig_page": 410,
+    "raw_num": 345,
+    "name": "Supremo adorno",
+    "raw_title": "LCI 345 Supremo adorno",
+    "lci_num": 345,
+    "version": null
+  },
+  {
+    "orig_page": 411,
+    "raw_num": 346,
+    "name": "Boa noite, meu Pai",
+    "raw_title": "LCI 346 Boa noite, meu Pai",
+    "lci_num": 346,
+    "version": null
+  },
+  {
+    "orig_page": 413,
+    "raw_num": 347,
+    "name": "Ao pôr-se o sol, ó Deus",
+    "raw_title": "LCI 347 Ao pôr-se o sol, ó Deus",
+    "lci_num": 347,
+    "version": null
+  },
+  {
+    "orig_page": 414,
+    "raw_num": 348,
+    "name": "Ó vem, Senhor, o dia declinou",
+    "raw_title": "LCI 348 Ó vem, Senhor, o dia declinou",
+    "lci_num": 348,
+    "version": null
+  },
+  {
+    "orig_page": 415,
+    "raw_num": 349,
+    "name": "O dia, a luz és tu, Senhor",
+    "raw_title": "LCI 349 O dia, a luz és tu, Senhor",
+    "lci_num": 349,
+    "version": null
+  },
+  {
+    "orig_page": 416,
+    "raw_num": 350,
+    "name": "Hino da noite",
+    "raw_title": "LCI 350 Hino da noite",
+    "lci_num": 350,
+    "version": null
+  },
+  {
+    "orig_page": 417,
+    "raw_num": 351,
+    "name": "Aonde vais, Senhor Jesus?",
+    "raw_title": "LCI 351 Aonde vais, Senhor Jesus?",
+    "lci_num": 351,
+    "version": null
+  },
+  {
+    "orig_page": 418,
+    "raw_num": 352,
+    "name": "O dia passou, louvai a Deus!",
+    "raw_title": "LCI 352 O dia passou, louvai a Deus!",
+    "lci_num": 352,
+    "version": null
+  },
+  {
+    "orig_page": 419,
+    "raw_num": 353,
+    "name": "Maria",
+    "raw_title": "LCI 353 Maria",
+    "lci_num": 353,
+    "version": null
+  },
+  {
+    "orig_page": 420,
+    "raw_num": 354,
+    "name": "Um barco carregado",
+    "raw_title": "LC 354 Um barco carregado",
+    "lci_num": 354,
+    "version": null
+  },
+  {
+    "orig_page": 421,
+    "raw_num": 355,
+    "name": "Já vem perto o Natal",
+    "raw_title": "LCI 355 Já vem perto o Natal",
+    "lci_num": 355,
+    "version": null
+  },
+  {
+    "orig_page": 422,
+    "raw_num": 356,
+    "name": "Da cepa brotou a rama",
+    "raw_title": "LCI 356 Da cepa brotou a rama",
+    "lci_num": 356,
+    "version": null
+  },
+  {
+    "orig_page": 424,
+    "raw_num": 357,
+    "name": "Todo mundo louve a Deus",
+    "raw_title": "LCI 357 Todo mundo louve a Deus",
+    "lci_num": 357,
+    "version": null
+  },
+  {
+    "orig_page": 425,
+    "raw_num": 358,
+    "name": "Advento é tempo de preparação",
+    "raw_title": "LCI 358 Advento é tempo de preparação",
+    "lci_num": 358,
+    "version": null
+  },
+  {
+    "orig_page": 426,
+    "raw_num": 359,
+    "name": "Ó, vinde em humildade",
+    "raw_title": "LCI 359 Ó, vinde em humildade",
+    "lci_num": 359,
+    "version": null
+  },
+  {
+    "orig_page": 427,
+    "raw_num": 360,
+    "name": "Magnificat",
+    "raw_title": "LCI 360 Magnificat",
+    "lci_num": 360,
+    "version": null
+  },
+  {
+    "orig_page": 429,
+    "raw_num": 361,
+    "name": "Erguei os arcos triunfais",
+    "raw_title": "LCI 361 Erguei os arcos triunfais",
+    "lci_num": 361,
+    "version": null
+  },
+  {
+    "orig_page": 430,
+    "raw_num": 362,
+    "name": "A noite está findando",
+    "raw_title": "LCI 362 A noite está findando",
+    "lci_num": 362,
+    "version": null
+  },
+  {
+    "orig_page": 431,
+    "raw_num": 363,
+    "name": "Então se verá",
+    "raw_title": "LCI 363 Então se verá",
+    "lci_num": 363,
+    "version": null
+  },
+  {
+    "orig_page": 432,
+    "raw_num": 364,
+    "name": "Como hei de receber-te",
+    "raw_title": "LCI 364 Como hei de receber-te",
+    "lci_num": 364,
+    "version": null
+  },
+  {
+    "orig_page": 433,
+    "raw_num": 365,
+    "name": "Rejubila, filha de Sião",
+    "raw_title": "LCI 365 Rejubila, filha de Sião",
+    "lci_num": 365,
+    "version": null
+  },
+  {
+    "orig_page": 434,
+    "raw_num": 366,
+    "name": "Cantai, ó piedosos",
+    "raw_title": "LCI 366 Cantai, ó piedosos",
+    "lci_num": 366,
+    "version": null
+  },
+  {
+    "orig_page": 436,
+    "raw_num": 367,
+    "name": "Cristo, nome glorioso",
+    "raw_title": "LCI 367 Cristo, nome glorioso",
+    "lci_num": 367,
+    "version": null
+  },
+  {
+    "orig_page": 437,
+    "raw_num": 368,
+    "name": "Vem, Jesus criança",
+    "raw_title": "LCI 368 Vem, Jesus criança",
+    "lci_num": 368,
+    "version": null
+  },
+  {
+    "orig_page": 438,
+    "raw_num": 369,
+    "name": "Nasce Jesus",
+    "raw_title": "LCI 369 Nasce Jesus",
+    "lci_num": 369,
+    "version": null
+  },
+  {
+    "orig_page": 440,
+    "raw_num": 370,
+    "name": "Cantai, cristãos",
+    "raw_title": "LCI 370 Cantai, cristãos",
+    "lci_num": 370,
+    "version": null
+  },
+  {
+    "orig_page": 441,
+    "raw_num": 371,
+    "name": "Uma estrela brilhou lá no céu",
+    "raw_title": "LCI 371 Uma estrela brilhou lá no céu",
+    "lci_num": 371,
+    "version": null
+  },
+  {
+    "orig_page": 443,
+    "raw_num": 372,
+    "name": "Quero ir com os pastores",
+    "raw_title": "LCI 372 Quero ir com os pastores",
+    "lci_num": 372,
+    "version": null
+  },
+  {
+    "orig_page": 444,
+    "raw_num": 373,
+    "name": "Noite feliz",
+    "raw_title": "LCI 373 Noite feliz",
+    "lci_num": 373,
+    "version": null
+  },
+  {
+    "orig_page": 445,
+    "raw_num": 374,
+    "name": "Ó, venham, crianças",
+    "raw_title": "LCI 374 Ó, venham, crianças",
+    "lci_num": 374,
+    "version": null
+  },
+  {
+    "orig_page": 446,
+    "raw_num": 375,
+    "name": "Pastores, olhai",
+    "raw_title": "LCI 375 Pastores, olhai",
+    "lci_num": 375,
+    "version": null
+  },
+  {
+    "orig_page": 447,
+    "raw_num": 376,
+    "name": "Louvamos-te, Cristo",
+    "raw_title": "LCI 376 Louvamos-te, Cristo",
+    "lci_num": 376,
+    "version": null
+  },
+  {
+    "orig_page": 448,
+    "raw_num": 377,
+    "name": "Marchinha da estrela guia",
+    "raw_title": "LCI 377 Marchinha da estrela guia",
+    "lci_num": 377,
+    "version": null
+  },
+  {
+    "orig_page": 450,
+    "raw_num": 378,
+    "name": "Quem é o menino a repousar",
+    "raw_title": "LCI 378 Quem é o menino a repousar",
+    "lci_num": 378,
+    "version": null
+  },
+  {
+    "orig_page": 451,
+    "raw_num": 379,
+    "name": "Surgem anjos proclamando",
+    "raw_title": "LCI 379 Surgem anjos proclamando",
+    "lci_num": 379,
+    "version": null
+  },
+  {
+    "orig_page": 452,
+    "raw_num": 380,
+    "name": "Jesus nasceu",
+    "raw_title": "LCI 380 Jesus nasceu",
+    "lci_num": 380,
+    "version": null
+  },
+  {
+    "orig_page": 453,
+    "raw_num": 381,
+    "name": "Ó vinde, fiéis",
+    "raw_title": "LCI 381 Ó vinde, fiéis",
+    "lci_num": 381,
+    "version": null
+  },
+  {
+    "orig_page": 454,
+    "raw_num": 382,
+    "name": "Batem alegres os sinos",
+    "raw_title": "LCI 382 Batem alegres os sinos",
+    "lci_num": 382,
+    "version": null
+  },
+  {
+    "orig_page": 455,
+    "raw_num": 383,
+    "name": "Jubiloso, venturoso",
+    "raw_title": "LCI 383 Jubiloso, venturoso",
+    "lci_num": 383,
+    "version": null
+  },
+  {
+    "orig_page": 456,
+    "raw_num": 384,
+    "name": "Enquanto no campo",
+    "raw_title": "LCI 384 Enquanto no campo",
+    "lci_num": 384,
+    "version": null
+  },
+  {
+    "orig_page": 457,
+    "raw_num": 385,
+    "name": "Ó tempo santo de Natal",
+    "raw_title": "LCI 385 Ó tempo santo de Natal",
+    "lci_num": 385,
+    "version": null
+  },
+  {
+    "orig_page": 458,
+    "raw_num": 386,
+    "name": "Eu venho a vós dos altos céus",
+    "raw_title": "LCI 386 Eu venho a vós dos altos céus",
+    "lci_num": 386,
+    "version": null
+  },
+  {
+    "orig_page": 459,
+    "raw_num": 387,
+    "name": "Eis dos anjos",
+    "raw_title": "LCI 387 Eis dos anjos",
+    "lci_num": 387,
+    "version": null
+  },
+  {
+    "orig_page": 461,
+    "raw_num": 388,
+    "name": "Com júbilo cantai",
+    "raw_title": "LCI 388 Com júbilo cantai",
+    "lci_num": 388,
+    "version": null
+  },
+  {
+    "orig_page": 462,
+    "raw_num": 389,
+    "name": "Proclamaram anjos mil",
+    "raw_title": "LCI 389 Proclamaram anjos mil",
+    "lci_num": 389,
+    "version": null
+  },
+  {
+    "orig_page": 463,
+    "raw_num": 390,
+    "name": "Obrigado, Jesus, por nascer",
+    "raw_title": "LCI 390 Obrigado, Jesus, por nascer",
+    "lci_num": 390,
+    "version": null
+  },
+  {
+    "orig_page": 465,
+    "raw_num": 391,
+    "name": "Este é o dia do Senhor",
+    "raw_title": "LCI 391 Este é o dia do Senhor",
+    "lci_num": 391,
+    "version": null
+  },
+  {
+    "orig_page": 466,
+    "raw_num": 392,
+    "name": "Natal é tempo de alegria",
+    "raw_title": "LCI 392 Natal é tempo de alegria",
+    "lci_num": 392,
+    "version": null
+  },
+  {
+    "orig_page": 468,
+    "raw_num": 393,
+    "name": "Raiz tão pequenina",
+    "raw_title": "LCI 393 Raiz tão pequenina",
+    "lci_num": 393,
+    "version": null
+  },
+  {
+    "orig_page": 469,
+    "raw_num": 394,
+    "name": "Vinde a Cristo",
+    "raw_title": "LCI 394 Vinde a Cristo",
+    "lci_num": 394,
+    "version": null
+  },
+  {
+    "orig_page": 470,
+    "raw_num": 395,
+    "name": "Ao pé da manjedoura estou",
+    "raw_title": "LCI 395 Ao pé da manjedoura estou",
+    "lci_num": 395,
+    "version": null
+  },
+  {
+    "orig_page": 471,
+    "raw_num": 396,
+    "name": "Os olhos levantemos",
+    "raw_title": "LCI 396 Os olhos levantemos",
+    "lci_num": 396,
+    "version": null
+  },
+  {
+    "orig_page": 472,
+    "raw_num": 397,
+    "name": "O ano acaba de passar",
+    "raw_title": "LCI 397 O ano acaba de passar",
+    "lci_num": 397,
+    "version": null
+  },
+  {
+    "orig_page": 473,
+    "raw_num": 398,
+    "name": "No ano novo",
+    "raw_title": "LCI 398 No ano novo",
+    "lci_num": 398,
+    "version": null
+  },
+  {
+    "orig_page": 474,
+    "raw_num": 399,
+    "name": "De bons poderes",
+    "raw_title": "LCI 399 De bons poderes",
+    "lci_num": 399,
+    "version": null
+  },
+  {
+    "orig_page": 476,
+    "raw_num": 400,
+    "name": "Porque vimos sua estrela",
+    "raw_title": "LCI 400 Porque vimos sua estrela",
+    "lci_num": 400,
+    "version": null
+  },
+  {
+    "orig_page": 477,
+    "raw_num": 401,
+    "name": "Linda estrela, meu Jesus",
+    "raw_title": "LCI 401 Linda estrela, meu Jesus",
+    "lci_num": 401,
+    "version": null
+  },
+  {
+    "orig_page": 478,
+    "raw_num": 402,
+    "name": "Vem à Luz, alegremente",
+    "raw_title": "LCI 402 Vem à Luz, alegremente",
+    "lci_num": 402,
+    "version": null
+  },
+  {
+    "orig_page": 479,
+    "raw_num": 403,
+    "name": "Jesus, ó luz das gentes",
+    "raw_title": "LCI 403 Jesus, ó luz das gentes",
+    "lci_num": 403,
+    "version": null
+  },
+  {
+    "orig_page": 480,
+    "raw_num": 404,
+    "name": "Veio Jesus",
+    "raw_title": "LCI 404 Veio Jesus",
+    "lci_num": 404,
+    "version": null
+  },
+  {
+    "orig_page": 482,
+    "raw_num": 405,
+    "name": "Agradecemos-te, Jesus",
+    "raw_title": "LCI 405 Agradecemos-te, Jesus",
+    "lci_num": 405,
+    "version": null
+  },
+  {
+    "orig_page": 483,
+    "raw_num": 406,
+    "name": "Cristo entregou-se à morte",
+    "raw_title": "LCI 406 Cristo entregou-se à morte",
+    "lci_num": 406,
+    "version": null
+  },
+  {
+    "orig_page": 484,
+    "raw_num": 407,
+    "name": "Todos nós, contigo reunidos",
+    "raw_title": "LCI 407 Todos nós, contigo reunidos",
+    "lci_num": 407,
+    "version": null
+  },
+  {
+    "orig_page": 485,
+    "raw_num": 408,
+    "name": "Um desejo ardente",
+    "raw_title": "LCI 408 Um desejo ardente",
+    "lci_num": 408,
+    "version": null
+  },
+  {
+    "orig_page": 486,
+    "raw_num": 409,
+    "name": "Ó mundo, a tua vida",
+    "raw_title": "LCI 409 Ó mundo, a tua vida",
+    "lci_num": 409,
+    "version": null
+  },
+  {
+    "orig_page": 487,
+    "raw_num": 410,
+    "name": "Leva um cordeiro a transgressão",
+    "raw_title": "LCI 410 Leva um cordeiro a transgressão",
+    "lci_num": 410,
+    "version": null
+  },
+  {
+    "orig_page": 489,
+    "raw_num": 411,
+    "name": "Cristo, manancial da vida",
+    "raw_title": "LCI 411 Cristo, manancial da vida",
+    "lci_num": 411,
+    "version": null
+  },
+  {
+    "orig_page": 490,
+    "raw_num": 412,
+    "name": "Foi no Calvário",
+    "raw_title": "LCI 412 Foi no Calvário",
+    "lci_num": 412,
+    "version": null
+  },
+  {
+    "orig_page": 491,
+    "raw_num": 413,
+    "name": "Na cruz eu quero te saudar",
+    "raw_title": "LCI 413 Na cruz eu quero te saudar",
+    "lci_num": 413,
+    "version": null
+  },
+  {
+    "orig_page": 492,
+    "raw_num": 414,
+    "name": "Ó Jesus, Senhor amado",
+    "raw_title": "LCI 414 Ó Jesus, Senhor amado",
+    "lci_num": 414,
+    "version": null
+  },
+  {
+    "orig_page": 493,
+    "raw_num": 415,
+    "name": "Eis que aquele que adoramos",
+    "raw_title": "LCI 415 Eis que aquele que adoramos",
+    "lci_num": 415,
+    "version": null
+  },
+  {
+    "orig_page": 494,
+    "raw_num": 416,
+    "name": "A ti, hosana e glória",
+    "raw_title": "LCI 416 A ti, hosana e glória",
+    "lci_num": 416,
+    "version": null
+  },
+  {
+    "orig_page": 495,
+    "raw_num": 417,
+    "name": "Mantos e palmas",
+    "raw_title": "LCI 417 Mantos e palmas",
+    "lci_num": 417,
+    "version": null
+  },
+  {
+    "orig_page": 497,
+    "raw_num": 418,
+    "name": "Hosana ao Rei!",
+    "raw_title": "LCI 418 Hosana ao Rei!",
+    "lci_num": 418,
+    "version": null
+  },
+  {
+    "orig_page": 500,
+    "raw_num": 419,
+    "name": "Hosana, forte hosana",
+    "raw_title": "LCI 419 Hosana, forte hosana",
+    "lci_num": 419,
+    "version": null
+  },
+  {
+    "orig_page": 501,
+    "raw_num": 420,
+    "name": "Jesus o lar do céu deixou",
+    "raw_title": "LCI 420 Jesus o lar do céu deixou",
+    "lci_num": 420,
+    "version": null
+  },
+  {
+    "orig_page": 502,
+    "raw_num": 421,
+    "name": "Hosana hei!",
+    "raw_title": "LCI 421 Hosana hei!",
+    "lci_num": 421,
+    "version": null
+  },
+  {
+    "orig_page": 503,
+    "raw_num": 422,
+    "name": "Lava-pés",
+    "raw_title": "LCI 422 Lava-pés",
+    "lci_num": 422,
+    "version": null
+  },
+  {
+    "orig_page": 504,
+    "raw_num": 423,
+    "name": "Lembra de mim, Senhor",
+    "raw_title": "LCI 423 Lembra de mim, Senhor",
+    "lci_num": 423,
+    "version": null
+  },
+  {
+    "orig_page": 505,
+    "raw_num": 424,
+    "name": "Ó Jesus, teu sofrimento",
+    "raw_title": "LCI 424 Ó Jesus, teu sofrimento",
+    "lci_num": 424,
+    "version": null
+  },
+  {
+    "orig_page": 506,
+    "raw_num": 425,
+    "name": "Ó fronte ensanguentada",
+    "raw_title": "LCI 425 Ó fronte ensanguentada",
+    "lci_num": 425,
+    "version": null
+  },
+  {
+    "orig_page": 507,
+    "raw_num": 426,
+    "name": "Ó meu Jesus, que mal tu cometeste",
+    "raw_title": "LCI 426 Ó meu Jesus, que mal tu cometeste",
+    "lci_num": 426,
+    "version": null
+  },
+  {
+    "orig_page": 508,
+    "raw_num": 427,
+    "name": "Seu amor nos conquistou",
+    "raw_title": "LCI 427 Seu amor nos conquistou",
+    "lci_num": 427,
+    "version": null
+  },
+  {
+    "orig_page": 510,
+    "raw_num": 428,
+    "name": "Tu repousaste, meu Jesus",
+    "raw_title": "LCI 428 Tu repousaste, meu Jesus",
+    "lci_num": 428,
+    "version": null
+  },
+  {
+    "orig_page": 511,
+    "raw_num": 429,
+    "name": "A luz de Cristo",
+    "raw_title": "LCI 429 A luz de Cristo",
+    "lci_num": 429,
+    "version": null
+  },
+  {
+    "orig_page": 512,
+    "raw_num": 430,
+    "name": "Luz radiante",
+    "raw_title": "LCI 430 Luz radiante",
+    "lci_num": 430,
+    "version": null
+  },
+  {
+    "orig_page": 513,
+    "raw_num": 431,
+    "name": "Brilhe tua luz",
+    "raw_title": "LCI 431 Brilhe tua luz",
+    "lci_num": 431,
+    "version": null
+  },
+  {
+    "orig_page": 514,
+    "raw_num": 432,
+    "name": "Digno é Cristo",
+    "raw_title": "LCI 432 Digno é Cristo",
+    "lci_num": 432,
+    "version": null
+  },
+  {
+    "orig_page": 517,
+    "raw_num": 433,
+    "name": "Lucenário",
+    "raw_title": "LCI 433 Lucenário",
+    "lci_num": 433,
+    "version": null
+  },
+  {
+    "orig_page": 518,
+    "raw_num": 434,
+    "name": "Cristo venceu a morte",
+    "raw_title": "LCI 434 Cristo venceu a morte",
+    "lci_num": 434,
+    "version": null
+  },
+  {
+    "orig_page": 519,
+    "raw_num": 435,
+    "name": "Perdeu a morte o seu poder",
+    "raw_title": "LCI 435 Perdeu a morte o seu poder",
+    "lci_num": 435,
+    "version": null
+  },
+  {
+    "orig_page": 520,
+    "raw_num": 436,
+    "name": "Porque ele vive",
+    "raw_title": "LCI 436 Porque ele vive",
+    "lci_num": 436,
+    "version": null
+  },
+  {
+    "orig_page": 522,
+    "raw_num": 437,
+    "name": "Chegou a Páscoa",
+    "raw_title": "LCI 437 Chegou a Páscoa",
+    "lci_num": 437,
+    "version": null
+  },
+  {
+    "orig_page": 523,
+    "raw_num": 438,
+    "name": "Desperta em alegria",
+    "raw_title": "LCI 438 Desperta em alegria",
+    "lci_num": 438,
+    "version": null
+  },
+  {
+    "orig_page": 524,
+    "raw_num": 439,
+    "name": "Semente de libertação",
+    "raw_title": "LCI 439 Semente de libertação",
+    "lci_num": 439,
+    "version": null
+  },
+  {
+    "orig_page": 526,
+    "raw_num": 440,
+    "name": "Cantai e folgai",
+    "raw_title": "LCI 440 Cantai e folgai",
+    "lci_num": 440,
+    "version": null
+  },
+  {
+    "orig_page": 527,
+    "raw_num": 441,
+    "name": "Cristo ressuscitou",
+    "raw_title": "LCI 441 Cristo ressuscitou",
+    "lci_num": 441,
+    "version": null
+  },
+  {
+    "orig_page": 529,
+    "raw_num": 442,
+    "name": "Celebrai a Cristo, celebrai",
+    "raw_title": "LCI 442 Celebrai a Cristo, celebrai",
+    "lci_num": 442,
+    "version": null
+  },
+  {
+    "orig_page": 530,
+    "raw_num": 443,
+    "name": "Louvai a Deus em alta voz",
+    "raw_title": "LCI 443 Louvai a Deus em alta voz",
+    "lci_num": 443,
+    "version": null
+  },
+  {
+    "orig_page": 531,
+    "raw_num": 444,
+    "name": "Amanhaceu o novo dia",
+    "raw_title": "LCI 444 Amanhaceu o novo dia",
+    "lci_num": 444,
+    "version": null
+  },
+  {
+    "orig_page": 532,
+    "raw_num": 445,
+    "name": "Hoje eu estou muito alegre",
+    "raw_title": "LCI 445 Hoje eu estou muito alegre",
+    "lci_num": 445,
+    "version": null
+  },
+  {
+    "orig_page": 534,
+    "raw_num": 446,
+    "name": "Bem cedo, quando nasce a luz",
+    "raw_title": "LCI 446 Bem cedo, quando nasce a luz",
+    "lci_num": 446,
+    "version": null
+  },
+  {
+    "orig_page": 535,
+    "raw_num": 447,
+    "name": "Cristo vive e nós também",
+    "raw_title": "LCI 447 Cristo vive e nós também",
+    "lci_num": 447,
+    "version": null
+  },
+  {
+    "orig_page": 536,
+    "raw_num": 448,
+    "name": "Agradecemos-te, Jesus",
+    "raw_title": "LCI 448 Agradecemos-te, Jesus",
+    "lci_num": 448,
+    "version": null
+  },
+  {
+    "orig_page": 537,
+    "raw_num": 449,
+    "name": "Pàscoa é vida",
+    "raw_title": "LCI 449 Pàscoa é vida",
+    "lci_num": 449,
+    "version": null
+  },
+  {
+    "orig_page": 538,
+    "raw_num": 450,
+    "name": "Cristo está vivo",
+    "raw_title": "LCI 450 Cristo está vivo",
+    "lci_num": 450,
+    "version": null
+  },
+  {
+    "orig_page": 539,
+    "raw_num": 451,
+    "name": "Com alegria e com fervor",
+    "raw_title": "LCI 451 Com alegria e com fervor",
+    "lci_num": 451,
+    "version": null
+  },
+  {
+    "orig_page": 540,
+    "raw_num": 452,
+    "name": "Aqui ele não está",
+    "raw_title": "LCI 452 Aqui ele não está",
+    "lci_num": 452,
+    "version": null
+  },
+  {
+    "orig_page": 542,
+    "raw_num": 453,
+    "name": "Do sepulcro ressurgiu",
+    "raw_title": "LCI 453 Do sepulcro ressurgiu",
+    "lci_num": 453,
+    "version": null
+  },
+  {
+    "orig_page": 543,
+    "raw_num": 454,
+    "name": "Cristo ascendeu ao céu",
+    "raw_title": "LCI 454 Cristo ascendeu ao céu",
+    "lci_num": 454,
+    "version": null
+  },
+  {
+    "orig_page": 544,
+    "raw_num": 455,
+    "name": "Pela ascenção do meu Senhor",
+    "raw_title": "LCI 455 Pela ascenção do meu Senhor",
+    "lci_num": 455,
+    "version": null
+  },
+  {
+    "orig_page": 545,
+    "raw_num": 456,
+    "name": "Vem, Espírito de luz e amor",
+    "raw_title": "LCI 456 Vem, Espírito de luz e amor",
+    "lci_num": 456,
+    "version": null
+  },
+  {
+    "orig_page": 546,
+    "raw_num": 457,
+    "name": "Vem, hóspede bendito",
+    "raw_title": "LCI 457 Vem, hóspede bendito",
+    "lci_num": 457,
+    "version": null
+  },
+  {
+    "orig_page": 547,
+    "raw_num": 458,
+    "name": "Vem, Santo Espírito",
+    "raw_title": "LCI 458 Vem, Santo Espírito",
+    "lci_num": 458,
+    "version": null
+  },
+  {
+    "orig_page": 548,
+    "raw_num": 459,
+    "name": "Santo Espírito clemente",
+    "raw_title": "LCI 459 Santo Espírito clemente",
+    "lci_num": 459,
+    "version": null
+  },
+  {
+    "orig_page": 549,
+    "raw_num": 460,
+    "name": "Espírito Santo de Deus",
+    "raw_title": "LCI 460 Espírito Santo de Deus",
+    "lci_num": 460,
+    "version": null
+  },
+  {
+    "orig_page": 550,
+    "raw_num": 461,
+    "name": "Espírito, Verdade",
+    "raw_title": "LCI 461 Espírito, Verdade",
+    "lci_num": 461,
+    "version": null
+  },
+  {
+    "orig_page": 551,
+    "raw_num": 462,
+    "name": "Vem, Espírito divino",
+    "raw_title": "LCI 462 Vem, Espírito divino",
+    "lci_num": 462,
+    "version": null
+  },
+  {
+    "orig_page": 552,
+    "raw_num": 463,
+    "name": "Espírito, Deus, ó santo Senhor",
+    "raw_title": "LCI 463 Espírito, Deus, ó santo Senhor",
+    "lci_num": 463,
+    "version": null
+  },
+  {
+    "orig_page": 553,
+    "raw_num": 464,
+    "name": "Ó, vem, divino Criador",
+    "raw_title": "LCI 464 Ó, vem, divino Criador",
+    "lci_num": 464,
+    "version": null
+  },
+  {
+    "orig_page": 554,
+    "raw_num": 465,
+    "name": "Vem, Espírito da vida",
+    "raw_title": "LCI 465 Vem, Espírito da vida",
+    "lci_num": 465,
+    "version": null
+  },
+  {
+    "orig_page": 555,
+    "raw_num": 466,
+    "name": "Vento que anima e faz viver",
+    "raw_title": "LCI 466 Vento que anima e faz viver",
+    "lci_num": 466,
+    "version": null
+  },
+  {
+    "orig_page": 556,
+    "raw_num": 467,
+    "name": "Ó Santo Espírito de Deus",
+    "raw_title": "LCI 467 Ó Santo Espírito de Deus",
+    "lci_num": 467,
+    "version": null
+  },
+  {
+    "orig_page": 557,
+    "raw_num": 468,
+    "name": "Vem, Espírito Santo e vem iluminar",
+    "raw_title": "LCI 468 Vem, Espírito Santo e vem iluminar",
+    "lci_num": 468,
+    "version": null
+  },
+  {
+    "orig_page": 558,
+    "raw_num": 469,
+    "name": "Ó Santo Espírito do Senhor",
+    "raw_title": "LCI 469 Ó Santo Espírito do Senhor",
+    "lci_num": 469,
+    "version": null
+  },
+  {
+    "orig_page": 559,
+    "raw_num": 470,
+    "name": "Até aqui me trouxe Deus",
+    "raw_title": "LCI 470 Até aqui me trouxe Deus",
+    "lci_num": 470,
+    "version": null
+  },
+  {
+    "orig_page": 560,
+    "raw_num": 471,
+    "name": "Cantai alegremente",
+    "raw_title": "LCI 471 Cantai alegremente",
+    "lci_num": 471,
+    "version": null
+  },
+  {
+    "orig_page": 561,
+    "raw_num": 472,
+    "name": "Graças, Senhor, eu rendo",
+    "raw_title": "LCI 472 Graças, Senhor, eu rendo",
+    "lci_num": 472,
+    "version": null
+  },
+  {
+    "orig_page": 562,
+    "raw_num": 473,
+    "name": "Nossa vida preciosa",
+    "raw_title": "LCI 473 Nossa vida preciosa",
+    "lci_num": 473,
+    "version": null
+  },
+  {
+    "orig_page": 563,
+    "raw_num": 474,
+    "name": "Ó terras, todas celebrai",
+    "raw_title": "LCI 474 Ó terras, todas celebrai",
+    "lci_num": 474,
+    "version": null
+  },
+  {
+    "orig_page": 564,
+    "raw_num": 475,
+    "name": "Graças rendei a Deus",
+    "raw_title": "LCI 475 Graças rendei a Deus",
+    "lci_num": 475,
+    "version": null
+  },
+  {
+    "orig_page": 565,
+    "raw_num": 476,
+    "name": "Como dar graças?",
+    "raw_title": "LCI 476 Como dar graças?",
+    "lci_num": 476,
+    "version": null
+  },
+  {
+    "orig_page": 567,
+    "raw_num": 477,
+    "name": "Obrigado, Pai Celeste",
+    "raw_title": "LCI 477 Obrigado, Pai Celeste",
+    "lci_num": 477,
+    "version": null
+  },
+  {
+    "orig_page": 568,
+    "raw_num": 478,
+    "name": "Damos graças ao Senhor",
+    "raw_title": "LCI 478 Damos graças ao Senhor",
+    "lci_num": 478,
+    "version": null
+  },
+  {
+    "orig_page": 569,
+    "raw_num": 479,
+    "name": "Graças dou por esta vida",
+    "raw_title": "LCI 479 Graças dou por esta vida",
+    "lci_num": 479,
+    "version": null
+  },
+  {
+    "orig_page": 570,
+    "raw_num": 480,
+    "name": "Se Deus não nos fortalecer",
+    "raw_title": "LCI 480 Se Deus não nos fortalecer",
+    "lci_num": 480,
+    "version": null
+  },
+  {
+    "orig_page": 571,
+    "raw_num": 481,
+    "name": "Deus é castelo forte e bom",
+    "raw_title": "LCI 481 Deus é castelo forte e bom",
+    "lci_num": 481,
+    "version": null
+  },
+  {
+    "orig_page": 573,
+    "raw_num": 482,
+    "name": "Deus é castelo forte e bom",
+    "raw_title": "LCI 482 Deus é castelo forte e bom",
+    "lci_num": 482,
+    "version": null
+  },
+  {
+    "orig_page": 574,
+    "raw_num": 483,
+    "name": "Se com tua boca confessares",
+    "raw_title": "LCI 483 Se com tua boca confessares",
+    "lci_num": 483,
+    "version": null
+  },
+  {
+    "orig_page": 576,
+    "raw_num": 484,
+    "name": "Cristãos, alegres jubilai",
+    "raw_title": "LCI 484 Cristãos, alegres jubilai",
+    "lci_num": 484,
+    "version": null
+  },
+  {
+    "orig_page": 577,
+    "raw_num": 485,
+    "name": "Só em Deus confia",
+    "raw_title": "LCI 485 Só em Deus confia",
+    "lci_num": 485,
+    "version": null
+  },
+  {
+    "orig_page": 579,
+    "raw_num": 486,
+    "name": "Minha alma entoa um hino",
+    "raw_title": "LCI 486 Minha alma entoa um hino",
+    "lci_num": 486,
+    "version": null
+  },
+  {
+    "orig_page": 580,
+    "raw_num": 487,
+    "name": "Ó minha alegria",
+    "raw_title": "LCI 487 Ó minha alegria",
+    "lci_num": 487,
+    "version": null
+  },
+  {
+    "orig_page": 582,
+    "raw_num": 488,
+    "name": "Deus dos antigos",
+    "raw_title": "LCI 488 Deus dos antigos",
+    "lci_num": 488,
+    "version": null
+  },
+  {
+    "orig_page": 583,
+    "raw_num": 489,
+    "name": "Em todo o meu trabalho",
+    "raw_title": "LCI 489 Em todo o meu trabalho",
+    "lci_num": 489,
+    "version": null
+  },
+  {
+    "orig_page": 585,
+    "raw_num": 490,
+    "name": "Louvor e glória demos",
+    "raw_title": "LCI 490 Louvor e glória demos",
+    "lci_num": 490,
+    "version": null
+  },
+  {
+    "orig_page": 586,
+    "raw_num": 491,
+    "name": "Senhor Jesus, eu clamo a ti",
+    "raw_title": "LCI 491 Senhor Jesus, eu clamo a ti",
+    "lci_num": 491,
+    "version": null
+  },
+  {
+    "orig_page": 588,
+    "raw_num": 492,
+    "name": "Se não nos amparasse Deus",
+    "raw_title": "LCI 492 Se não nos amparasse Deus",
+    "lci_num": 492,
+    "version": null
+  },
+  {
+    "orig_page": 589,
+    "raw_num": 493,
+    "name": "Sol da graça, lu de amor",
+    "raw_title": "LCI 493 Sol da graça, lu de amor",
+    "lci_num": 493,
+    "version": null
+  },
+  {
+    "orig_page": 590,
+    "raw_num": 494,
+    "name": "Conosco seja a graça",
+    "raw_title": "LCI 494 Conosco seja a graça",
+    "lci_num": 494,
+    "version": null
+  },
+  {
+    "orig_page": 591,
+    "raw_num": 495,
+    "name": "Se Deus está comigo",
+    "raw_title": "LCI 495 Se Deus está comigo",
+    "lci_num": 495,
+    "version": null
+  },
+  {
+    "orig_page": 593,
+    "raw_num": 496,
+    "name": "Dai graças ao Senhor",
+    "raw_title": "LCI 496 Dai graças ao Senhor",
+    "lci_num": 496,
+    "version": null
+  },
+  {
+    "orig_page": 594,
+    "raw_num": 497,
+    "name": "O dia nasce com fulgor",
+    "raw_title": "LCI 497 O dia nasce com fulgor",
+    "lci_num": 497,
+    "version": null
+  },
+  {
+    "orig_page": 595,
+    "raw_num": 498,
+    "name": "Conosco fica, fiel Jesus",
+    "raw_title": "LCI 498 Conosco fica, fiel Jesus",
+    "lci_num": 498,
+    "version": null
+  },
+  {
+    "orig_page": 596,
+    "raw_num": 499,
+    "name": "Quem no mundo há de magoar-me?",
+    "raw_title": "LCI 499 Quem no mundo há de magoar-me?",
+    "lci_num": 499,
+    "version": null
+  },
+  {
+    "orig_page": 597,
+    "raw_num": 500,
+    "name": "Chegou a nós a salvação",
+    "raw_title": "LCI 500 Chegou a nós a salvação",
+    "lci_num": 500,
+    "version": null
+  },
+  {
+    "orig_page": 598,
+    "raw_num": 501,
+    "name": "Louvor cantai de coração",
+    "raw_title": "LCI 501 Louvor cantai de coração",
+    "lci_num": 501,
+    "version": null
+  },
+  {
+    "orig_page": 600,
+    "raw_num": 502,
+    "name": "Ó alegria, vem, alumia",
+    "raw_title": "LCI 502 Ó alegria, vem, alumia",
+    "lci_num": 502,
+    "version": null
+  },
+  {
+    "orig_page": 602,
+    "raw_num": 503,
+    "name": "Quem só em Deus, o Pai, confia",
+    "raw_title": "LCI 503 Quem só em Deus, o Pai, confia",
+    "lci_num": 503,
+    "version": null
+  },
+  {
+    "orig_page": 603,
+    "raw_num": 504,
+    "name": "Graça divina",
+    "raw_title": "LCI 504 Graça divina",
+    "lci_num": 504,
+    "version": null
+  },
+  {
+    "orig_page": 604,
+    "raw_num": 505,
+    "name": "Preserva em tua graça",
+    "raw_title": "LCI 505 Preserva em tua graça",
+    "lci_num": 505,
+    "version": null
+  },
+  {
+    "orig_page": 605,
+    "raw_num": 506,
+    "name": "A Deus rendei louvores",
+    "raw_title": "LCI 506 A Deus rendei louvores",
+    "lci_num": 506,
+    "version": null
+  },
+  {
+    "orig_page": 607,
+    "raw_num": 507,
+    "name": "Santo amor",
+    "raw_title": "LCI 507 Santo amor",
+    "lci_num": 507,
+    "version": null
+  },
+  {
+    "orig_page": 608,
+    "raw_num": 508,
+    "name": "Amor que nos salva",
+    "raw_title": "LCI 508 Amor que nos salva",
+    "lci_num": 508,
+    "version": null
+  },
+  {
+    "orig_page": 610,
+    "raw_num": 509,
+    "name": "A Jesus só pertencemos",
+    "raw_title": "LCI 509 A Jesus só pertencemos",
+    "lci_num": 509,
+    "version": null
+  },
+  {
+    "orig_page": 612,
+    "raw_num": 510,
+    "name": "Irei por onde Deus quiser",
+    "raw_title": "LCI 510 Irei por onde Deus quiser",
+    "lci_num": 510,
+    "version": null
+  },
+  {
+    "orig_page": 614,
+    "raw_num": 511,
+    "name": "Alma, bendize o Senhor",
+    "raw_title": "LCI 511 Alma, bendize o Senhor",
+    "lci_num": 511,
+    "version": null
+  },
+  {
+    "orig_page": 615,
+    "raw_num": 512,
+    "name": "Segui-me, sou Cristo",
+    "raw_title": "LCI 512 Segui-me, sou Cristo",
+    "lci_num": 512,
+    "version": null
+  },
+  {
+    "orig_page": 616,
+    "raw_num": 513,
+    "name": "Deus o teu verbo",
+    "raw_title": "LCI 513 Deus o teu verbo",
+    "lci_num": 513,
+    "version": null
+  },
+  {
+    "orig_page": 617,
+    "raw_num": 514,
+    "name": "De Deus não me desvio",
+    "raw_title": "LCI 514 De Deus não me desvio",
+    "lci_num": 514,
+    "version": null
+  },
+  {
+    "orig_page": 618,
+    "raw_num": 515,
+    "name": "Deus Filho, Jesus Cristo",
+    "raw_title": "LCI 515 Deus Filho, Jesus Cristo",
+    "lci_num": 515,
+    "version": null
+  },
+  {
+    "orig_page": 619,
+    "raw_num": 503,
+    "name": "Quem só em Deus, o Pai, confia",
+    "raw_title": "LCI 503 Quem só em Deus, o Pai, confia",
+    "lci_num": 516,
+    "version": null
+  },
+  {
+    "orig_page": 620,
+    "raw_num": 517,
+    "name": "Com gratidão ao nosso Deus",
+    "raw_title": "LCI 517 Com gratidão ao nosso Deus",
+    "lci_num": 517,
+    "version": null
+  },
+  {
+    "orig_page": 621,
+    "raw_num": 518,
+    "name": "Bendito aquele que anda",
+    "raw_title": "LCI 518 Bendito aquele que anda",
+    "lci_num": 518,
+    "version": null
+  },
+  {
+    "orig_page": 622,
+    "raw_num": 519,
+    "name": "Jesus Cristo é Rei e Senhor",
+    "raw_title": "LCI 519 Jesus Cristo é Rei e Senhor",
+    "lci_num": 519,
+    "version": null
+  },
+  {
+    "orig_page": 623,
+    "raw_num": 520,
+    "name": "Reina em mim",
+    "raw_title": "LCI 520 Reina em mim",
+    "lci_num": 520,
+    "version": null
+  },
+  {
+    "orig_page": 624,
+    "raw_num": 521,
+    "name": "\"Acordai!\" A sentinela",
+    "raw_title": "LCI 521 \"Acordai!\" A sentinela",
+    "lci_num": 521,
+    "version": null
+  },
+  {
+    "orig_page": 626,
+    "raw_num": 522,
+    "name": "Jesus Cristo, esperança para o mundo",
+    "raw_title": "LCI 522 Jesus Cristo, esperança para o mundo",
+    "lci_num": 522,
+    "version": null
+  },
+  {
+    "orig_page": 628,
+    "raw_num": 523,
+    "name": "Jesus Cristo reina em glória",
+    "raw_title": "LCI 523 Jesus Cristo reina em glória",
+    "lci_num": 523,
+    "version": null
+  },
+  {
+    "orig_page": 629,
+    "raw_num": 524,
+    "name": "Xote da vitória",
+    "raw_title": "LCI 524 Xote da vitória",
+    "lci_num": 524,
+    "version": null
+  },
+  {
+    "orig_page": 631,
+    "raw_num": 525,
+    "name": "Um rebanho e um pastor",
+    "raw_title": "LCI 525 Um rebanho e um pastor",
+    "lci_num": 525,
+    "version": null
+  },
+  {
+    "orig_page": 632,
+    "raw_num": 526,
+    "name": "Glória pra sempre",
+    "raw_title": "LCI 526 Glória pra sempre",
+    "lci_num": 526,
+    "version": null
+  },
+  {
+    "orig_page": 634,
+    "raw_num": 527,
+    "name": "Rei soberano",
+    "raw_title": "LCI 527 Rei soberano",
+    "lci_num": 527,
+    "version": null
+  },
+  {
+    "orig_page": 635,
+    "raw_num": 528,
+    "name": "Deus é Senhor, nosso Rei",
+    "raw_title": "LCI 528 Deus é Senhor, nosso Rei",
+    "lci_num": 528,
+    "version": null
+  },
+  {
+    "orig_page": 637,
+    "raw_num": 529,
+    "name": "A noite termina",
+    "raw_title": "LCI 529 A noite termina",
+    "lci_num": 529,
+    "version": null
+  },
+  {
+    "orig_page": 638,
+    "raw_num": 530,
+    "name": "Vós, criaturas",
+    "raw_title": "LCI 530 Vós, criaturas",
+    "lci_num": 530,
+    "version": null
+  },
+  {
+    "orig_page": 639,
+    "raw_num": 531,
+    "name": "Nas asas do vento",
+    "raw_title": "LCI 531 Nas asas do vento",
+    "lci_num": 531,
+    "version": null
+  },
+  {
+    "orig_page": 641,
+    "raw_num": 532,
+    "name": "Arrumando o Mundo",
+    "raw_title": "LCI 532 Arrumando o Mundo",
+    "lci_num": 532,
+    "version": null
+  },
+  {
+    "orig_page": 642,
+    "raw_num": 533,
+    "name": "Casa na areia",
+    "raw_title": "LCI 533 Casa na areia",
+    "lci_num": 533,
+    "version": null
+  },
+  {
+    "orig_page": 644,
+    "raw_num": 534,
+    "name": "É bom dar graças",
+    "raw_title": "LCI 534 É bom dar graças",
+    "lci_num": 534,
+    "version": null
+  },
+  {
+    "orig_page": 645,
+    "raw_num": 535,
+    "name": "Crescendo",
+    "raw_title": "LCI 535 Crescendo",
+    "lci_num": 535,
+    "version": null
+  },
+  {
+    "orig_page": 646,
+    "raw_num": 536,
+    "name": "Quando você se sentir sozinho",
+    "raw_title": "LCI 536 Quando você se sentir sozinho",
+    "lci_num": 536,
+    "version": null
+  },
+  {
+    "orig_page": 647,
+    "raw_num": 537,
+    "name": "Meu barco é pequeno",
+    "raw_title": "LCI 537 Meu barco é pequeno",
+    "lci_num": 537,
+    "version": null
+  },
+  {
+    "orig_page": 648,
+    "raw_num": 538,
+    "name": "A chuva",
+    "raw_title": "LCI 538 A chuva",
+    "lci_num": 538,
+    "version": null
+  },
+  {
+    "orig_page": 650,
+    "raw_num": 539,
+    "name": "Venham a Cristo",
+    "raw_title": "LCI 539 Venham a Cristo",
+    "lci_num": 539,
+    "version": null
+  },
+  {
+    "orig_page": 651,
+    "raw_num": 540,
+    "name": "Pingos de chuva",
+    "raw_title": "LCI 540 Pingos de chuva",
+    "lci_num": 540,
+    "version": null
+  },
+  {
+    "orig_page": 652,
+    "raw_num": 541,
+    "name": "Deus querido",
+    "raw_title": "LCI 541 Deus querido",
+    "lci_num": 541,
+    "version": null
+  },
+  {
+    "orig_page": 653,
+    "raw_num": 542,
+    "name": "Jesus entre nós",
+    "raw_title": "LCI 542 Jesus entre nós",
+    "lci_num": 542,
+    "version": null
+  },
+  {
+    "orig_page": 655,
+    "raw_num": 543,
+    "name": "Ouro e prata",
+    "raw_title": "LCI 543 Ouro e prata",
+    "lci_num": 543,
+    "version": null
+  },
+  {
+    "orig_page": 656,
+    "raw_num": 544,
+    "name": "Meu Deus é bom pra mim",
+    "raw_title": "LCI 544 Meu Deus é bom pra mim",
+    "lci_num": 544,
+    "version": null
+  },
+  {
+    "orig_page": 657,
+    "raw_num": 545,
+    "name": "Deus te ama e eu te amo",
+    "raw_title": "LCI 545 Deus te ama e eu te amo",
+    "lci_num": 545,
+    "version": null
+  },
+  {
+    "orig_page": 658,
+    "raw_num": 546,
+    "name": "Se eu fosse um elefante",
+    "raw_title": "LCI 546 Se eu fosse um elefante",
+    "lci_num": 546,
+    "version": null
+  },
+  {
+    "orig_page": 660,
+    "raw_num": 547,
+    "name": "Sabes quantas estrelinhas",
+    "raw_title": "LCI 547 Sabes quantas estrelinhas",
+    "lci_num": 547,
+    "version": null
+  },
+  {
+    "orig_page": 661,
+    "raw_num": 548,
+    "name": "Três palavrinhas só",
+    "raw_title": "LCI 548 Três palavrinhas só",
+    "lci_num": 548,
+    "version": null
+  },
+  {
+    "orig_page": 662,
+    "raw_num": 549,
+    "name": "Eu preciso de você",
+    "raw_title": "LCI 549 Eu preciso de você",
+    "lci_num": 549,
+    "version": null
+  },
+  {
+    "orig_page": 664,
+    "raw_num": 550,
+    "name": "Quem conhece o velho Abraão",
+    "raw_title": "LCI 550 Quem conhece o velho Abraão",
+    "lci_num": 550,
+    "version": null
+  },
+  {
+    "orig_page": 665,
+    "raw_num": 551,
+    "name": "Eis a igrejinha",
+    "raw_title": "LCI 551 Eis a igrejinha",
+    "lci_num": 551,
+    "version": null
+  },
+  {
+    "orig_page": 666,
+    "raw_num": 552,
+    "name": "Pedro, Tiago e João",
+    "raw_title": "LCI 552 Pedro, Tiago e João",
+    "lci_num": 552,
+    "version": null
+  },
+  {
+    "orig_page": 667,
+    "raw_num": 553,
+    "name": "Alegria do Senhor",
+    "raw_title": "LCI 553 Alegria do Senhor",
+    "lci_num": 553,
+    "version": null
+  },
+  {
+    "orig_page": 668,
+    "raw_num": 554,
+    "name": "Nós somos crianças do Reino",
+    "raw_title": "LCI 554 Nós somos crianças do Reino",
+    "lci_num": 554,
+    "version": null
+  },
+  {
+    "orig_page": 669,
+    "raw_num": 555,
+    "name": "Num berço de palhas",
+    "raw_title": "LCI 555 Num berço de palhas",
+    "lci_num": 555,
+    "version": null
+  },
+  {
+    "orig_page": 670,
+    "raw_num": 556,
+    "name": "O mundo pede paz",
+    "raw_title": "LCI 556 O mundo pede paz",
+    "lci_num": 556,
+    "version": null
+  },
+  {
+    "orig_page": 671,
+    "raw_num": 557,
+    "name": "Cidade da paz",
+    "raw_title": "LCI 557 Cidade da paz",
+    "lci_num": 557,
+    "version": null
+  },
+  {
+    "orig_page": 673,
+    "raw_num": 558,
+    "name": "Haja paz na terra",
+    "raw_title": "LCI 558 Haja paz na terra",
+    "lci_num": 558,
+    "version": null
+  },
+  {
+    "orig_page": 675,
+    "raw_num": 559,
+    "name": "Sim, vale a pena viver",
+    "raw_title": "LCI 559 Sim, vale a pena viver",
+    "lci_num": 559,
+    "version": null
+  },
+  {
+    "orig_page": 677,
+    "raw_num": 560,
+    "name": "Unidos, unidos",
+    "raw_title": "LCI 560 Unidos, unidos",
+    "lci_num": 560,
+    "version": null
+  },
+  {
+    "orig_page": 679,
+    "raw_num": 561,
+    "name": "Em paz",
+    "raw_title": "LCI 561 Em paz",
+    "lci_num": 561,
+    "version": null
+  },
+  {
+    "orig_page": 682,
+    "raw_num": 562,
+    "name": "Transforma, Senhor",
+    "raw_title": "LCI 562 Transforma, Senhor",
+    "lci_num": 562,
+    "version": null
+  },
+  {
+    "orig_page": 683,
+    "raw_num": 563,
+    "name": "Barnabé",
+    "raw_title": "LCI 563 Barnabé",
+    "lci_num": 563,
+    "version": null
+  },
+  {
+    "orig_page": 685,
+    "raw_num": 564,
+    "name": "Abre nossos olhos",
+    "raw_title": "LCI 564 Abre nossos olhos",
+    "lci_num": 564,
+    "version": null
+  },
+  {
+    "orig_page": 686,
+    "raw_num": 565,
+    "name": "Diaconia",
+    "raw_title": "LCI 565 Diaconia",
+    "lci_num": 565,
+    "version": null
+  },
+  {
+    "orig_page": 688,
+    "raw_num": 566,
+    "name": "Que estou fazendo?",
+    "raw_title": "LCI 566 Que estou fazendo?",
+    "lci_num": 566,
+    "version": null
+  },
+  {
+    "orig_page": 689,
+    "raw_num": 567,
+    "name": "Canção do cuidado",
+    "raw_title": "LCI 567 Canção do cuidado",
+    "lci_num": 567,
+    "version": null
+  },
+  {
+    "orig_page": 691,
+    "raw_num": 568,
+    "name": "Nem só palavra é o amor",
+    "raw_title": "LCI 568 Nem só palavra é o amor",
+    "lci_num": 568,
+    "version": null
+  },
+  {
+    "orig_page": 692,
+    "raw_num": 569,
+    "name": "Com júbilo vivei a vossa vida",
+    "raw_title": "LCI 569 Com júbilo vivei a vossa vida",
+    "lci_num": 569,
+    "version": null
+  },
+  {
+    "orig_page": 693,
+    "raw_num": 570,
+    "name": "Partilhar compaixão",
+    "raw_title": "LCI 570 Partilhar compaixão",
+    "lci_num": 570,
+    "version": null
+  },
+  {
+    "orig_page": 694,
+    "raw_num": 571,
+    "name": "Viver com Jesus",
+    "raw_title": "LCI 571 Viver com Jesus",
+    "lci_num": 571,
+    "version": null
+  },
+  {
+    "orig_page": 695,
+    "raw_num": 572,
+    "name": "No Espírito unidos",
+    "raw_title": "LCI 572 No Espírito unidos",
+    "lci_num": 572,
+    "version": null
+  },
+  {
+    "orig_page": 696,
+    "raw_num": 573,
+    "name": "Da Igreja é fundamento",
+    "raw_title": "LCI 573 Da Igreja é fundamento",
+    "lci_num": 573,
+    "version": null
+  },
+  {
+    "orig_page": 697,
+    "raw_num": 574,
+    "name": "Adoração",
+    "raw_title": "LCI 574 Adoração",
+    "lci_num": 574,
+    "version": null
+  },
+  {
+    "orig_page": 699,
+    "raw_num": 575,
+    "name": "Canção da caminhada",
+    "raw_title": "LCI 575 Canção da caminhada",
+    "lci_num": 575,
+    "version": null
+  },
+  {
+    "orig_page": 700,
+    "raw_num": 576,
+    "name": "Jesus, pastor amado",
+    "raw_title": "LCI 576 Jesus, pastor amado",
+    "lci_num": 576,
+    "version": null
+  },
+  {
+    "orig_page": 702,
+    "raw_num": 577,
+    "name": "Qual barco singra pelo mar",
+    "raw_title": "LCI 577 Qual barco singra pelo mar",
+    "lci_num": 577,
+    "version": null
+  },
+  {
+    "orig_page": 705,
+    "raw_num": 578,
+    "name": "Um só rebanho",
+    "raw_title": "LCI 578 Um só rebanho",
+    "lci_num": 578,
+    "version": null
+  },
+  {
+    "orig_page": 706,
+    "raw_num": 579,
+    "name": "Muitos vão te louvar",
+    "raw_title": "LCI 579 Muitos vão te louvar",
+    "lci_num": 579,
+    "version": null
+  },
+  {
+    "orig_page": 708,
+    "raw_num": 580,
+    "name": "O povo de Deus",
+    "raw_title": "LCI 580 O povo de Deus",
+    "lci_num": 580,
+    "version": null
+  },
+  {
+    "orig_page": 710,
+    "raw_num": 581,
+    "name": "Deus sempre me ama",
+    "raw_title": "LCI 581 Deus sempre me ama",
+    "lci_num": 581,
+    "version": null
+  },
+  {
+    "orig_page": 711,
+    "raw_num": 582,
+    "name": "Há sinais de paz e de graça",
+    "raw_title": "LCI 582 Há sinais de paz e de graça",
+    "lci_num": 582,
+    "version": null
+  },
+  {
+    "orig_page": 712,
+    "raw_num": 583,
+    "name": "Ó Deus, benigno Deus",
+    "raw_title": "LCI 583 Ó Deus, benigno Deus",
+    "lci_num": 583,
+    "version": null
+  },
+  {
+    "orig_page": 713,
+    "raw_num": 584,
+    "name": "Pedro, Pedro, Pedro",
+    "raw_title": "LCI 584 Pedro, Pedro, Pedro",
+    "lci_num": 584,
+    "version": null
+  },
+  {
+    "orig_page": 715,
+    "raw_num": 585,
+    "name": "Foi na cruz",
+    "raw_title": "LCI 585 Foi na cruz",
+    "lci_num": 585,
+    "version": null
+  },
+  {
+    "orig_page": 717,
+    "raw_num": 586,
+    "name": "Convite à liberdade",
+    "raw_title": "LCI 586 Convite à liberdade",
+    "lci_num": 586,
+    "version": null
+  },
+  {
+    "orig_page": 719,
+    "raw_num": 587,
+    "name": "Tal qual estou",
+    "raw_title": "LCI 587 Tal qual estou",
+    "lci_num": 587,
+    "version": null
+  },
+  {
+    "orig_page": 720,
+    "raw_num": 588,
+    "name": "Quem quer cantar o amor",
+    "raw_title": "LCI 588 Quem quer cantar o amor",
+    "lci_num": 588,
+    "version": null
+  },
+  {
+    "orig_page": 721,
+    "raw_num": 589,
+    "name": "Deus fará que tua vida",
+    "raw_title": "LCI 589 Deus fará que tua vida",
+    "lci_num": 589,
+    "version": null
+  },
+  {
+    "orig_page": 722,
+    "raw_num": 590,
+    "name": "Quão bondoso amigo és Cristo",
+    "raw_title": "LCI 590 Quão bondoso amigo és Cristo",
+    "lci_num": 590,
+    "version": null
+  },
+  {
+    "orig_page": 723,
+    "raw_num": 591,
+    "name": "Arde a voz em meu peito",
+    "raw_title": "LCI 591 Arde a voz em meu peito",
+    "lci_num": 591,
+    "version": null
+  },
+  {
+    "orig_page": 724,
+    "raw_num": 592,
+    "name": "A nova canção",
+    "raw_title": "LCI 592 A nova canção",
+    "lci_num": 592,
+    "version": null
+  },
+  {
+    "orig_page": 726,
+    "raw_num": 593,
+    "name": "Cumbayá",
+    "raw_title": "LCI 593 Cumbayá",
+    "lci_num": 593,
+    "version": null
+  },
+  {
+    "orig_page": 727,
+    "raw_num": 594,
+    "name": "Eu quero pertencer-te",
+    "raw_title": "LCI 594 Eu quero pertencer-te",
+    "lci_num": 594,
+    "version": null
+  },
+  {
+    "orig_page": 728,
+    "raw_num": 595,
+    "name": "Nada te turbe",
+    "raw_title": "LCI 595 Nada te turbe",
+    "lci_num": 595,
+    "version": null
+  },
+  {
+    "orig_page": 729,
+    "raw_num": 596,
+    "name": "Mutirão da vida",
+    "raw_title": "LCI 596 Mutirão da vida",
+    "lci_num": 596,
+    "version": null
+  },
+  {
+    "orig_page": 731,
+    "raw_num": 597,
+    "name": "Como é doce a comunhão",
+    "raw_title": "LCI 597 Como é doce a comunhão",
+    "lci_num": 597,
+    "version": null
+  },
+  {
+    "orig_page": 732,
+    "raw_num": 598,
+    "name": "Ó Senhor dos altos céus",
+    "raw_title": "LCI 598 Ó Senhor dos altos céus",
+    "lci_num": 598,
+    "version": null
+  },
+  {
+    "orig_page": 733,
+    "raw_num": 599,
+    "name": "Sede unidos no Senhor",
+    "raw_title": "599 Sede unidos no Senhor",
+    "lci_num": 599,
+    "version": null
+  },
+  {
+    "orig_page": 734,
+    "raw_num": 600,
+    "name": "Sou cordeiro de Jesus",
+    "raw_title": "LCI 600 Sou cordeiro de Jesus",
+    "lci_num": 600,
+    "version": null
+  },
+  {
+    "orig_page": 735,
+    "raw_num": 601,
+    "name": "Alto preço",
+    "raw_title": "LCI 601 Alto preço",
+    "lci_num": 601,
+    "version": null
+  },
+  {
+    "orig_page": 738,
+    "raw_num": 602,
+    "name": "Ó minha alma espera",
+    "raw_title": "LCI 602 Ó minha alma espera",
+    "lci_num": 602,
+    "version": null
+  },
+  {
+    "orig_page": 739,
+    "raw_num": 603,
+    "name": "Louvado sejas, Pai e Deus",
+    "raw_title": "LCI 603 Louvado sejas, Pai e Deus",
+    "lci_num": 603,
+    "version": null
+  },
+  {
+    "orig_page": 740,
+    "raw_num": 604,
+    "name": "Guia-nos, Jesus",
+    "raw_title": "LCI 604 Guia-nos, Jesus",
+    "lci_num": 604,
+    "version": null
+  },
+  {
+    "orig_page": 741,
+    "raw_num": 605,
+    "name": "Momento novo",
+    "raw_title": "LCI 605 Momento novo",
+    "lci_num": 605,
+    "version": null
+  },
+  {
+    "orig_page": 742,
+    "raw_num": 606,
+    "name": "Sempre quero estar contigo",
+    "raw_title": "LCI 606 Sempre quero estar contigo",
+    "lci_num": 606,
+    "version": null
+  },
+  {
+    "orig_page": 743,
+    "raw_num": 607,
+    "name": "Sempre quero estar contigo",
+    "raw_title": "LCI 607 Sempre quero estar contigo",
+    "lci_num": 607,
+    "version": null
+  },
+  {
+    "orig_page": 744,
+    "raw_num": 608,
+    "name": "Eu canto",
+    "raw_title": "LCI 608 Eu canto",
+    "lci_num": 608,
+    "version": null
+  },
+  {
+    "orig_page": 745,
+    "raw_num": 609,
+    "name": "Palavra não foi feita",
+    "raw_title": "LCI 609 Palavra não foi feita",
+    "lci_num": 609,
+    "version": null
+  },
+  {
+    "orig_page": 747,
+    "raw_num": 610,
+    "name": "Senhor, porque me guarda",
+    "raw_title": "LCI 610 Senhor, porque me guarda",
+    "lci_num": 610,
+    "version": null
+  },
+  {
+    "orig_page": 748,
+    "raw_num": 611,
+    "name": "Ó que mil línguas eu tivesse",
+    "raw_title": "LCI 611 Ó que mil línguas eu tivesse",
+    "lci_num": 611,
+    "version": null
+  },
+  {
+    "orig_page": 750,
+    "raw_num": 612,
+    "name": "Segura na mão de Deus",
+    "raw_title": "LCI 612 Segura na mão de Deus",
+    "lci_num": 612,
+    "version": null
+  },
+  {
+    "orig_page": 752,
+    "raw_num": 613,
+    "name": "Canto de esperança",
+    "raw_title": "613 Canto de esperança",
+    "lci_num": 613,
+    "version": null
+  },
+  {
+    "orig_page": 754,
+    "raw_num": 614,
+    "name": "Em nada ponho a minha fé",
+    "raw_title": "LCI 614 Em nada ponho a minha fé",
+    "lci_num": 614,
+    "version": null
+  },
+  {
+    "orig_page": 755,
+    "raw_num": 615,
+    "name": "Esperei pelo Senhor",
+    "raw_title": "LCI 615 Esperei pelo Senhor",
+    "lci_num": 615,
+    "version": null
+  },
+  {
+    "orig_page": 756,
+    "raw_num": 616,
+    "name": "Livres para repartir",
+    "raw_title": "LCI 616 Livres para repartir",
+    "lci_num": 616,
+    "version": null
+  },
+  {
+    "orig_page": 758,
+    "raw_num": 617,
+    "name": "Fonte da celeste vida",
+    "raw_title": "LCI 617 Fonte da celeste vida",
+    "lci_num": 617,
+    "version": null
+  },
+  {
+    "orig_page": 759,
+    "raw_num": 618,
+    "name": "Confio em Deus",
+    "raw_title": "LCI 618 Confio em Deus",
+    "lci_num": 618,
+    "version": null
+  },
+  {
+    "orig_page": 761,
+    "raw_num": 619,
+    "name": "Meu bom pastor",
+    "raw_title": "LCI 619 Meu bom pastor",
+    "lci_num": 619,
+    "version": null
+  },
+  {
+    "orig_page": 763,
+    "raw_num": 620,
+    "name": "Meu tempo",
+    "raw_title": "LCI 620 Meu tempo",
+    "lci_num": 620,
+    "version": null
+  },
+  {
+    "orig_page": 765,
+    "raw_num": 621,
+    "name": "Deus, teu Verbo, o dom precioso",
+    "raw_title": "LCI 621 Deus, teu Verbo, o dom precioso",
+    "lci_num": 621,
+    "version": null
+  },
+  {
+    "orig_page": 766,
+    "raw_num": 622,
+    "name": "Sou feliz com Jesus",
+    "raw_title": "LCI 622 Sou feliz com Jesus",
+    "lci_num": 622,
+    "version": null
+  },
+  {
+    "orig_page": 767,
+    "raw_num": 623,
+    "name": "Grandioso és tu",
+    "raw_title": "LCI 623 Grandioso és tu",
+    "lci_num": 623,
+    "version": null
+  },
+  {
+    "orig_page": 768,
+    "raw_num": 624,
+    "name": "Canta, minha alma",
+    "raw_title": "LCI 624 Canta, minha alma",
+    "lci_num": 624,
+    "version": null
+  },
+  {
+    "orig_page": 770,
+    "raw_num": 625,
+    "name": "Vigiar e orar",
+    "raw_title": "LCI 625 Vigiar e orar",
+    "lci_num": 625,
+    "version": null
+  },
+  {
+    "orig_page": 772,
+    "raw_num": 626,
+    "name": "Conta as bênçãos",
+    "raw_title": "626 Conta as bênçãos",
+    "lci_num": 626,
+    "version": null
+  },
+  {
+    "orig_page": 774,
+    "raw_num": 627,
+    "name": "Por tua mão me guia",
+    "raw_title": "LCI 627 Por tua mão me guia",
+    "lci_num": 627,
+    "version": null
+  },
+  {
+    "orig_page": 775,
+    "raw_num": 628,
+    "name": "Sustenta em nós",
+    "raw_title": "LCI 628 Sustenta em nós",
+    "lci_num": 628,
+    "version": null
+  },
+  {
+    "orig_page": 778,
+    "raw_num": 629,
+    "name": "Dia a dia",
+    "raw_title": "LCI 629 Dia a dia",
+    "lci_num": 629,
+    "version": null
+  },
+  {
+    "orig_page": 779,
+    "raw_num": 630,
+    "name": "Creia sempre, sem cessar",
+    "raw_title": "LCI 630 Creia sempre, sem cessar",
+    "lci_num": 630,
+    "version": null
+  },
+  {
+    "orig_page": 780,
+    "raw_num": 631,
+    "name": "Pescador",
+    "raw_title": "LCI 631 Pescador",
+    "lci_num": 631,
+    "version": null
+  },
+  {
+    "orig_page": 782,
+    "raw_num": 632,
+    "name": "Se eu tiver Jesus ao lado",
+    "raw_title": "LCI 632 Se eu tiver Jesus ao lado",
+    "lci_num": 632,
+    "version": null
+  },
+  {
+    "orig_page": 783,
+    "raw_num": 633,
+    "name": "Meu coração, Deus, vem abrir",
+    "raw_title": "LCI 633 Meu coração, Deus, vem abrir",
+    "lci_num": 633,
+    "version": null
+  },
+  {
+    "orig_page": 784,
+    "raw_num": 634,
+    "name": "Libertação",
+    "raw_title": "LCI 634 Libertação",
+    "lci_num": 634,
+    "version": null
+  },
+  {
+    "orig_page": 786,
+    "raw_num": 635,
+    "name": "A fonte",
+    "raw_title": "LCI 635 A fonte",
+    "lci_num": 635,
+    "version": null
+  },
+  {
+    "orig_page": 788,
+    "raw_num": 636,
+    "name": "Tão longe",
+    "raw_title": "LCI 636 Tão longe",
+    "lci_num": 636,
+    "version": null
+  },
+  {
+    "orig_page": 790,
+    "raw_num": 637,
+    "name": "Confia o teu caminho",
+    "raw_title": "LCI 637 Confia o teu caminho",
+    "lci_num": 637,
+    "version": null
+  },
+  {
+    "orig_page": 791,
+    "raw_num": 638,
+    "name": "Tu és fiel, Senhor",
+    "raw_title": "LCI 638 Tu és fiel, Senhor",
+    "lci_num": 638,
+    "version": null
+  },
+  {
+    "orig_page": 793,
+    "raw_num": 639,
+    "name": "Desperta em nós o teu chamado",
+    "raw_title": "LCI 639 Desperta em nós o teu chamado",
+    "lci_num": 639,
+    "version": null
+  },
+  {
+    "orig_page": 794,
+    "raw_num": 640,
+    "name": "Cada dia o dia inteiro",
+    "raw_title": "LCI 640 Cada dia o dia inteiro",
+    "lci_num": 640,
+    "version": null
+  },
+  {
+    "orig_page": 796,
+    "raw_num": 641,
+    "name": "Os que confiam no Senhor",
+    "raw_title": "LCI 641 Os que confiam no Senhor",
+    "lci_num": 641,
+    "version": null
+  }
+]

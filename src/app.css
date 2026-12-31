@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Smooth chordpro overline layout (continuous unbroken lyrics) */
+.chord-line-block {
+  line-height: 1.5;
+  overflow-x: auto;
+}
+
+.chord-symbol {
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: pre;
+}
+
+.chord-lyric {
+  line-height: 1.5;
+  white-space: pre;
+}
