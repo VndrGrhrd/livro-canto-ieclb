@@ -1,6 +1,7 @@
 <script lang="ts">
   import type { Hymn } from '../lib/types.js';
   import { appState } from '../lib/stores/app.svelte.js';
+  import Icon from './Icon.svelte';
   import { buildSetlistShareUrl } from '../lib/setlist.js';
   import { navigateToHymn } from '../lib/router.svelte.js';
 
@@ -42,7 +43,7 @@
 </script>
 
 {#if appState.setlistOpen}
-  <div class="fixed inset-0 z-40 flex justify-end bg-black/40 backdrop-blur-xs">
+  <div class="fixed inset-0 z-40 flex justify-end bg-black/45 backdrop-blur-[2px]">
     <button
       type="button"
       aria-label="Fechar painel"
@@ -50,65 +51,82 @@
       onclick={() => (appState.setlistOpen = false)}
     ></button>
 
-    <aside class="flex h-full w-full max-w-sm flex-col border-l border-slate-200 bg-white shadow-xl dark:border-slate-800 dark:bg-slate-900">
-      <div class="flex items-center justify-between border-b border-slate-200 px-4 py-3 dark:border-slate-800">
-        <h2 class="font-bold text-slate-900 dark:text-slate-100">
-          Repertório do Culto ({items.length})
-        </h2>
+    <aside
+      class="flex h-full w-full max-w-sm flex-col bg-surface shadow-[var(--shadow-pop)]"
+      aria-label="Repertório do culto"
+    >
+      <div class="flex items-center justify-between px-5 pt-5 pb-4">
+        <div>
+          <p class="eyebrow">Lista de culto</p>
+          <h2 class="mt-1 flex items-center gap-2 text-[17px] font-semibold tracking-[-0.01em] text-fg">
+            Repertório do Culto
+            <span class="font-mono text-[13px] font-medium text-subtle tabular-nums">{items.length}</span>
+          </h2>
+        </div>
         <button
           type="button"
           onclick={() => (appState.setlistOpen = false)}
-          class="rounded px-2 py-1 text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800"
+          class="btn btn-icon -mr-1.5"
+          aria-label="Fechar"
         >
-          ✕
+          <Icon name="x" size={16} />
         </button>
       </div>
 
-      <div class="flex-1 overflow-y-auto p-3">
+      <div class="scroll-thin flex-1 overflow-y-auto border-t border-line px-3 py-3">
         {#if items.length === 0}
-          <p class="p-4 text-center text-sm text-slate-500 dark:text-slate-400">
-            Nenhum hino adicionado ainda. Clique no botão <strong>+</strong> em qualquer hino para montar a lista do culto.
-          </p>
+          <div class="flex flex-col items-center px-6 py-12 text-center">
+            <span class="mb-3 inline-flex h-10 w-10 items-center justify-center rounded-full bg-surface-2 text-subtle">
+              <Icon name="music" size={18} />
+            </span>
+            <p class="text-[13px] leading-relaxed text-muted">
+              Nenhum hino adicionado ainda. Clique no botão <strong class="font-semibold text-fg">+</strong> em qualquer hino para montar a lista do culto.
+            </p>
+          </div>
         {:else}
-          <ul class="space-y-2">
+          <ul class="space-y-0.5">
             {#each items as hymn, i (hymn.id)}
-              <li class="flex items-center gap-1.5 rounded-lg border border-slate-200 p-2 dark:border-slate-800">
-                <span class="w-5 text-center font-mono text-xs text-slate-400">{i + 1}.</span>
+              <li class="group flex items-center gap-1 rounded-[10px] py-1 pr-1 pl-2 transition-colors hover:bg-surface-2">
+                <span class="w-5 shrink-0 text-right font-mono text-[11.5px] text-subtle tabular-nums">{i + 1}</span>
                 <button
                   type="button"
                   onclick={() => openItem(hymn.id)}
-                  class="min-w-0 flex-1 text-left"
+                  class="flex min-w-0 flex-1 items-baseline gap-2.5 rounded-md py-1.5 pl-2 text-left"
                 >
-                  <div class="truncate text-sm font-medium text-slate-900 dark:text-slate-100">
-                    LCI {hymn.lciNum} — {hymn.title}
-                  </div>
+                  <span class="shrink-0 font-mono text-[12px] font-semibold text-gold tabular-nums">{hymn.lciNum}</span>
+                  <span class="truncate text-[13.5px] font-medium text-fg-soft group-hover:text-fg">
+                    {hymn.title}
+                  </span>
                 </button>
-                <div class="flex shrink-0 items-center gap-0.5">
+                <div class="flex shrink-0 items-center opacity-100 transition-opacity sm:opacity-0 sm:group-focus-within:opacity-100 sm:group-hover:opacity-100">
                   <button
                     type="button"
                     disabled={i === 0}
                     onclick={() => appState.moveSetlist(i, i - 1)}
-                    class="rounded px-1.5 py-0.5 text-xs hover:bg-slate-100 disabled:opacity-30 dark:hover:bg-slate-800"
+                    class="btn btn-sm btn-icon"
                     title="Subir"
+                    aria-label="Subir"
                   >
-                    ↑
+                    <Icon name="chevron-up" size={14} />
                   </button>
                   <button
                     type="button"
                     disabled={i === items.length - 1}
                     onclick={() => appState.moveSetlist(i, i + 1)}
-                    class="rounded px-1.5 py-0.5 text-xs hover:bg-slate-100 disabled:opacity-30 dark:hover:bg-slate-800"
+                    class="btn btn-sm btn-icon"
                     title="Descer"
+                    aria-label="Descer"
                   >
-                    ↓
+                    <Icon name="chevron-down" size={14} />
                   </button>
                   <button
                     type="button"
                     onclick={() => appState.toggleSetlist(hymn.id)}
-                    class="rounded px-1.5 py-0.5 text-xs text-rose-600 hover:bg-rose-50 dark:hover:bg-rose-950"
+                    class="btn btn-sm btn-icon btn-danger"
                     title="Remover"
+                    aria-label="Remover"
                   >
-                    ✕
+                    <Icon name="x" size={14} />
                   </button>
                 </div>
               </li>
@@ -118,27 +136,22 @@
       </div>
 
       {#if items.length > 0}
-        <div class="space-y-2 border-t border-slate-200 p-3 dark:border-slate-800">
-          <button
-            type="button"
-            onclick={startSetlist}
-            class="w-full rounded-lg bg-[#1e3a5f] px-3 py-2 text-sm font-semibold text-white hover:bg-[#162d4a]"
-          >
+        <div class="space-y-2 border-t border-line p-4">
+          <button type="button" onclick={startSetlist} class="btn btn-primary h-10 w-full text-[13.5px]">
+            <Icon name="play" size={13} />
             Iniciar culto (1º hino)
           </button>
-          <div class="flex gap-2">
+          <div class="flex gap-1.5">
             <button
               type="button"
               onclick={copyShareLink}
-              class="flex-1 rounded-lg border border-slate-300 px-3 py-1.5 text-xs font-medium hover:bg-slate-100 dark:border-slate-700 dark:hover:bg-slate-800"
+              class="btn btn-soft flex-1 {copiedLink ? 'text-success!' : ''}"
             >
-              {copiedLink ? '✓ Link copiado!' : 'Copiar link compartilhável'}
+              <Icon name={copiedLink ? 'check' : 'link'} size={14} />
+              {copiedLink ? 'Link copiado!' : 'Copiar link compartilhável'}
             </button>
-            <button
-              type="button"
-              onclick={() => appState.clearSetlist()}
-              class="rounded-lg border border-rose-300 px-3 py-1.5 text-xs font-medium text-rose-600 hover:bg-rose-50 dark:border-rose-900 dark:text-rose-400 dark:hover:bg-rose-950"
-            >
+            <button type="button" onclick={() => appState.clearSetlist()} class="btn btn-danger">
+              <Icon name="trash" size={14} />
               Limpar
             </button>
           </div>

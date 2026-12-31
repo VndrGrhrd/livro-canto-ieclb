@@ -1,6 +1,7 @@
 <script lang="ts">
   import type { Hymn, LyricsEntry } from '../lib/types.js';
   import { appState } from '../lib/stores/app.svelte.js';
+  import Icon from './Icon.svelte';
 
   interface Props {
     hymn: Hymn;
@@ -21,57 +22,60 @@
 </script>
 
 <div class="space-y-3">
-  <div class="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs dark:border-slate-800 dark:bg-slate-900">
-    <div class="flex items-center gap-1">
-      <span class="font-medium text-slate-500 dark:text-slate-400">Fonte:</span>
-      <button
-        type="button"
-        onclick={() => appState.setChordFontSize(appState.chordFontSize - 1)}
-        class="rounded border border-slate-300 px-2 py-1 font-semibold hover:bg-slate-100 dark:border-slate-700 dark:hover:bg-slate-800"
-      >
-        A−
-      </button>
-      <button
-        type="button"
-        onclick={() => appState.setChordFontSize(appState.chordFontSize + 1)}
-        class="rounded border border-slate-300 px-2 py-1 font-semibold hover:bg-slate-100 dark:border-slate-700 dark:hover:bg-slate-800"
-      >
-        A+
-      </button>
+  <div class="toolbar">
+    <div class="toolbar-group">
+      <span class="toolbar-label">Fonte</span>
+      <div class="stepper">
+        <button
+          type="button"
+          onclick={() => appState.setChordFontSize(appState.chordFontSize - 1)}
+          class="btn text-[12px]"
+          title="Diminuir fonte"
+          aria-label="Diminuir fonte"
+        >
+          A−
+        </button>
+        <span class="stepper-value min-w-8! text-[12px]! text-muted!">{appState.chordFontSize}</span>
+        <button
+          type="button"
+          onclick={() => appState.setChordFontSize(appState.chordFontSize + 1)}
+          class="btn text-[14px]"
+          title="Aumentar fonte"
+          aria-label="Aumentar fonte"
+        >
+          A+
+        </button>
+      </div>
     </div>
 
-    <div class="flex items-center gap-2">
+    <div class="toolbar-group ml-auto gap-0.5">
       {#if lyricsEntry?.sourceUrl ?? hymn.sourceUrl}
         <a
           href={lyricsEntry?.sourceUrl ?? hymn.sourceUrl ?? '#'}
           target="_blank"
           rel="noopener noreferrer"
-          class="rounded border border-slate-300 px-2.5 py-1 font-medium text-sky-700 hover:bg-slate-100 dark:border-slate-700 dark:text-sky-400 dark:hover:bg-slate-800"
+          class="btn"
         >
-          Portal Luterano ↗
+          Portal Luterano
+          <Icon name="arrow-up-right" size={14} />
         </a>
       {/if}
-      <button
-        type="button"
-        onclick={copyLyrics}
-        class="rounded border border-slate-300 px-2.5 py-1 font-medium hover:bg-slate-100 dark:border-slate-700 dark:hover:bg-slate-800"
-      >
-        {copied ? '✓ Copiada' : 'Copiar letra'}
+      <button type="button" onclick={copyLyrics} class="btn {copied ? 'text-success!' : ''}">
+        <Icon name={copied ? 'check' : 'copy'} size={15} />
+        {copied ? 'Copiada' : 'Copiar letra'}
       </button>
     </div>
   </div>
 
   {#if lyricsEntry?.lyrics}
     <article
-      class="rounded-xl border border-slate-200 bg-white p-5 leading-relaxed shadow-sm sm:p-7 dark:border-slate-800 dark:bg-slate-900"
+      class="surface px-5 py-7 sm:px-10 sm:py-10 lg:px-12"
       style="font-size: {appState.chordFontSize}px;"
     >
-      <div class="whitespace-pre-line text-slate-800 dark:text-slate-100">
-        {lyricsEntry.lyrics}
-      </div>
+      <div class="lyrics-text">{lyricsEntry.lyrics}</div>
     </article>
   {:else}
-    <div class="rounded-xl border border-slate-200 bg-white p-8 text-center text-sm text-slate-500 dark:border-slate-800 dark:bg-slate-900">
+    <div class="surface p-10 text-center text-[13px] text-subtle">
       Letra não disponível para este hino.
     </div>
   {/if}

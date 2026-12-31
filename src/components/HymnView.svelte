@@ -5,6 +5,7 @@
   import ScoreViewer from './ScoreViewer.svelte';
   import ChordViewer from './ChordViewer.svelte';
   import LyricsViewer from './LyricsViewer.svelte';
+  import Icon from './Icon.svelte';
 
   interface Props {
     hymn: Hymn;
@@ -25,112 +26,169 @@
   }
 </script>
 
-<section class="mx-auto max-w-6xl px-3 py-4 sm:px-4">
+{#snippet hymnNav(position: 'top' | 'bottom')}
+  <nav
+    aria-label={position === 'top' ? 'Navegação entre hinos (topo)' : 'Navegação entre hinos'}
+    class="grid grid-cols-[1fr_auto_1fr] items-center gap-2 {position === 'top'
+      ? 'mb-5 border-b border-line pb-3 sm:mb-6'
+      : 'mt-10 border-t border-line pt-5'}"
+  >
+    <div>
+      <button
+        type="button"
+        disabled={!prevId}
+        onclick={() => prevId && navigateToHymn(prevId)}
+        class="btn -ml-2.5 h-9"
+      >
+        <Icon name="chevron-left" size={16} />
+        Anterior
+      </button>
+    </div>
+
+    <button type="button" onclick={navigateToIndex} class="btn btn-sm text-subtle">
+      <Icon name="grid" size={14} />
+      <span>Índice</span>
+      <span class="kbd ml-1 hidden sm:inline-flex">Home</span>
+    </button>
+
+    <div class="flex justify-end">
+      <button
+        type="button"
+        disabled={!nextId}
+        onclick={() => nextId && navigateToHymn(nextId)}
+        class="btn -mr-2.5 h-9"
+      >
+        Próximo
+        <Icon name="chevron-right" size={16} />
+      </button>
+    </div>
+  </nav>
+{/snippet}
+
+<section class="mx-auto max-w-6xl px-3 pt-3 pb-12 sm:px-5 sm:pt-4">
   {#if setlistPosition}
-    <div class="mb-3 flex items-center justify-between rounded-lg border border-sky-200 bg-sky-50 px-3 py-1.5 text-xs text-sky-900 dark:border-sky-900 dark:bg-sky-950/60 dark:text-sky-200">
-      <span>
-        Modo <strong>Repertório do Culto</strong> — Hino {setlistPosition.index + 1} de {setlistPosition.total}
+    <div class="notice mt-2 mb-3 py-2 text-[12.5px]">
+      <span class="notice-dot bg-accent"></span>
+      <span class="text-muted">
+        <span class="font-semibold text-fg">Repertório do culto</span>
+        <span class="mx-1.5 text-subtle">·</span>
+        Hino <span class="font-mono font-semibold text-fg">{setlistPosition.index + 1}</span> de
+        <span class="font-mono font-semibold text-fg">{setlistPosition.total}</span>
       </span>
       <button
         type="button"
         onclick={() => (appState.setlistNavActive = false)}
-        class="underline hover:opacity-80"
+        class="text-link ml-auto text-[12.5px]"
       >
         Voltar à ordem do livro
       </button>
     </div>
   {/if}
 
-  <div class="mb-4 rounded-xl border border-slate-200 bg-white p-4 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-    <div class="flex flex-wrap items-start justify-between gap-3">
-      <div>
-        <div class="flex flex-wrap items-center gap-2">
-          <span class="rounded-md bg-[#1e3a5f] px-2 py-0.5 font-mono text-sm font-bold text-white">
-            LCI {hymn.lciNum}
-          </span>
-          <h1 class="text-xl font-bold text-slate-900 sm:text-2xl dark:text-slate-100">
+  {@render hymnNav('top')}
+
+  <header class="mb-6 flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between lg:gap-8">
+    <div class="flex min-w-0 gap-4 sm:gap-6">
+      <!-- Hymn number: the book's index, set like a running head -->
+      <div class="flex shrink-0 flex-col items-start pt-1 sm:pt-0.5">
+        <span class="eyebrow leading-none">LCI</span>
+        <span
+          class="mt-1.5 font-mono text-[30px] leading-none font-medium tracking-[-0.04em] text-gold tabular-nums sm:text-[38px]"
+        >
+          {hymn.lciNum}
+        </span>
+      </div>
+
+      <div class="min-w-0 border-l border-line pl-4 sm:pl-6">
+        <div class="flex flex-wrap items-center gap-x-3 gap-y-2">
+          <h1
+            class="text-[24px] leading-[1.15] font-semibold tracking-[-0.025em] text-balance text-fg sm:text-[32px]"
+          >
             {hymn.title}
           </h1>
           {#if hymn.version}
-            <span class="rounded bg-amber-100 px-2 py-0.5 text-xs font-semibold text-amber-800 dark:bg-amber-900/40 dark:text-amber-300">
-              {hymn.version}
-            </span>
+            <span class="badge-version">{hymn.version}</span>
           {/if}
         </div>
 
-        <div class="mt-1.5 flex flex-wrap gap-x-4 gap-y-0.5 text-xs text-slate-500 dark:text-slate-400">
+        <dl class="mt-2.5 flex flex-wrap gap-x-5 gap-y-1 text-[13px] leading-snug">
           {#if hymn.authors.lyrics}
-            <span><strong>Letra:</strong> {hymn.authors.lyrics}</span>
+            <div class="flex items-baseline gap-1.5">
+              <dt class="eyebrow">Letra</dt>
+              <dd class="text-muted">{hymn.authors.lyrics}</dd>
+            </div>
           {/if}
           {#if hymn.authors.music && hymn.authors.music !== hymn.authors.lyrics}
-            <span><strong>Música:</strong> {hymn.authors.music}</span>
+            <div class="flex items-baseline gap-1.5">
+              <dt class="eyebrow">Música</dt>
+              <dd class="text-muted">{hymn.authors.music}</dd>
+            </div>
           {/if}
           {#if hymn.authors.translation}
-            <span><strong>Tradução:</strong> {hymn.authors.translation}</span>
+            <div class="flex items-baseline gap-1.5">
+              <dt class="eyebrow">Tradução</dt>
+              <dd class="text-muted">{hymn.authors.translation}</dd>
+            </div>
           {/if}
           {#if hymn.authors.arrangement}
-            <span><strong>Arranjo:</strong> {hymn.authors.arrangement}</span>
+            <div class="flex items-baseline gap-1.5">
+              <dt class="eyebrow">Arranjo</dt>
+              <dd class="text-muted">{hymn.authors.arrangement}</dd>
+            </div>
           {/if}
-        </div>
+        </dl>
 
         {#if hymn.themes.length > 0}
-          <div class="mt-2 flex flex-wrap gap-1.5">
+          <div class="mt-3 flex flex-wrap gap-1.5">
             {#each hymn.themes as theme}
-              <button
-                type="button"
-                onclick={() => pickTheme(theme)}
-                class="rounded-full bg-slate-100 px-2.5 py-0.5 text-xs text-slate-700 hover:bg-sky-100 hover:text-sky-800 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-sky-900/60 dark:hover:text-sky-200"
-              >
+              <button type="button" onclick={() => pickTheme(theme)} class="chip">
                 {theme}
               </button>
             {/each}
           </div>
         {/if}
       </div>
+    </div>
 
-      <div class="flex flex-wrap items-center gap-2">
+    <div class="flex shrink-0 flex-wrap items-center gap-2">
+      <div class="seg" role="group" aria-label="Modo de visualização">
         <button
           type="button"
-          onclick={() => appState.toggleSetlist(hymn.id)}
-          class="rounded-lg border px-3 py-1.5 text-xs font-semibold transition {inSetlist
-            ? 'border-sky-600 bg-sky-600 text-white hover:bg-sky-700'
-            : 'border-slate-300 text-slate-700 hover:border-sky-500 hover:text-sky-700 dark:border-slate-700 dark:text-slate-200'}"
+          onclick={() => appState.setViewMode('score')}
+          aria-pressed={appState.viewMode === 'score'}
+          class="seg-item"
         >
-          {inSetlist ? '✓ No Repertório' : '+ Repertório'}
+          Partitura
         </button>
-
-        <div class="inline-flex rounded-lg border border-slate-200 bg-slate-50 p-0.5 dark:border-slate-700 dark:bg-slate-800">
-          <button
-            type="button"
-            onclick={() => appState.setViewMode('score')}
-            class="rounded-md px-3 py-1 text-xs font-semibold transition {appState.viewMode === 'score'
-              ? 'bg-[#1e3a5f] text-white'
-              : 'text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white'}"
-          >
-            Partitura
-          </button>
-          <button
-            type="button"
-            onclick={() => appState.setViewMode('chords')}
-            class="rounded-md px-3 py-1 text-xs font-semibold transition {appState.viewMode === 'chords'
-              ? 'bg-[#1e3a5f] text-white'
-              : 'text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white'}"
-          >
-            Cifra
-          </button>
-          <button
-            type="button"
-            onclick={() => appState.setViewMode('lyrics')}
-            class="rounded-md px-3 py-1 text-xs font-semibold transition {appState.viewMode === 'lyrics'
-              ? 'bg-[#1e3a5f] text-white'
-              : 'text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white'}"
-          >
-            Letra
-          </button>
-        </div>
+        <button
+          type="button"
+          onclick={() => appState.setViewMode('chords')}
+          aria-pressed={appState.viewMode === 'chords'}
+          class="seg-item"
+        >
+          Cifra
+        </button>
+        <button
+          type="button"
+          onclick={() => appState.setViewMode('lyrics')}
+          aria-pressed={appState.viewMode === 'lyrics'}
+          class="seg-item"
+        >
+          Letra
+        </button>
       </div>
+
+      <button
+        type="button"
+        onclick={() => appState.toggleSetlist(hymn.id)}
+        aria-pressed={inSetlist}
+        class="btn btn-soft h-[34px]"
+      >
+        <Icon name={inSetlist ? 'check' : 'plus'} size={15} stroke={2} />
+        {inSetlist ? 'No Repertório' : 'Repertório'}
+      </button>
     </div>
-  </div>
+  </header>
 
   {#if appState.viewMode === 'score'}
     <ScoreViewer {hymn} />
@@ -140,31 +198,5 @@
     <LyricsViewer {hymn} {lyricsEntry} />
   {/if}
 
-  <nav class="mt-6 flex items-center justify-between border-t border-slate-200 pt-4 text-sm dark:border-slate-800">
-    <button
-      type="button"
-      disabled={!prevId}
-      onclick={() => prevId && navigateToHymn(prevId)}
-      class="rounded-lg border border-slate-300 px-3 py-1.5 font-medium text-slate-700 hover:bg-slate-100 disabled:cursor-not-allowed disabled:opacity-40 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
-    >
-      ← Anterior
-    </button>
-
-    <button
-      type="button"
-      onclick={navigateToIndex}
-      class="rounded-lg px-3 py-1.5 text-xs font-semibold text-slate-500 hover:bg-slate-100 hover:text-slate-800 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-slate-100"
-    >
-      ↑ Voltar ao Índice (Home)
-    </button>
-
-    <button
-      type="button"
-      disabled={!nextId}
-      onclick={() => nextId && navigateToHymn(nextId)}
-      class="rounded-lg border border-slate-300 px-3 py-1.5 font-medium text-slate-700 hover:bg-slate-100 disabled:cursor-not-allowed disabled:opacity-40 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
-    >
-      Próximo →
-    </button>
-  </nav>
+  {@render hymnNav('bottom')}
 </section>

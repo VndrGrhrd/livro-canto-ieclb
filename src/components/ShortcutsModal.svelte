@@ -1,5 +1,6 @@
 <script lang="ts">
   import { appState } from '../lib/stores/app.svelte.js';
+  import Icon from './Icon.svelte';
 
   const SHORTCUTS = [
     { key: 'Home', desc: 'Voltar para o Índice' },
@@ -10,32 +11,37 @@
     { key: 'D', desc: 'Alternar Modo Escuro' },
     { key: 'F', desc: 'Alternar Tela Cheia' },
     { key: '+ / −', desc: 'Aumentar / diminuir zoom ou fonte' },
+    { key: '0', desc: 'Restaurar zoom ou fonte padrão' },
     { key: 'Esc', desc: 'Fechar painéis ou limpar busca' },
     { key: '?', desc: 'Mostrar / ocultar esta ajuda' },
   ];
 </script>
 
 {#if appState.shortcutsOpen}
-  <div class="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4 backdrop-blur-xs">
-    <div class="w-full max-w-md rounded-xl border border-slate-200 bg-white p-5 shadow-xl dark:border-slate-800 dark:bg-slate-900">
-      <div class="mb-3 flex items-center justify-between">
-        <h2 class="text-base font-bold text-slate-900 dark:text-slate-100">Atalhos de Teclado</h2>
+  <div class="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4 backdrop-blur-[2px]">
+    <div
+      class="w-full max-w-md rounded-2xl bg-surface p-2 shadow-[var(--shadow-pop)]"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="shortcuts-title"
+    >
+      <div class="flex items-center justify-between px-3 pt-2 pb-3">
+        <h2 id="shortcuts-title" class="text-[15px] font-semibold tracking-[-0.01em] text-fg">Atalhos de Teclado</h2>
         <button
           type="button"
           onclick={() => (appState.shortcutsOpen = false)}
-          class="rounded px-2 py-1 text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800"
+          class="btn btn-icon -mr-1"
+          aria-label="Fechar"
         >
-          ✕
+          <Icon name="x" size={16} />
         </button>
       </div>
 
-      <dl class="divide-y divide-slate-100 text-sm dark:divide-slate-800">
+      <dl class="rounded-xl bg-surface-2/60 p-1 text-[13px]">
         {#each SHORTCUTS as s}
-          <div class="flex items-center justify-between py-2">
-            <dt class="text-slate-600 dark:text-slate-300">{s.desc}</dt>
-            <dd class="rounded border border-slate-300 bg-slate-100 px-2 py-0.5 font-mono text-xs font-semibold text-slate-800 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200">
-              {s.key}
-            </dd>
+          <div class="flex items-center justify-between gap-4 rounded-lg px-3 py-2">
+            <dt class="text-muted">{s.desc}</dt>
+            <dd class="kbd shrink-0 text-fg-soft!">{s.key}</dd>
           </div>
         {/each}
       </dl>

@@ -1,6 +1,8 @@
 <script lang="ts">
   import { appState } from '../lib/stores/app.svelte.js';
   import { navigateToIndex } from '../lib/router.svelte.js';
+  import Icon from './Icon.svelte';
+  import BrandMark from './BrandMark.svelte';
 
   interface Props {
     searchInput?: HTMLInputElement | null;
@@ -23,87 +25,102 @@
   }
 </script>
 
-<header class="sticky top-0 z-30 border-b border-slate-200 bg-white/95 backdrop-blur dark:border-slate-800 dark:bg-slate-900/95">
-  <div class="mx-auto flex max-w-6xl items-center gap-2 px-3 py-2 sm:gap-3 sm:px-4">
+<header
+  class="sticky top-0 z-30 border-b border-line bg-bg/85 backdrop-blur-md supports-[backdrop-filter]:bg-bg/75"
+>
+  <div class="mx-auto flex h-14 max-w-6xl items-center gap-2 px-3 sm:gap-4 sm:px-5">
     <button
       type="button"
       onclick={navigateToIndex}
-      class="flex shrink-0 items-center gap-2 rounded-lg px-2 py-1.5 text-left font-semibold text-slate-900 hover:bg-slate-100 dark:text-slate-100 dark:hover:bg-slate-800"
+      class="group -ml-1 flex shrink-0 items-center gap-2.5 rounded-lg py-1 pr-2 pl-1 text-left transition-colors hover:bg-surface-2"
       title="Voltar ao índice (Tecla Home)"
+      aria-label="Livro de Canto da IECLB — voltar ao índice"
     >
-      <span class="inline-flex h-7 w-7 items-center justify-center rounded-md bg-[#1e3a5f] text-xs font-bold text-white">
-        LCI
+      <BrandMark size={28} />
+      <span class="hidden flex-col leading-none sm:flex">
+        <span class="text-[14px] font-semibold tracking-[-0.01em] text-fg">Livro de Canto</span>
+        <span class="mt-[3px] text-[10px] font-semibold tracking-[0.14em] text-subtle">IECLB</span>
       </span>
-      <span class="hidden text-sm sm:inline">Livro de Canto</span>
     </button>
 
-    <div class="relative flex-1">
+    <div class="group relative min-w-0 flex-1 sm:max-w-xl">
+      <Icon
+        name="search"
+        size={15}
+        class="pointer-events-none absolute top-1/2 left-3 -translate-y-1/2 text-subtle transition-colors group-focus-within:text-accent-text"
+      />
       <input
         bind:this={searchInput}
         type="search"
         value={appState.searchQuery}
         oninput={handleSearchInput}
-        placeholder="Buscar por número, título, tema, autor ou letra... (/)"
+        placeholder="Buscar número, título, tema, autor ou letra…"
         aria-label="Buscar hinos"
-        class="w-full rounded-lg border border-slate-300 bg-slate-50 py-1.5 pr-8 pl-3 text-sm text-slate-900 placeholder:text-slate-400 focus:border-sky-500 focus:bg-white focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 dark:placeholder:text-slate-500 dark:focus:border-sky-400 dark:focus:bg-slate-900"
+        class="h-9 w-full text-ellipsis rounded-[10px] bg-surface-2 pr-10 pl-9 text-[14px] text-fg shadow-[inset_0_0_0_1px_var(--c-line)] transition-[background-color,box-shadow] placeholder:text-subtle hover:bg-surface-3/70 focus:bg-surface focus:shadow-[inset_0_0_0_1px_color-mix(in_srgb,var(--c-accent)_55%,transparent),0_0_0_3px_color-mix(in_srgb,var(--c-accent)_16%,transparent)] focus:outline-none"
       />
       {#if appState.searchQuery}
         <button
           type="button"
           onclick={clearSearch}
           aria-label="Limpar busca"
-          class="absolute top-1/2 right-2 -translate-y-1/2 rounded px-1 text-xs text-slate-500 hover:bg-slate-200 dark:text-slate-400 dark:hover:bg-slate-700"
+          class="btn btn-sm btn-icon absolute top-1/2 right-1 h-7 w-7 -translate-y-1/2"
         >
-          ✕
+          <Icon name="x" size={14} />
         </button>
+      {:else}
+        <span class="kbd pointer-events-none absolute top-1/2 right-2 hidden -translate-y-1/2 sm:inline-flex">/</span>
       {/if}
     </div>
 
-    <a
-      href="downloads/Livro-de-Canto-da-IECLB-com-indice.pdf"
-      download="Livro de Canto da IECLB - Harmonização a três vozes (com índice).pdf"
-      class="inline-flex shrink-0 items-center gap-1 rounded-lg border border-slate-300 px-2.5 py-1.5 text-sm font-medium text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
-      title="Baixar PDF completo com índice (13,2 MB)"
-      aria-label="Baixar PDF completo com índice"
-    >
-      <span>⬇</span>
-      <span class="hidden lg:inline">Baixar PDF</span>
-      <span class="lg:hidden">PDF</span>
-    </a>
+    <nav class="ml-auto flex shrink-0 items-center gap-0.5 sm:gap-1" aria-label="Ações">
+      <a
+        href="downloads/Livro-de-Canto-da-IECLB-com-indice.pdf"
+        download="Livro de Canto da IECLB - Harmonização a três vozes (com índice).pdf"
+        class="btn"
+        title="Baixar PDF completo com índice (13,2 MB)"
+        aria-label="Baixar PDF completo com índice"
+      >
+        <Icon name="download" size={16} />
+        <span class="hidden lg:inline">Baixar PDF</span>
+        <span class="hidden sm:inline lg:hidden">PDF</span>
+      </a>
 
-    <button
-      type="button"
-      onclick={() => (appState.setlistOpen = !appState.setlistOpen)}
-      class="relative inline-flex shrink-0 items-center gap-1.5 rounded-lg border border-slate-300 px-2.5 py-1.5 text-sm font-medium text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
-      title="Abrir Lista de Culto (Repertório)"
-    >
-      <span class="hidden md:inline">Repertório</span>
-      <span class="md:hidden">Lista</span>
-      {#if appState.setlist.length > 0}
-        <span class="inline-flex h-5 min-w-5 items-center justify-center rounded-full bg-sky-600 px-1.5 text-xs font-bold text-white">
-          {appState.setlist.length}
-        </span>
-      {/if}
-    </button>
+      <button
+        type="button"
+        onclick={() => (appState.setlistOpen = !appState.setlistOpen)}
+        class="btn"
+        aria-pressed={appState.setlistOpen}
+        title="Abrir Lista de Culto (Repertório)"
+      >
+        <Icon name="list" size={16} />
+        <span class="hidden md:inline">Repertório</span>
+        <span class="sr-only md:hidden">Lista</span>
+        {#if appState.setlist.length > 0}
+          <span class="count-pill">{appState.setlist.length}</span>
+        {/if}
+      </button>
 
-    <button
-      type="button"
-      onclick={() => appState.toggleDark()}
-      class="inline-flex shrink-0 items-center justify-center rounded-lg border border-slate-300 p-1.5 text-sm text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
-      title="Alternar modo escuro (Tecla D)"
-      aria-label="Alternar modo escuro"
-    >
-      {appState.dark ? '☀️' : '🌙'}
-    </button>
+      <span class="mx-1 hidden h-5 w-px bg-line-strong sm:block" aria-hidden="true"></span>
 
-    <button
-      type="button"
-      onclick={() => (appState.shortcutsOpen = !appState.shortcutsOpen)}
-      class="hidden shrink-0 items-center justify-center rounded-lg border border-slate-300 px-2.5 py-1.5 text-sm font-semibold text-slate-700 hover:bg-slate-100 sm:inline-flex dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
-      title="Atalhos de teclado (Tecla ?)"
-      aria-label="Atalhos de teclado"
-    >
-      ?
-    </button>
+      <button
+        type="button"
+        onclick={() => appState.toggleDark()}
+        class="btn btn-icon"
+        title="Alternar modo escuro (Tecla D)"
+        aria-label="Alternar modo escuro"
+      >
+        <Icon name={appState.dark ? 'sun' : 'moon'} size={16} />
+      </button>
+
+      <button
+        type="button"
+        onclick={() => (appState.shortcutsOpen = !appState.shortcutsOpen)}
+        class="btn btn-icon hidden sm:inline-flex"
+        title="Atalhos de teclado (Tecla ?)"
+        aria-label="Atalhos de teclado"
+      >
+        <Icon name="keyboard" size={17} />
+      </button>
+    </nav>
   </div>
 </header>

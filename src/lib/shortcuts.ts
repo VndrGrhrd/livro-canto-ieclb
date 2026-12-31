@@ -10,6 +10,7 @@ export interface ShortcutHandlers {
   toggleFullscreen: () => void;
   zoomIn: () => void;
   zoomOut: () => void;
+  zoomReset: () => void;
   toggleHelp: () => void;
 }
 
@@ -81,6 +82,10 @@ export function attachGlobalShortcuts(handlers: ShortcutHandlers): () => void {
       case '-':
         e.preventDefault();
         handlers.zoomOut();
+        break;
+      case '0':
+        e.preventDefault();
+        handlers.zoomReset();
         break;
       case '?':
         e.preventDefault();

@@ -1,6 +1,7 @@
 <script lang="ts">
   import type { Hymn } from '../lib/types.js';
   import { appState } from '../lib/stores/app.svelte.js';
+  import Icon from './Icon.svelte';
 
   interface Props {
     hymn: Hymn;
@@ -21,53 +22,59 @@
 </script>
 
 <div class="space-y-3">
-  <div class="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs dark:border-slate-800 dark:bg-slate-900">
-    <div class="flex items-center gap-1.5">
-      <span class="font-medium text-slate-500 dark:text-slate-400">Zoom:</span>
-      <button
-        type="button"
-        onclick={() => appState.setScoreZoom(appState.scoreZoom - 15)}
-        class="rounded border border-slate-300 px-2 py-1 font-bold hover:bg-slate-100 dark:border-slate-700 dark:hover:bg-slate-800"
-      >
-        −
-      </button>
-      <button
-        type="button"
-        onclick={() => appState.setScoreZoom(100)}
-        class="min-w-12 rounded border border-slate-200 px-2 py-1 font-mono dark:border-slate-700"
-        title="Resetar zoom"
-      >
-        {appState.scoreZoom}%
-      </button>
-      <button
-        type="button"
-        onclick={() => appState.setScoreZoom(appState.scoreZoom + 15)}
-        class="rounded border border-slate-300 px-2 py-1 font-bold hover:bg-slate-100 dark:border-slate-700 dark:hover:bg-slate-800"
-      >
-        +
-      </button>
+  <div class="toolbar">
+    <div class="toolbar-group">
+      <span class="toolbar-label">Zoom</span>
+      <div class="stepper">
+        <button
+          type="button"
+          onclick={() => appState.setScoreZoom(appState.scoreZoom - 15)}
+          class="btn"
+          title="Diminuir zoom"
+          aria-label="Diminuir zoom"
+        >
+          <Icon name="minus" size={14} stroke={2} />
+        </button>
+        <button
+          type="button"
+          onclick={() => appState.setScoreZoom(100)}
+          class="btn stepper-value w-auto! min-w-14! px-1.5! text-[12px]!"
+          title="Resetar zoom"
+        >
+          {appState.scoreZoom}%
+        </button>
+        <button
+          type="button"
+          onclick={() => appState.setScoreZoom(appState.scoreZoom + 15)}
+          class="btn"
+          title="Aumentar zoom"
+          aria-label="Aumentar zoom"
+        >
+          <Icon name="plus" size={14} stroke={2} />
+        </button>
+      </div>
     </div>
 
     {#if hymn.pageCount > 1}
-      <div class="hidden items-center gap-1 lg:flex">
-        <button
-          type="button"
-          onclick={() => appState.setScoreLayout('single')}
-          class="rounded px-2.5 py-1 font-medium {appState.scoreLayout === 'single'
-            ? 'bg-[#1e3a5f] text-white'
-            : 'border border-slate-300 text-slate-600 dark:border-slate-700 dark:text-slate-300'}"
-        >
-          1 página
-        </button>
-        <button
-          type="button"
-          onclick={() => appState.setScoreLayout('double')}
-          class="rounded px-2.5 py-1 font-medium {appState.scoreLayout === 'double'
-            ? 'bg-[#1e3a5f] text-white'
-            : 'border border-slate-300 text-slate-600 dark:border-slate-700 dark:text-slate-300'}"
-        >
-          2 páginas
-        </button>
+      <div class="ml-auto hidden items-center lg:flex">
+        <div class="seg" role="group" aria-label="Layout das páginas">
+          <button
+            type="button"
+            onclick={() => appState.setScoreLayout('single')}
+            aria-pressed={appState.scoreLayout === 'single'}
+            class="seg-item"
+          >
+            1 página
+          </button>
+          <button
+            type="button"
+            onclick={() => appState.setScoreLayout('double')}
+            aria-pressed={appState.scoreLayout === 'double'}
+            class="seg-item"
+          >
+            2 páginas
+          </button>
+        </div>
       </div>
     {/if}
   </div>
@@ -78,12 +85,12 @@
       : 'grid-cols-1'}"
   >
     {#each hymn.scores as src, idx (src)}
-      <div class="overflow-x-auto rounded-xl border border-slate-200 bg-white p-2 shadow-sm dark:border-slate-700">
+      <div class="scroll-thin overflow-x-auto rounded-[14px] bg-paper p-3 shadow-[var(--shadow-raised)] sm:p-5">
         {#if failedPages[src]}
-          <div class="p-8 text-center text-sm text-slate-500 dark:text-slate-400">
-            <p class="font-medium">Partitura SVG ainda não gerada para este hino.</p>
-            <p class="mt-1 text-xs">
-              Execute <code class="rounded bg-slate-100 px-1.5 py-0.5 dark:bg-slate-800">python3 scripts/build_dataset.py</code> para gerar todos os 795 SVGs.
+          <div class="p-8 text-center text-[13px] text-slate-500">
+            <p class="font-medium text-slate-700">Partitura SVG ainda não gerada para este hino.</p>
+            <p class="mt-1.5 text-[12px]">
+              Execute <code class="rounded-md bg-slate-100 px-1.5 py-0.5 font-mono text-[11.5px]">python3 scripts/build_dataset.py</code> para gerar todos os 795 SVGs.
             </p>
           </div>
         {:else}

@@ -2,6 +2,7 @@
   import type { Hymn, LyricsMap } from '../lib/types.js';
   import { filterAndRankHymns, normalizeText } from '../lib/search.js';
   import { appState } from '../lib/stores/app.svelte.js';
+  import Icon from './Icon.svelte';
   import { navigateToHymn } from '../lib/router.svelte.js';
 
   interface Props {
@@ -81,61 +82,69 @@
   }
 </script>
 
-<section class="mx-auto max-w-6xl px-3 py-4 sm:px-4">
+<section class="mx-auto max-w-6xl px-3 pt-5 pb-12 sm:px-5 sm:pt-8">
   <div class="mb-4 flex flex-wrap items-center justify-between gap-3">
-    <div class="inline-flex rounded-lg border border-slate-200 bg-white p-1 dark:border-slate-800 dark:bg-slate-900">
+    <div class="seg max-w-full overflow-x-auto" role="group" aria-label="Organização do índice">
       <button
         type="button"
         onclick={() => (appState.indexTab = 'numeric')}
-        class="rounded-md px-3 py-1.5 text-sm font-medium transition {appState.indexTab === 'numeric'
-          ? 'bg-[#1e3a5f] text-white'
-          : 'text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white'}"
+        aria-pressed={appState.indexTab === 'numeric'}
+        class="seg-item"
       >
-        Numérico (1–641)
+        Numérico <span class="hidden font-mono text-[11px] text-subtle sm:inline">1–641</span>
       </button>
       <button
         type="button"
         onclick={() => (appState.indexTab = 'alpha')}
-        class="rounded-md px-3 py-1.5 text-sm font-medium transition {appState.indexTab === 'alpha'
-          ? 'bg-[#1e3a5f] text-white'
-          : 'text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white'}"
+        aria-pressed={appState.indexTab === 'alpha'}
+        class="seg-item"
       >
-        Alfabético (A–Z)
+        Alfabético <span class="hidden font-mono text-[11px] text-subtle sm:inline">A–Z</span>
       </button>
       <button
         type="button"
         onclick={() => (appState.indexTab = 'themes')}
-        class="rounded-md px-3 py-1.5 text-sm font-medium transition {appState.indexTab === 'themes'
-          ? 'bg-[#1e3a5f] text-white'
-          : 'text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white'}"
+        aria-pressed={appState.indexTab === 'themes'}
+        class="seg-item"
       >
-        Temas ({themes.length})
+        Temas <span class="font-mono text-[11px] text-subtle">{themes.length}</span>
       </button>
     </div>
 
-    <div class="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400">
-      <span>{filteredResults.length} hino{filteredResults.length === 1 ? '' : 's'}</span>
+    <div class="flex items-center gap-2 text-[12.5px] text-subtle">
+      <span>
+        <span class="font-mono font-semibold text-muted tabular-nums">{filteredResults.length}</span>
+        hino{filteredResults.length === 1 ? '' : 's'}
+      </span>
       {#if !lyricsLoaded}
-        <span>• carregando busca por letra…</span>
+        <span class="inline-flex items-center gap-1.5">
+          <span class="h-1 w-1 animate-pulse rounded-full bg-accent"></span>
+          carregando busca por letra…
+        </span>
       {/if}
     </div>
   </div>
 
   {#if appState.selectedTheme}
-    <div class="mb-4 flex items-center gap-2 rounded-lg border border-sky-200 bg-sky-50 px-3 py-2 text-sm text-sky-900 dark:border-sky-900 dark:bg-sky-950/60 dark:text-sky-200">
-      <span>Tema selecionado: <strong>{appState.selectedTheme}</strong></span>
+    <div class="notice mb-4 py-2">
+      <span class="notice-dot bg-accent"></span>
+      <span class="text-muted">
+        Tema <span class="mx-1 text-subtle">·</span>
+        <strong class="font-semibold text-fg">{appState.selectedTheme}</strong>
+      </span>
       <button
         type="button"
         onclick={() => (appState.selectedTheme = null)}
-        class="ml-auto rounded bg-sky-200/70 px-2 py-0.5 text-xs font-medium hover:bg-sky-200 dark:bg-sky-900 dark:hover:bg-sky-800"
+        class="btn btn-sm ml-auto -mr-1"
       >
-        Limpar filtro ✕
+        Limpar filtro
+        <Icon name="x" size={13} />
       </button>
     </div>
   {/if}
 
   {#if appState.indexTab === 'themes' && !appState.selectedTheme && !appState.searchQuery.trim()}
-    <div class="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-3">
+    <div class="surface grid grid-cols-1 gap-0.5 p-1.5 sm:grid-cols-2 lg:grid-cols-3">
       {#each themes as theme}
         <button
           type="button"
@@ -143,10 +152,10 @@
             appState.selectedTheme = theme;
             appState.indexTab = 'numeric';
           }}
-          class="flex items-center justify-between rounded-lg border border-slate-200 bg-white px-3.5 py-2.5 text-left text-sm hover:border-sky-400 hover:bg-sky-50/50 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-sky-600 dark:hover:bg-slate-800/80"
+          class="group flex items-center justify-between rounded-[9px] px-3 py-2.5 text-left text-[14px] transition-colors hover:bg-surface-2"
         >
-          <span class="font-medium text-slate-800 dark:text-slate-100">{theme}</span>
-          <span class="ml-2 shrink-0 rounded-full bg-slate-100 px-2 py-0.5 text-xs text-slate-600 dark:bg-slate-800 dark:text-slate-300">
+          <span class="font-medium text-fg-soft group-hover:text-fg">{theme}</span>
+          <span class="ml-2 shrink-0 font-mono text-[12px] text-subtle tabular-nums group-hover:text-gold">
             {themeCounts.get(theme) ?? 0}
           </span>
         </button>
@@ -154,12 +163,12 @@
     </div>
   {:else}
     {#if !appState.searchQuery.trim() && appState.indexTab === 'numeric'}
-      <div class="mb-3 flex flex-wrap gap-1.5">
+      <div class="mb-3 flex flex-wrap gap-1">
         {#each CENTURIES as c}
           <button
             type="button"
             onclick={() => jumpToCentury(c.start)}
-            class="rounded-md border border-slate-200 bg-white px-2.5 py-1 text-xs font-medium text-slate-700 hover:border-sky-400 hover:text-sky-700 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300 dark:hover:border-sky-500"
+            class="btn btn-sm btn-soft font-mono text-[11.5px] tabular-nums"
           >
             {c.label}
           </button>
@@ -171,7 +180,7 @@
           <button
             type="button"
             onclick={() => jumpToLetter(letter)}
-            class="h-7 w-7 rounded-md border border-slate-200 bg-white text-xs font-semibold text-slate-700 hover:border-sky-400 hover:text-sky-700 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300 dark:hover:border-sky-500"
+            class="btn btn-sm btn-soft btn-icon text-[12px] font-semibold"
           >
             {letter}
           </button>
@@ -180,62 +189,56 @@
     {/if}
 
     {#if filteredResults.length === 0}
-      <div class="rounded-xl border border-slate-200 bg-white p-8 text-center text-slate-500 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-400">
-        Nenhum hino encontrado para <strong>"{appState.searchQuery}"</strong>.
+      <div class="surface p-10 text-center text-[14px] text-muted">
+        Nenhum hino encontrado para <strong class="font-semibold text-fg">"{appState.searchQuery}"</strong>.
       </div>
     {:else}
-      <ul class="divide-y divide-slate-200 overflow-hidden rounded-xl border border-slate-200 bg-white dark:divide-slate-800 dark:border-slate-800 dark:bg-slate-900">
+      <ul class="surface divide-y divide-line overflow-hidden">
         {#each filteredResults as { hymn, matchedSnippet } (hymn.id)}
           <li
             id="hymn-row-{hymn.id}"
-            class="flex scroll-mt-16 items-center gap-2 px-3 py-2.5 hover:bg-slate-50 sm:px-4 dark:hover:bg-slate-800/60"
+            class="group flex scroll-mt-20 items-center gap-2 px-2 transition-colors hover:bg-surface-2/70 sm:px-3"
           >
             <button
               type="button"
               onclick={() => openHymn(hymn.id)}
-              class="flex min-w-0 flex-1 items-start gap-3 text-left"
+              class="flex min-w-0 flex-1 items-start gap-3 rounded-lg py-3 pl-1 text-left sm:gap-4"
             >
-              <span class="mt-0.5 inline-flex w-14 shrink-0 justify-center rounded-md bg-slate-100 px-1.5 py-0.5 font-mono text-xs font-bold text-[#1e3a5f] dark:bg-slate-800 dark:text-sky-300">
+              <span
+                class="mt-[3px] w-9 shrink-0 text-right font-mono text-[13px] font-medium text-subtle tabular-nums transition-colors group-hover:text-gold sm:w-11"
+              >
                 {hymn.lciNum}
               </span>
               <div class="min-w-0 flex-1">
-                <div class="flex flex-wrap items-center gap-1.5">
-                  <span class="font-medium text-slate-900 dark:text-slate-100">{hymn.title}</span>
+                <div class="flex flex-wrap items-center gap-x-2 gap-y-1">
+                  <span class="text-[15px] leading-snug font-medium tracking-[-0.005em] text-fg">{hymn.title}</span>
                   {#if hymn.version}
-                    <span class="rounded bg-amber-100 px-1.5 py-0.5 text-[11px] font-medium text-amber-800 dark:bg-amber-900/40 dark:text-amber-300">
-                      {hymn.version}
-                    </span>
+                    <span class="badge-version">{hymn.version}</span>
                   {/if}
                   {#if hymn.key}
-                    <span class="rounded bg-slate-100 px-1.5 py-0.5 font-mono text-[11px] text-slate-600 dark:bg-slate-800 dark:text-slate-400">
-                      {hymn.key}
-                    </span>
+                    <span class="badge-key">{hymn.key}</span>
                   {/if}
                   {#if hymn.pageCount > 1}
-                    <span class="text-[11px] text-slate-400 dark:text-slate-500">{hymn.pageCount} págs</span>
+                    <span class="text-[11px] text-subtle">{hymn.pageCount} págs</span>
                   {/if}
                 </div>
 
                 {#if formatAuthorLine(hymn)}
-                  <p class="truncate text-xs text-slate-500 dark:text-slate-400">
+                  <p class="mt-0.5 truncate text-[12.5px] text-muted">
                     {formatAuthorLine(hymn)}
                   </p>
                 {/if}
 
                 {#if matchedSnippet}
-                  <p class="mt-0.5 truncate text-xs italic text-sky-700 dark:text-sky-300">
+                  <p class="mt-1 truncate text-[12.5px] text-accent-text italic">
                     “{matchedSnippet}”
                   </p>
                 {/if}
 
                 {#if hymn.themes.length > 0}
-                  <div class="mt-1 flex flex-wrap gap-1">
-                    {#each hymn.themes.slice(0, 3) as t}
-                      <span class="rounded bg-slate-100 px-1.5 py-0.2 text-[10px] text-slate-600 dark:bg-slate-800 dark:text-slate-400">
-                        {t}
-                      </span>
-                    {/each}
-                  </div>
+                  <p class="mt-1 truncate text-[11.5px] text-subtle">
+                    {hymn.themes.slice(0, 3).join(' · ')}
+                  </p>
                 {/if}
               </div>
             </button>
@@ -245,11 +248,12 @@
               onclick={() => appState.toggleSetlist(hymn.id)}
               title={appState.isInSetlist(hymn.id) ? 'Remover do repertório' : 'Adicionar ao repertório'}
               aria-label={appState.isInSetlist(hymn.id) ? 'Remover do repertório' : 'Adicionar ao repertório'}
-              class="shrink-0 rounded-lg border px-2.5 py-1 text-xs font-semibold transition {appState.isInSetlist(hymn.id)
-                ? 'border-sky-600 bg-sky-600 text-white hover:bg-sky-700'
-                : 'border-slate-300 text-slate-600 hover:border-sky-500 hover:text-sky-600 dark:border-slate-700 dark:text-slate-300'}"
+              aria-pressed={appState.isInSetlist(hymn.id)}
+              class="btn btn-icon shrink-0 rounded-full {appState.isInSetlist(hymn.id)
+                ? ''
+                : 'text-subtle sm:opacity-60 sm:group-hover:opacity-100 sm:focus-visible:opacity-100'}"
             >
-              {appState.isInSetlist(hymn.id) ? '✓' : '+'}
+              <Icon name={appState.isInSetlist(hymn.id) ? 'check' : 'plus'} size={16} stroke={2} />
             </button>
           </li>
         {/each}

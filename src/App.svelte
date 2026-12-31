@@ -118,6 +118,10 @@
         if (appState.viewMode === 'score') appState.setScoreZoom(appState.scoreZoom - 15);
         else appState.setChordFontSize(appState.chordFontSize - 1);
       },
+      zoomReset: () => {
+        if (appState.viewMode === 'score') appState.setScoreZoom(100);
+        else appState.setChordFontSize(17);
+      },
       toggleHelp: () => (appState.shortcutsOpen = !appState.shortcutsOpen),
     });
 
@@ -152,26 +156,21 @@
   });
 </script>
 
-<div class="min-h-screen bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100">
+<div class="min-h-screen bg-bg text-fg">
   <Navbar bind:searchInput isHymnPage={route.name === 'hymn'} />
 
   {#if pendingSharedSetlist}
-    <div class="mx-auto mt-3 max-w-6xl px-3 sm:px-4">
-      <div class="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-emerald-300 bg-emerald-50 px-3 py-2 text-sm text-emerald-900 dark:border-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-200">
-        <span>Link de repertório recebido com <strong>{pendingSharedSetlist.length}</strong> hinos. Deseja carregar?</span>
-        <div class="flex gap-2">
-          <button
-            type="button"
-            onclick={acceptSharedSetlist}
-            class="rounded-md bg-emerald-600 px-3 py-1 text-xs font-semibold text-white hover:bg-emerald-700"
-          >
+    <div class="mx-auto mt-4 max-w-6xl px-3 sm:px-5">
+      <div class="notice">
+        <span class="notice-dot bg-success"></span>
+        <span class="text-muted">
+          Link de repertório recebido com <strong class="font-semibold text-fg">{pendingSharedSetlist.length}</strong> hinos. Deseja carregar?
+        </span>
+        <div class="ml-auto flex gap-1.5">
+          <button type="button" onclick={acceptSharedSetlist} class="btn btn-primary btn-sm">
             Carregar repertório
           </button>
-          <button
-            type="button"
-            onclick={() => (pendingSharedSetlist = null)}
-            class="rounded-md border border-emerald-400 px-2.5 py-1 text-xs hover:bg-emerald-100 dark:hover:bg-emerald-900"
-          >
+          <button type="button" onclick={() => (pendingSharedSetlist = null)} class="btn btn-sm">
             Ignorar
           </button>
         </div>
@@ -181,11 +180,12 @@
 
   <main>
     {#if loadError}
-      <div class="mx-auto max-w-xl p-8 text-center text-rose-600 dark:text-rose-400">
+      <div class="mx-auto max-w-xl p-10 text-center text-[14px] text-danger">
         {loadError}
       </div>
     {:else if !catalog}
-      <div class="mx-auto max-w-xl p-12 text-center text-sm text-slate-500">
+      <div class="mx-auto flex max-w-xl flex-col items-center gap-3 p-16 text-center text-[13px] text-subtle">
+        <span class="h-1.5 w-1.5 animate-pulse rounded-full bg-gold"></span>
         Carregando Livro de Canto da IECLB…
       </div>
     {:else if route.name === 'hymn' && activeHymn}
@@ -197,13 +197,9 @@
         setlistPosition={navContext.setlistPos}
       />
     {:else if route.name === 'hymn' && !activeHymn}
-      <div class="mx-auto max-w-xl p-12 text-center">
-        <p class="text-slate-600 dark:text-slate-400">Hino não encontrado.</p>
-        <button
-          type="button"
-          onclick={navigateToIndex}
-          class="mt-3 rounded-lg bg-[#1e3a5f] px-4 py-2 text-sm font-semibold text-white"
-        >
+      <div class="mx-auto max-w-xl p-16 text-center">
+        <p class="text-[14px] text-muted">Hino não encontrado.</p>
+        <button type="button" onclick={navigateToIndex} class="btn btn-primary mt-4 h-9 px-4">
           Voltar ao Índice
         </button>
       </div>

@@ -18,8 +18,8 @@ export default defineConfig({
         short_name: 'LCI',
         description: 'Partituras vetoriais, cifras e letras do Livro de Canto da IECLB',
         lang: 'pt-BR',
-        theme_color: '#1e3a5f',
-        background_color: '#f8fafc',
+        theme_color: '#0a0e16',
+        background_color: '#0a0e16',
         display: 'standalone',
         icons: [
           {

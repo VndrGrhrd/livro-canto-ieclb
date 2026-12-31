@@ -2,6 +2,7 @@
   import type { Hymn } from '../lib/types.js';
   import { formatOverlineLine, renderChordSheet, type ParsedChordSheet } from '../lib/chords.js';
   import { appState } from '../lib/stores/app.svelte.js';
+  import Icon from './Icon.svelte';
 
   interface Props {
     hymn: Hymn;
@@ -94,78 +95,88 @@
 </script>
 
 <div class="space-y-3">
-  <div class="flex flex-wrap items-center gap-2 rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs dark:border-slate-800 dark:bg-slate-900">
+  <div class="toolbar">
     <!-- Transposição -->
-    <div class="flex items-center gap-1">
-      <span class="font-medium text-slate-500 dark:text-slate-400">Tom:</span>
-      <button
-        type="button"
-        onclick={() => appState.setTranspose(hymn.id, semitones - 1)}
-        class="rounded border border-slate-300 px-2 py-1 font-bold hover:bg-slate-100 dark:border-slate-700 dark:hover:bg-slate-800"
-        title="Baixar meio tom"
-      >
-        −½
-      </button>
-      <span class="min-w-10 text-center font-mono text-sm font-bold text-amber-700 dark:text-amber-400">
-        {parsed?.displayKey ?? hymn.key ?? '—'}
-      </span>
-      <button
-        type="button"
-        onclick={() => appState.setTranspose(hymn.id, semitones + 1)}
-        class="rounded border border-slate-300 px-2 py-1 font-bold hover:bg-slate-100 dark:border-slate-700 dark:hover:bg-slate-800"
-        title="Subir meio tom"
-      >
-        +½
-      </button>
+    <div class="toolbar-group">
+      <span class="toolbar-label">Tom</span>
+      <div class="stepper">
+        <button
+          type="button"
+          onclick={() => appState.setTranspose(hymn.id, semitones - 1)}
+          class="btn font-mono text-[12px]"
+          title="Baixar meio tom"
+          aria-label="Baixar meio tom"
+        >
+          −½
+        </button>
+        <span class="stepper-value text-gold!" aria-live="polite">
+          {parsed?.displayKey ?? hymn.key ?? '—'}
+        </span>
+        <button
+          type="button"
+          onclick={() => appState.setTranspose(hymn.id, semitones + 1)}
+          class="btn font-mono text-[12px]"
+          title="Subir meio tom"
+          aria-label="Subir meio tom"
+        >
+          +½
+        </button>
+      </div>
       {#if semitones !== 0}
         <button
           type="button"
           onclick={() => appState.setTranspose(hymn.id, 0)}
-          class="rounded bg-slate-100 px-2 py-1 text-[11px] hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700"
+          class="btn btn-sm"
+          title="Voltar ao tom original"
         >
           Original
+          <span class="font-mono text-[11px] text-subtle">{semitones > 0 ? '+' : ''}{semitones}</span>
         </button>
       {/if}
     </div>
 
-    <span class="hidden h-4 w-px bg-slate-200 sm:inline dark:bg-slate-700"></span>
-
     <!-- Fonte -->
-    <div class="flex items-center gap-1">
-      <button
-        type="button"
-        onclick={() => appState.setChordFontSize(appState.chordFontSize - 1)}
-        class="rounded border border-slate-300 px-2 py-1 font-semibold hover:bg-slate-100 dark:border-slate-700 dark:hover:bg-slate-800"
-      >
-        A−
-      </button>
-      <button
-        type="button"
-        onclick={() => appState.setChordFontSize(appState.chordFontSize + 1)}
-        class="rounded border border-slate-300 px-2 py-1 font-semibold hover:bg-slate-100 dark:border-slate-700 dark:hover:bg-slate-800"
-      >
-        A+
-      </button>
+    <div class="toolbar-group">
+      <span class="toolbar-label hidden sm:inline">Fonte</span>
+      <div class="stepper">
+        <button
+          type="button"
+          onclick={() => appState.setChordFontSize(appState.chordFontSize - 1)}
+          class="btn text-[12px]"
+          title="Diminuir fonte"
+          aria-label="Diminuir fonte"
+        >
+          A−
+        </button>
+        <span class="stepper-value min-w-8! text-[12px]! text-muted!">{appState.chordFontSize}</span>
+        <button
+          type="button"
+          onclick={() => appState.setChordFontSize(appState.chordFontSize + 1)}
+          class="btn text-[14px]"
+          title="Aumentar fonte"
+          aria-label="Aumentar fonte"
+        >
+          A+
+        </button>
+      </div>
     </div>
 
-    <span class="hidden h-4 w-px bg-slate-200 sm:inline dark:bg-slate-700"></span>
-
     <!-- Auto-scroll -->
-    <div class="flex items-center gap-1">
+    <div class="toolbar-group gap-1.5">
       <button
         type="button"
         onclick={() => (autoScrolling = !autoScrolling)}
-        class="rounded px-2.5 py-1 font-medium {autoScrolling
-          ? 'bg-emerald-600 text-white'
-          : 'border border-slate-300 text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800'}"
+        aria-pressed={autoScrolling}
+        class="btn btn-soft"
       >
-        {autoScrolling ? '⏸ Pausar' : '▶ Rolar'}
+        <Icon name={autoScrolling ? 'pause' : 'play'} size={13} />
+        {autoScrolling ? 'Pausar' : 'Rolar'}
       </button>
       {#if autoScrolling}
         <select
           bind:value={scrollSpeed}
           aria-label="Velocidade de rolagem"
-          class="rounded border border-slate-300 bg-white px-1.5 py-1 dark:border-slate-700 dark:bg-slate-800"
+          class="h-8 appearance-none rounded-lg bg-surface-2 px-2.5 py-0 leading-8 font-mono text-[12px] font-semibold text-fg-soft transition-colors hover:bg-surface-3 focus:outline-none focus-visible:ring-2 focus-visible:ring-accent/50"
         >
           <option value={1}>1x</option>
           <option value={2}>2x</option>
@@ -175,78 +186,66 @@
       {/if}
     </div>
 
-    <div class="ml-auto flex items-center gap-1.5">
-      <button
-        type="button"
-        onclick={() => appState.toggleShowChords()}
-        class="rounded border border-slate-300 px-2.5 py-1 font-medium hover:bg-slate-100 dark:border-slate-700 dark:hover:bg-slate-800"
-      >
+    <div class="toolbar-group ml-auto gap-0.5">
+      <button type="button" onclick={() => appState.toggleShowChords()} class="btn">
+        <Icon name={appState.showChords ? 'eye-off' : 'eye'} size={15} />
         {appState.showChords ? 'Ocultar cifras' : 'Mostrar cifras'}
       </button>
-      <button
-        type="button"
-        onclick={copyChords}
-        class="rounded border border-slate-300 px-2.5 py-1 font-medium hover:bg-slate-100 dark:border-slate-700 dark:hover:bg-slate-800"
-      >
-        {copied ? '✓ Copiado' : 'Copiar'}
+      <button type="button" onclick={copyChords} class="btn {copied ? 'text-success!' : ''}">
+        <Icon name={copied ? 'check' : 'copy'} size={15} />
+        {copied ? 'Copiado' : 'Copiar'}
       </button>
     </div>
   </div>
 
   {#if loading}
-    <div class="rounded-xl border border-slate-200 bg-white p-8 text-center text-sm text-slate-500 dark:border-slate-800 dark:bg-slate-900">
-      Carregando cifra…
-    </div>
+    <div class="surface p-10 text-center text-[13px] text-subtle">Carregando cifra…</div>
   {:else if errorMsg}
-    <div class="rounded-xl border border-slate-200 bg-white p-8 text-center text-sm text-slate-500 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-400">
-      <p class="font-medium">{errorMsg}</p>
-      <p class="mt-1 text-xs">
-        Execute <code class="rounded bg-slate-100 px-1.5 py-0.5 dark:bg-slate-800">python3 scripts/build_dataset.py</code> para extrair todas as cifras.
+    <div class="surface p-10 text-center text-[13px] text-muted">
+      <p class="font-medium text-fg-soft">{errorMsg}</p>
+      <p class="mt-1.5 text-[12px] text-subtle">
+        Execute <code class="rounded-md bg-surface-2 px-1.5 py-0.5 font-mono text-[11.5px]">python3 scripts/build_dataset.py</code> para extrair todas as cifras.
       </p>
     </div>
   {:else if parsed}
     {#if parsed.isDraft}
-      <div class="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-xs text-amber-900 dark:border-amber-900/60 dark:bg-amber-950/40 dark:text-amber-200">
-        <span>Rascunho gerado automaticamente do PDF — pode conter pequenas imprecisões de acidentes ou repetições.</span>
+      <div class="notice py-2 text-[12.5px]">
+        <span class="notice-dot bg-gold"></span>
+        <span class="text-muted">
+          Rascunho gerado automaticamente do PDF — pode conter pequenas imprecisões de acidentes ou repetições.
+        </span>
         <a
           href={githubEditUrl}
           target="_blank"
           rel="noopener noreferrer"
-          class="font-semibold underline hover:text-amber-700 dark:hover:text-amber-100"
+          class="text-link ml-auto inline-flex items-center gap-1 text-[12.5px]"
         >
-          Revisar .cho no GitHub ↗
+          Revisar .cho no GitHub
+          <Icon name="arrow-up-right" size={13} />
         </a>
       </div>
     {/if}
 
     <article
-      class="rounded-xl border border-slate-200 bg-white p-4 shadow-sm sm:p-6 dark:border-slate-800 dark:bg-slate-900"
+      class="surface px-4 py-6 sm:px-10 sm:py-9 lg:px-12 lg:py-10"
       style="font-size: {appState.chordFontSize}px;"
     >
-      <div class="space-y-8 font-mono">
+      <div class="chord-sheet">
         {#each parsed.paragraphs as para}
-          <div
-            class="space-y-2 {para.type === 'chorus'
-              ? 'border-l-4 border-sky-500 pl-3 dark:border-sky-400'
-              : ''}"
-          >
+          <div class="chord-stanza {para.type === 'chorus' ? 'is-chorus' : ''}">
             {#each para.lines as line}
               {#if line.type === 'comment'}
-                <p class="font-sans text-sm font-semibold italic text-slate-500 dark:text-slate-400">
+                <p class="chord-comment">
                   {line.comment}
                 </p>
               {:else if line.type === 'chord-lyrics'}
                 {@const overline = line.lyricLine !== undefined ? { chordLine: line.chordLine ?? '', lyricLine: line.lyricLine } : formatOverlineLine(line.pairs)}
                 <div class="chord-line-block">
                   {#if appState.showChords && overline.chordLine}
-                    <div class="chord-symbol text-amber-700 dark:text-amber-400">
-                      {overline.chordLine}
-                    </div>
+                    <div class="chord-symbol">{overline.chordLine}</div>
                   {/if}
                   {#if overline.lyricLine}
-                    <div class="chord-lyric text-slate-900 dark:text-slate-100">
-                      {overline.lyricLine}
-                    </div>
+                    <div class="chord-lyric">{overline.lyricLine}</div>
                   {/if}
                 </div>
               {/if}
