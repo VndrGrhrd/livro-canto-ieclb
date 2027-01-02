@@ -19,6 +19,12 @@ npm run dev
 
 ## Extração de dados do PDF
 
+Os scripts de extração e projeção de cifras (`chord_extractor`, `normalize_chords.py`, `pt_syllabify.py` e validação ChordPro) são mantidos no repositório da skill [`chordpro-ocr-skill`](https://github.com/VndrGrhrd/chordpro-ocr-skill). Clone-a localmente (ignorada pelo `.gitignore`) antes de rodar os scripts Python ou testes:
+
+```bash
+git clone https://github.com/VndrGrhrd/chordpro-ocr-skill.git .agents/skills/chordpro-ocr-skill
+```
+
 ```bash
 # Piloto rápido (10 hinos + multipáginas)
 python3 scripts/build_dataset.py --sample 10
