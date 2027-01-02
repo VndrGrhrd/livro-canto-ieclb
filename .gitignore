@@ -12,3 +12,4 @@ __pycache__/
 *.pyc
 
 scripts/output_staging/
+.agents/skills/chordpro-ocr/
