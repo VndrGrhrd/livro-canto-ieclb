@@ -44,6 +44,43 @@ const HYMNS: Hymn[] = [
     chordFile: 'chords/lci-395.cho',
     chordStatus: 'draft',
   },
+  {
+    id: '29',
+    lciNum: 29,
+    version: null,
+    title: 'Senhor, tu nos chamaste',
+    authors: { lyrics: null, music: null, translation: null, arrangement: null },
+    themes: ['Chamado'],
+    sourceUrl: null,
+    key: 'Bm',
+    pageCount: 1,
+    scores: ['scores/lci-029-p1.svg'],
+    chordFile: 'chords/lci-029.cho',
+    chordStatus: 'draft',
+    hpdNums: [130],
+    cegPages: [3],
+    congrenajePages: [],
+    sources: ['lci', 'ceg', 'hpd'],
+    searchHint: 'Vem, Senhor, nos guiar | Aleluia, Senhor',
+  },
+  {
+    id: 'cong-p12',
+    lciNum: null,
+    version: null,
+    title: 'Jesus, em tua presença',
+    authors: { lyrics: null, music: null, translation: null, arrangement: null },
+    themes: [],
+    sourceUrl: null,
+    key: 'G',
+    pageCount: 2,
+    scores: ['scores/cong-p012-jesus-em-tua-presenca-p1.png'],
+    chordFile: 'chords/cong-p012-jesus-em-tua-presenca.cho',
+    chordStatus: 'draft',
+    hpdNums: [],
+    cegPages: [],
+    congrenajePages: [12],
+    sources: ['congrenaje'],
+  },
 ];
 
 const LYRICS: LyricsMap = {
@@ -62,6 +99,36 @@ describe('search', () => {
     const res = filterAndRankHymns(HYMNS, '395', null, LYRICS);
     expect(res).toHaveLength(1);
     expect(res[0].hymn.id).toBe('395');
+  });
+
+  test('matches by HPD, CEG, and CONGRENAJE indices', () => {
+    expect(filterAndRankHymns(HYMNS, 'HPD 130', null, LYRICS).map((r) => r.hymn.id)).toEqual(['29']);
+    expect(filterAndRankHymns(HYMNS, 'CEG 3', null, LYRICS).map((r) => r.hymn.id)).toEqual(['29']);
+    expect(filterAndRankHymns(HYMNS, 'CEG p.3', null, LYRICS).map((r) => r.hymn.id)).toEqual(['29']);
+    expect(filterAndRankHymns(HYMNS, 'CONGRENAJE 12', null, LYRICS).map((r) => r.hymn.id)).toEqual(['cong-p12']);
+    expect(filterAndRankHymns(HYMNS, 'CNJE 12', null, LYRICS).map((r) => r.hymn.id)).toEqual(['cong-p12']);
+  });
+
+  test('matches by source filter', () => {
+    const res = filterAndRankHymns(HYMNS, '', null, LYRICS, 'congrenaje');
+    expect(res.map((r) => r.hymn.id)).toEqual(['cong-p12']);
+  });
+
+  test('matches inside searchHint (first verse / chorus line)', () => {
+    const res = filterAndRankHymns(HYMNS, 'Aleluia, Senhor', null, LYRICS);
+    expect(res).toHaveLength(1);
+    expect(res[0].hymn.id).toBe('29');
+    expect(res[0].matchedSnippet).toBe('Aleluia, Senhor');
+  });
+
+  test('matches by phonetic similarity and small typos', () => {
+    // Phonetic variation: "bensao" -> "Bênção", "caztelo" / "castello" -> "Castelo forte"
+    expect(filterAndRankHymns(HYMNS, 'bensao', null, LYRICS).map((r) => r.hymn.id)).toContain('2');
+    expect(filterAndRankHymns(HYMNS, 'castello', null, LYRICS).map((r) => r.hymn.id)).toContain('395');
+    // Typo (1 edit): "jezus presensa" -> "Jesus, em tua presença"
+    expect(filterAndRankHymns(HYMNS, 'jezus presensa', null, LYRICS).map((r) => r.hymn.id)).toContain('cong-p12');
+    // Typo (1 edit): "senor chamast" -> "Senhor, tu nos chamaste"
+    expect(filterAndRankHymns(HYMNS, 'senor chamast', null, LYRICS).map((r) => r.hymn.id)).toContain('29');
   });
 
   test('matches title without accents', () => {

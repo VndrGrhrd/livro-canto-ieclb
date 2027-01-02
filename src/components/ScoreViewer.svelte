@@ -5,20 +5,36 @@
 
   interface Props {
     hymn: Hymn;
+    scoreFiles?: string[];
   }
 
-  let { hymn }: Props = $props();
+  let { hymn, scoreFiles }: Props = $props();
   let failedPages = $state<Record<string, boolean>>({});
 
+  const activeScores = $derived(scoreFiles && scoreFiles.length > 0 ? scoreFiles : hymn.scores);
+
   $effect(() => {
-    // Reset error state whenever hymn changes
+    // Reset error state whenever hymn or score list changes
     void hymn.id;
+    void activeScores.join('|');
     failedPages = {};
   });
 
   function markFailed(src: string) {
     failedPages = { ...failedPages, [src]: true };
   }
+
+  const labelBadge = $derived(
+    hymn.lciNum !== null
+      ? `LCI ${hymn.lciNum}`
+      : hymn.hpdNums?.length
+        ? `HPD ${hymn.hpdNums[0]}`
+        : hymn.cegPages?.length
+          ? `CEG p.${hymn.cegPages[0]}`
+          : hymn.congrenajePages?.length
+            ? `CNJE ${hymn.congrenajePages[0]}`
+            : hymn.title,
+  );
 </script>
 
 <div class="space-y-3">
@@ -55,7 +71,7 @@
       </div>
     </div>
 
-    {#if hymn.pageCount > 1}
+    {#if activeScores.length > 1}
       <div class="ml-auto hidden items-center lg:flex">
         <div class="seg" role="group" aria-label="Layout das páginas">
           <button
@@ -79,31 +95,37 @@
     {/if}
   </div>
 
-  <div
-    class="grid gap-4 {hymn.pageCount > 1 && appState.scoreLayout === 'double'
-      ? 'lg:grid-cols-2'
-      : 'grid-cols-1'}"
-  >
-    {#each hymn.scores as src, idx (src)}
-      <div class="scroll-thin overflow-x-auto rounded-[14px] bg-paper p-3 shadow-[var(--shadow-raised)] sm:p-5">
-        {#if failedPages[src]}
-          <div class="p-8 text-center text-[13px] text-slate-500">
-            <p class="font-medium text-slate-700">Partitura SVG ainda não gerada para este hino.</p>
-            <p class="mt-1.5 text-[12px]">
-              Execute <code class="rounded-md bg-slate-100 px-1.5 py-0.5 font-mono text-[11.5px]">python3 scripts/build_dataset.py</code> para gerar todos os 795 SVGs.
-            </p>
-          </div>
-        {:else}
-          <img
-            src={src}
-            alt="Partitura de LCI {hymn.lciNum} — {hymn.title} (página {idx + 1})"
-            loading={idx === 0 ? 'eager' : 'lazy'}
-            onerror={() => markFailed(src)}
-            style="width: {appState.scoreZoom}%; max-width: none;"
-            class="score-svg-img mx-auto block h-auto select-none"
-          />
-        {/if}
-      </div>
-    {/each}
-  </div>
+  {#if activeScores.length === 0}
+    <div class="surface p-10 text-center text-[13px] text-subtle">
+      Partitura não disponível para esta versão.
+    </div>
+  {:else}
+    <div
+      class="grid gap-4 {activeScores.length > 1 && appState.scoreLayout === 'double'
+        ? 'lg:grid-cols-2'
+        : 'grid-cols-1'}"
+    >
+      {#each activeScores as src, idx (src)}
+        <div class="scroll-thin overflow-x-auto rounded-[14px] bg-paper p-3 shadow-[var(--shadow-raised)] sm:p-5">
+          {#if failedPages[src]}
+            <div class="p-8 text-center text-[13px] text-slate-500">
+              <p class="font-medium text-slate-700">Partitura ainda não gerada para esta versão.</p>
+              <p class="mt-1.5 text-[12px] text-slate-400">
+                Arquivo esperado: <code class="rounded-md bg-slate-100 px-1.5 py-0.5 font-mono text-[11.5px]">{src}</code>
+              </p>
+            </div>
+          {:else}
+            <img
+              src={src}
+              alt="Partitura de {labelBadge} — {hymn.title} (página {idx + 1})"
+              loading={idx === 0 ? 'eager' : 'lazy'}
+              onerror={() => markFailed(src)}
+              style="width: {appState.scoreZoom}%; max-width: none;"
+              class="score-svg-img mx-auto block h-auto select-none"
+            />
+          {/if}
+        </div>
+      {/each}
+    </div>
+  {/if}
 </div>

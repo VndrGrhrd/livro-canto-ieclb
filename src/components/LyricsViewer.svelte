@@ -14,7 +14,13 @@
   async function copyLyrics() {
     if (!lyricsEntry?.lyrics) return;
     try {
-      await navigator.clipboard.writeText(`LCI ${hymn.lciNum} — ${hymn.title}\n\n${lyricsEntry.lyrics}`);
+      const prefix =
+        hymn.lciNum !== null
+          ? `LCI ${hymn.lciNum} — `
+          : hymn.hpdNums?.length
+            ? `HPD ${hymn.hpdNums[0]} — `
+            : '';
+      await navigator.clipboard.writeText(`${prefix}${hymn.title}\n\n${lyricsEntry.lyrics}`);
       copied = true;
       setTimeout(() => (copied = false), 1800);
     } catch {}

@@ -1,3 +1,6 @@
+export type HymnSource = 'lci' | 'hpd' | 'ceg' | 'congrenaje' | 'wc3';
+export type ChordStatus = 'approved' | 'reviewed' | 'draft' | 'missing';
+
 export interface HymnAuthors {
   lyrics: string | null;
   music: string | null;
@@ -5,9 +8,19 @@ export interface HymnAuthors {
   arrangement: string | null;
 }
 
+export interface ChordVersion {
+  id: string;
+  label: string;
+  source: HymnSource;
+  file: string;
+  key: string | null;
+  status: ChordStatus;
+  scoreFiles: string[];
+}
+
 export interface Hymn {
   id: string;
-  lciNum: number;
+  lciNum: number | null;
   version: string | null;
   title: string;
   authors: HymnAuthors;
@@ -17,13 +30,21 @@ export interface Hymn {
   pageCount: number;
   scores: string[];
   chordFile: string;
-  chordStatus: 'draft' | 'reviewed' | 'missing';
+  chordStatus: ChordStatus;
+  hpdNums?: number[];
+  cegPages?: number[];
+  congrenajePages?: number[];
+  sources?: HymnSource[];
+  chordVersions?: ChordVersion[];
+  searchHint?: string;
 }
 
 export interface CatalogData {
   version: number;
   generatedAt: string;
   totalHymns: number;
+  totalLci?: number;
+  totalNew?: number;
   themes: string[];
   hymns: Hymn[];
 }

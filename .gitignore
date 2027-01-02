@@ -10,3 +10,5 @@ coverage/
 .env.*
 __pycache__/
 *.pyc
+
+scripts/output_staging/

@@ -3,6 +3,7 @@
   import { appState } from '../lib/stores/app.svelte.js';
   import Icon from './Icon.svelte';
   import { buildSetlistShareUrl } from '../lib/setlist.js';
+  import { cacheSetlistOffline, checkSetlistOffline, type OfflineCacheResult } from '../lib/offline.js';
   import { navigateToHymn } from '../lib/router.svelte.js';
 
   interface Props {
@@ -11,12 +12,47 @@
 
   let { hymnMap }: Props = $props();
   let copiedLink = $state(false);
+  let offlineSaving = $state(false);
+  let offlineProgress = $state<{ done: number; total: number } | null>(null);
+  let offlineStatus = $state<OfflineCacheResult | null>(null);
 
   const items = $derived(
     appState.setlist
       .map((id) => hymnMap.get(id))
       .filter((h): h is Hymn => Boolean(h)),
   );
+
+  const allOffline = $derived(
+    offlineStatus !== null && offlineStatus.total > 0 && offlineStatus.cached >= offlineStatus.total,
+  );
+
+  $effect(() => {
+    if (!appState.setlistOpen || items.length === 0) return;
+    let cancelled = false;
+    checkSetlistOffline(items)
+      .then((res) => {
+        if (!cancelled) offlineStatus = res;
+      })
+      .catch(() => {});
+    return () => {
+      cancelled = true;
+    };
+  });
+
+  async function saveOffline() {
+    if (items.length === 0 || offlineSaving) return;
+    offlineSaving = true;
+    offlineProgress = { done: 0, total: 0 };
+    try {
+      const res = await cacheSetlistOffline(items, (done, total) => {
+        offlineProgress = { done, total };
+      });
+      offlineStatus = res;
+    } finally {
+      offlineSaving = false;
+      offlineProgress = null;
+    }
+  }
 
   function startSetlist() {
     if (items.length === 0) return;
@@ -93,7 +129,17 @@
                   onclick={() => openItem(hymn.id)}
                   class="flex min-w-0 flex-1 items-baseline gap-2.5 rounded-md py-1.5 pl-2 text-left"
                 >
-                  <span class="shrink-0 font-mono text-[12px] font-semibold text-gold tabular-nums">{hymn.lciNum}</span>
+                  <span class="shrink-0 font-mono text-[12px] font-semibold text-gold tabular-nums">
+                    {hymn.lciNum !== null
+                      ? hymn.lciNum
+                      : hymn.hpdNums?.length
+                        ? `HPD ${hymn.hpdNums[0]}`
+                        : hymn.cegPages?.length
+                          ? `CEG ${hymn.cegPages[0]}`
+                          : hymn.congrenajePages?.length
+                            ? `CNJE ${hymn.congrenajePages[0]}`
+                            : '•'}
+                  </span>
                   <span class="truncate text-[13.5px] font-medium text-fg-soft group-hover:text-fg">
                     {hymn.title}
                   </span>
@@ -140,6 +186,24 @@
           <button type="button" onclick={startSetlist} class="btn btn-primary h-10 w-full text-[13.5px]">
             <Icon name="play" size={13} />
             Iniciar culto (1º hino)
+          </button>
+          <button
+            type="button"
+            onclick={saveOffline}
+            disabled={offlineSaving}
+            class="btn btn-soft h-9 w-full {allOffline ? 'text-success!' : ''}"
+            title="Baixar cifras e partituras de todos os hinos do repertório para uso sem internet"
+          >
+            <Icon name={allOffline ? 'check' : 'download'} size={14} />
+            {#if offlineSaving && offlineProgress}
+              Salvando offline… ({offlineProgress.done}/{offlineProgress.total || '…'})
+            {:else if allOffline}
+              Disponível offline ({offlineStatus?.total} arquivos)
+            {:else if offlineStatus && offlineStatus.failed > 0}
+              Tentar novamente ({offlineStatus.cached}/{offlineStatus.total} salvos)
+            {:else}
+              Salvar repertório offline
+            {/if}
           </button>
           <div class="flex gap-1.5">
             <button

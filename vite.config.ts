@@ -36,12 +36,12 @@ export default defineConfig({
         maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
         runtimeCaching: [
           {
-            urlPattern: /\/scores\/.*\.svg$/i,
+            urlPattern: /\/scores\/.*\.(svg|png)$/i,
             handler: 'CacheFirst',
             options: {
-              cacheName: 'lci-scores-svg',
+              cacheName: 'lci-scores-assets',
               expiration: {
-                maxEntries: 820,
+                maxEntries: 1500,
                 maxAgeSeconds: 60 * 60 * 24 * 30,
               },
             },

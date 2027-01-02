@@ -54,7 +54,7 @@
         type="search"
         value={appState.searchQuery}
         oninput={handleSearchInput}
-        placeholder="Buscar número, título, tema, autor ou letra…"
+        placeholder="Buscar LCI, HPD, CEG, título, autor ou letra…"
         aria-label="Buscar hinos"
         class="h-9 w-full text-ellipsis rounded-[10px] bg-surface-2 pr-10 pl-9 text-[14px] text-fg shadow-[inset_0_0_0_1px_var(--c-line)] transition-[background-color,box-shadow] placeholder:text-subtle hover:bg-surface-3/70 focus:bg-surface focus:shadow-[inset_0_0_0_1px_color-mix(in_srgb,var(--c-accent)_55%,transparent),0_0_0_3px_color-mix(in_srgb,var(--c-accent)_16%,transparent)] focus:outline-none"
       />

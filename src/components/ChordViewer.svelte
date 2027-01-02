@@ -1,14 +1,18 @@
 <script lang="ts">
-  import type { Hymn } from '../lib/types.js';
+  import type { ChordStatus, Hymn } from '../lib/types.js';
   import { formatOverlineLine, renderChordSheet, type ParsedChordSheet } from '../lib/chords.js';
   import { appState } from '../lib/stores/app.svelte.js';
   import Icon from './Icon.svelte';
 
   interface Props {
     hymn: Hymn;
+    chordFile?: string;
+    chordKey?: string | null;
+    versionStatus?: ChordStatus;
+    transposeKey?: string;
   }
 
-  let { hymn }: Props = $props();
+  let { hymn, chordFile, chordKey, versionStatus, transposeKey }: Props = $props();
 
   let rawCho = $state<string | null>(null);
   let loading = $state(false);
@@ -19,7 +23,10 @@
   let autoScrolling = $state(false);
   let scrollSpeed = $state(1);
 
-  const semitones = $derived(appState.getTranspose(hymn.id));
+  const activeChordFile = $derived(chordFile ?? hymn.chordFile);
+  const activeKey = $derived(chordKey !== undefined ? chordKey : hymn.key);
+  const activeTransposeKey = $derived(transposeKey ?? hymn.id);
+  const semitones = $derived(appState.getTranspose(activeTransposeKey));
 
   const parsed = $derived.by<ParsedChordSheet | null>(() => {
     if (!rawCho) return null;
@@ -30,8 +37,12 @@
     }
   });
 
+  const isDraft = $derived(
+    versionStatus ? versionStatus === 'draft' : Boolean(parsed?.isDraft),
+  );
+
   $effect(() => {
-    const file = hymn.chordFile;
+    const file = activeChordFile;
     let cancelled = false;
     loading = true;
     errorMsg = null;
@@ -90,7 +101,7 @@
   }
 
   const githubEditUrl = $derived(
-    `https://github.com/VndrGrhrd/livro-canto-ieclb/edit/main/public/${hymn.chordFile}`,
+    `https://github.com/VndrGrhrd/livro-canto-ieclb/edit/main/public/${activeChordFile}`,
   );
 </script>
 
@@ -102,7 +113,7 @@
       <div class="stepper">
         <button
           type="button"
-          onclick={() => appState.setTranspose(hymn.id, semitones - 1)}
+          onclick={() => appState.setTranspose(activeTransposeKey, semitones - 1)}
           class="btn font-mono text-[12px]"
           title="Baixar meio tom"
           aria-label="Baixar meio tom"
@@ -110,11 +121,11 @@
           −½
         </button>
         <span class="stepper-value text-gold!" aria-live="polite">
-          {parsed?.displayKey ?? hymn.key ?? '—'}
+          {parsed?.displayKey ?? activeKey ?? '—'}
         </span>
         <button
           type="button"
-          onclick={() => appState.setTranspose(hymn.id, semitones + 1)}
+          onclick={() => appState.setTranspose(activeTransposeKey, semitones + 1)}
           class="btn font-mono text-[12px]"
           title="Subir meio tom"
           aria-label="Subir meio tom"
@@ -125,7 +136,7 @@
       {#if semitones !== 0}
         <button
           type="button"
-          onclick={() => appState.setTranspose(hymn.id, 0)}
+          onclick={() => appState.setTranspose(activeTransposeKey, 0)}
           class="btn btn-sm"
           title="Voltar ao tom original"
         >
@@ -208,11 +219,13 @@
       </p>
     </div>
   {:else if parsed}
-    {#if parsed.isDraft}
+    {#if isDraft}
       <div class="notice py-2 text-[12.5px]">
         <span class="notice-dot bg-gold"></span>
         <span class="text-muted">
-          Rascunho gerado automaticamente do PDF — pode conter pequenas imprecisões de acidentes ou repetições.
+          <strong class="font-semibold text-fg">Rascunho — em revisão</strong>
+          <span class="mx-1.5 text-subtle">·</span>
+          gerado automaticamente e pode conter pequenas imprecisões.
         </span>
         <a
           href={githubEditUrl}

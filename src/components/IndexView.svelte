@@ -1,5 +1,5 @@
 <script lang="ts">
-  import type { Hymn, LyricsMap } from '../lib/types.js';
+  import type { Hymn, HymnSource, LyricsMap } from '../lib/types.js';
   import { filterAndRankHymns, normalizeText } from '../lib/search.js';
   import { appState } from '../lib/stores/app.svelte.js';
   import Icon from './Icon.svelte';
@@ -14,14 +14,15 @@
 
   let { hymns, themes, lyricsMap, lyricsLoaded }: Props = $props();
 
-  const CENTURIES = [
-    { label: '1–100', start: 1 },
-    { label: '101–200', start: 101 },
-    { label: '201–300', start: 201 },
-    { label: '301–400', start: 301 },
-    { label: '401–500', start: 401 },
-    { label: '501–600', start: 501 },
-    { label: '601–641', start: 601 },
+  const PAGE_SIZE = 20;
+  let visibleCount = $state(PAGE_SIZE);
+
+  const SOURCE_FILTERS: { id: HymnSource | null; label: string }[] = [
+    { id: null, label: 'Todos' },
+    { id: 'lci', label: 'LCI' },
+    { id: 'hpd', label: 'HPD' },
+    { id: 'ceg', label: 'CEG' },
+    { id: 'congrenaje', label: 'CNJE' },
   ];
 
   const themeCounts = $derived.by(() => {
@@ -35,13 +36,30 @@
   });
 
   const filteredResults = $derived.by(() => {
-    const base = filterAndRankHymns(hymns, appState.searchQuery, appState.selectedTheme, lyricsMap);
+    const base = filterAndRankHymns(
+      hymns,
+      appState.searchQuery,
+      appState.selectedTheme,
+      lyricsMap,
+      appState.selectedSource,
+    );
     if (!appState.searchQuery.trim() && appState.indexTab === 'alpha') {
       return [...base].sort((a, b) =>
         a.hymn.title.localeCompare(b.hymn.title, 'pt-BR', { sensitivity: 'base' }),
       );
     }
     return base;
+  });
+
+  const visibleResults = $derived(filteredResults.slice(0, visibleCount));
+  const remainingCount = $derived(Math.max(0, filteredResults.length - visibleResults.length));
+
+  $effect(() => {
+    void appState.searchQuery;
+    void appState.selectedTheme;
+    void appState.selectedSource;
+    void appState.indexTab;
+    visibleCount = PAGE_SIZE;
   });
 
   const alphaLetters = $derived.by(() => {
@@ -53,19 +71,19 @@
     return Array.from(set).sort();
   });
 
-  function jumpToCentury(startNum: number) {
-    const target = filteredResults.find((r) => r.hymn.lciNum >= startNum);
-    if (!target) return;
-    document.getElementById(`hymn-row-${target.hymn.id}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-  }
-
   function jumpToLetter(letter: string) {
-    const target = filteredResults.find((r) => {
+    const idx = filteredResults.findIndex((r) => {
       const ch = normalizeText(r.hymn.title).charAt(0).toUpperCase();
       return (/[A-Z]/.test(ch) ? ch : '#') === letter;
     });
-    if (!target) return;
-    document.getElementById(`hymn-row-${target.hymn.id}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    if (idx === -1) return;
+    const target = filteredResults[idx];
+    if (idx >= visibleCount) {
+      visibleCount = idx + PAGE_SIZE;
+    }
+    setTimeout(() => {
+      document.getElementById(`hymn-row-${target.hymn.id}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }, 0);
   }
 
   function openHymn(id: string) {
@@ -80,10 +98,38 @@
     if (h.authors.arrangement) parts.push(`Arr: ${h.authors.arrangement}`);
     return parts.join(' • ');
   }
+
+  function primaryNumberLabel(h: Hymn): string {
+    if (h.lciNum !== null) return String(h.lciNum);
+    if (h.hpdNums?.length) return `H${h.hpdNums[0]}`;
+    if (h.cegPages?.length) return `C${h.cegPages[0]}`;
+    if (h.congrenajePages?.length) return `CNJE`;
+    return '•';
+  }
+
+  function rowCrossRefs(h: Hymn): string[] {
+    const out: string[] = [];
+    if (h.lciNum !== null) {
+      if (h.hpdNums?.length) out.push(`HPD ${h.hpdNums[0]}`);
+      if (h.cegPages?.length) out.push(`CEG p.${h.cegPages[0]}`);
+      if (h.congrenajePages?.length) out.push(`CNJE ${h.congrenajePages[0]}`);
+    } else if (h.hpdNums?.length) {
+      out.push(`HPD ${h.hpdNums[0]}`);
+      if (h.cegPages?.length) out.push(`CEG p.${h.cegPages[0]}`);
+      if (h.congrenajePages?.length) out.push(`CNJE ${h.congrenajePages[0]}`);
+    } else if (h.cegPages?.length) {
+      out.push(`CEG p.${h.cegPages[0]}`);
+    } else if (h.congrenajePages?.length) {
+      out.push(`CNJE ${h.congrenajePages[0]}`);
+    } else if (h.sources?.includes('wc3')) {
+      out.push('CEG');
+    }
+    return out;
+  }
 </script>
 
 <section class="mx-auto max-w-6xl px-3 pt-5 pb-12 sm:px-5 sm:pt-8">
-  <div class="mb-4 flex flex-wrap items-center justify-between gap-3">
+  <div class="mb-3 flex flex-wrap items-center justify-between gap-3">
     <div class="seg max-w-full overflow-x-auto" role="group" aria-label="Organização do índice">
       <button
         type="button"
@@ -91,7 +137,7 @@
         aria-pressed={appState.indexTab === 'numeric'}
         class="seg-item"
       >
-        Numérico <span class="hidden font-mono text-[11px] text-subtle sm:inline">1–641</span>
+        Numérico <span class="hidden font-mono text-[11px] text-subtle sm:inline">1–641+</span>
       </button>
       <button
         type="button"
@@ -123,6 +169,20 @@
         </span>
       {/if}
     </div>
+  </div>
+
+  <!-- Source filter bar -->
+  <div class="mb-4 flex flex-wrap items-center gap-1" role="group" aria-label="Filtrar por hinário ou origem">
+    {#each SOURCE_FILTERS as sf (sf.label)}
+      <button
+        type="button"
+        onclick={() => (appState.selectedSource = sf.id)}
+        aria-pressed={appState.selectedSource === sf.id}
+        class="btn btn-sm {appState.selectedSource === sf.id ? '' : 'btn-soft'}"
+      >
+        {sf.label}
+      </button>
+    {/each}
   </div>
 
   {#if appState.selectedTheme}
@@ -162,19 +222,7 @@
       {/each}
     </div>
   {:else}
-    {#if !appState.searchQuery.trim() && appState.indexTab === 'numeric'}
-      <div class="mb-3 flex flex-wrap gap-1">
-        {#each CENTURIES as c}
-          <button
-            type="button"
-            onclick={() => jumpToCentury(c.start)}
-            class="btn btn-sm btn-soft font-mono text-[11.5px] tabular-nums"
-          >
-            {c.label}
-          </button>
-        {/each}
-      </div>
-    {:else if !appState.searchQuery.trim() && appState.indexTab === 'alpha'}
+    {#if !appState.searchQuery.trim() && appState.indexTab === 'alpha'}
       <div class="mb-3 flex flex-wrap gap-1">
         {#each alphaLetters as letter}
           <button
@@ -194,7 +242,9 @@
       </div>
     {:else}
       <ul class="surface divide-y divide-line overflow-hidden">
-        {#each filteredResults as { hymn, matchedSnippet } (hymn.id)}
+        {#each visibleResults as { hymn, matchedSnippet } (hymn.id)}
+          {@const refs = rowCrossRefs(hymn)}
+          {@const vCount = hymn.chordVersions?.length ?? 1}
           <li
             id="hymn-row-{hymn.id}"
             class="group flex scroll-mt-20 items-center gap-2 px-2 transition-colors hover:bg-surface-2/70 sm:px-3"
@@ -205,9 +255,9 @@
               class="flex min-w-0 flex-1 items-start gap-3 rounded-lg py-3 pl-1 text-left sm:gap-4"
             >
               <span
-                class="mt-[3px] w-9 shrink-0 text-right font-mono text-[13px] font-medium text-subtle tabular-nums transition-colors group-hover:text-gold sm:w-11"
+                class="mt-[3px] w-11 shrink-0 text-right font-mono text-[12.5px] font-medium text-subtle tabular-nums transition-colors group-hover:text-gold sm:w-12"
               >
-                {hymn.lciNum}
+                {primaryNumberLabel(hymn)}
               </span>
               <div class="min-w-0 flex-1">
                 <div class="flex flex-wrap items-center gap-x-2 gap-y-1">
@@ -218,6 +268,16 @@
                   {#if hymn.key}
                     <span class="badge-key">{hymn.key}</span>
                   {/if}
+                  {#if vCount > 1}
+                    <span class="rounded-md bg-accent/12 px-1.5 py-0.5 text-[10.5px] font-semibold text-accent-text">
+                      {vCount} versões
+                    </span>
+                  {/if}
+                  {#each refs as ref}
+                    <span class="rounded bg-surface-2 px-1.5 py-0.5 font-mono text-[10.5px] text-subtle">
+                      {ref}
+                    </span>
+                  {/each}
                   {#if hymn.pageCount > 1}
                     <span class="text-[11px] text-subtle">{hymn.pageCount} págs</span>
                   {/if}
@@ -258,6 +318,28 @@
           </li>
         {/each}
       </ul>
+
+      {#if remainingCount > 0}
+        <div class="mt-4 flex flex-wrap items-center justify-center gap-2 text-[12.5px]">
+          <button
+            type="button"
+            onclick={() => (visibleCount += PAGE_SIZE)}
+            class="btn btn-soft h-9 px-4"
+          >
+            Mostrar mais {Math.min(PAGE_SIZE, remainingCount)}
+          </button>
+          <button
+            type="button"
+            onclick={() => (visibleCount = filteredResults.length)}
+            class="btn h-9 text-subtle"
+          >
+            Mostrar todos ({filteredResults.length})
+          </button>
+          <span class="ml-1 font-mono text-[11.5px] text-subtle tabular-nums">
+            {visibleResults.length} / {filteredResults.length}
+          </span>
+        </div>
+      {/if}
     {/if}
   {/if}
 </section>

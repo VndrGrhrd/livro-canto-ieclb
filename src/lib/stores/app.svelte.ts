@@ -1,4 +1,4 @@
-import type { IndexTab, ScoreLayout, ViewMode } from '../types.js';
+import type { HymnSource, IndexTab, ScoreLayout, ViewMode } from '../types.js';
 import { moveSetlistItem } from '../setlist.js';
 
 function readLS<T>(key: string, fallback: T): T {
@@ -40,6 +40,7 @@ class AppState {
   indexTab = $state<IndexTab>('numeric');
   searchQuery = $state('');
   selectedTheme = $state<string | null>(null);
+  selectedSource = $state<HymnSource | null>(null);
   setlist = $state<string[]>(readLS<string[]>('lci:setlist', []));
   setlistNavActive = $state<boolean>(false);
   transposeMap = $state<Record<string, number>>(readLS<Record<string, number>>('lci:transpose', {}));

@@ -10,6 +10,7 @@
   import HymnView from './components/HymnView.svelte';
   import SetlistDrawer from './components/SetlistDrawer.svelte';
   import ShortcutsModal from './components/ShortcutsModal.svelte';
+  import Footer from './components/Footer.svelte';
 
   let catalog = $state<CatalogData | null>(null);
   let lyricsMap = $state<LyricsMap>({});
@@ -156,7 +157,7 @@
   });
 </script>
 
-<div class="min-h-screen bg-bg text-fg">
+<div class="flex min-h-screen flex-col bg-bg text-fg">
   <Navbar bind:searchInput isHymnPage={route.name === 'hymn'} />
 
   {#if pendingSharedSetlist}
@@ -178,7 +179,7 @@
     </div>
   {/if}
 
-  <main>
+  <main class="flex-1">
     {#if loadError}
       <div class="mx-auto max-w-xl p-10 text-center text-[14px] text-danger">
         {loadError}
@@ -191,7 +192,9 @@
     {:else if route.name === 'hymn' && activeHymn}
       <HymnView
         hymn={activeHymn}
-        lyricsEntry={lyricsMap[String(activeHymn.lciNum)]}
+        lyricsEntry={activeHymn.lciNum !== null
+          ? lyricsMap[String(activeHymn.lciNum)] ?? lyricsMap[activeHymn.id]
+          : lyricsMap[activeHymn.id]}
         prevId={navContext.prevId}
         nextId={navContext.nextId}
         setlistPosition={navContext.setlistPos}
@@ -213,6 +216,7 @@
     {/if}
   </main>
 
+  <Footer {catalog} />
   <SetlistDrawer {hymnMap} />
   <ShortcutsModal />
 </div>
