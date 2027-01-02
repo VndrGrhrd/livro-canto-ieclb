@@ -148,6 +148,7 @@ export function filterAndRankHymns(
   const idxQuery = q ? parseIndexQuery(q) : null;
   const isPureDigits = /^\d+$/.test(q);
   const digitNum = isPureDigits ? Number(q) : null;
+  const qDigits = digitNum !== null ? String(digitNum) : '';
 
   const matchesFilters = (hymn: Hymn): boolean => {
     if (selectedSource && !hymnHasSource(hymn, selectedSource)) return false;
@@ -198,7 +199,7 @@ export function filterAndRankHymns(
 
     // Pure numeric search: match LCI exact, then HPD/CEG/CNJE exact, then LCI prefix
     if (digitNum !== null) {
-      if (numStr === q) {
+      if (numStr === qDigits) {
         results.push({ hymn, score: 100 });
         seen.add(hymn.id);
         continue;
@@ -213,7 +214,7 @@ export function filterAndRankHymns(
         seen.add(hymn.id);
         continue;
       }
-      if (numStr && numStr.startsWith(q)) {
+      if (numStr && numStr.startsWith(qDigits)) {
         results.push({ hymn, score: 90 });
         seen.add(hymn.id);
         continue;

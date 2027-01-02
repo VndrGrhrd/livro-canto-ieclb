@@ -20,7 +20,9 @@ from pathlib import Path
 
 ROOT = Path("/var/home/vando/Downloads/Livro de Canto da IECLB")
 SCRIPTS_DIR = ROOT / "livro-canto-ieclb/scripts"
+SKILL_SCRIPTS = ROOT / "livro-canto-ieclb/.agents/skills/chordpro-ocr-skill/scripts"
 sys.path.insert(0, str(SCRIPTS_DIR))
+sys.path.insert(0, str(SKILL_SCRIPTS))
 
 import extract_staging_digital as esd  # type: ignore
 from chord_extractor.lyrics_reconciler import CanonicalSection, insert_chords_into_line  # type: ignore

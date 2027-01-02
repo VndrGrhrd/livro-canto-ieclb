@@ -101,6 +101,13 @@ describe('search', () => {
     expect(res[0].hymn.id).toBe('395');
   });
 
+  test('ignores leading zeros in numeric search', () => {
+    expect(filterAndRankHymns(HYMNS, '02', null, LYRICS).map((r) => r.hymn.id)).toContain('2');
+    expect(filterAndRankHymns(HYMNS, '002', null, LYRICS)[0].hymn.id).toBe('2');
+    expect(filterAndRankHymns(HYMNS, '009', null, LYRICS)[0].hymn.id).toBe('9');
+    expect(filterAndRankHymns(HYMNS, 'LCI 029', null, LYRICS).map((r) => r.hymn.id)).toEqual(['29']);
+  });
+
   test('matches by HPD, CEG, and CONGRENAJE indices', () => {
     expect(filterAndRankHymns(HYMNS, 'HPD 130', null, LYRICS).map((r) => r.hymn.id)).toEqual(['29']);
     expect(filterAndRankHymns(HYMNS, 'CEG 3', null, LYRICS).map((r) => r.hymn.id)).toEqual(['29']);

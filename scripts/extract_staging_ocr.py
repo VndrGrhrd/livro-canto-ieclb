@@ -24,7 +24,7 @@ import numpy as np
 import pytesseract
 
 ROOT = Path("/var/home/vando/Downloads/Livro de Canto da IECLB")
-SKILL_SCRIPTS = ROOT / "livro-canto-ieclb/.agents/skills/chordpro-ocr/scripts"
+SKILL_SCRIPTS = ROOT / "livro-canto-ieclb/.agents/skills/chordpro-ocr-skill/scripts"
 sys.path.insert(0, str(SKILL_SCRIPTS))
 
 from normalize_chords import is_chord_token, sanitize_chord_for_chordpro  # type: ignore

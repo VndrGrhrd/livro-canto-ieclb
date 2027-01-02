@@ -24,7 +24,7 @@ import pytesseract
 
 ROOT = Path("/var/home/vando/Downloads/Livro de Canto da IECLB")
 SCRIPTS_DIR = ROOT / "livro-canto-ieclb/scripts"
-SKILL_SCRIPTS = ROOT / "livro-canto-ieclb/.agents/skills/chordpro-ocr/scripts"
+SKILL_SCRIPTS = ROOT / "livro-canto-ieclb/.agents/skills/chordpro-ocr-skill/scripts"
 sys.path.insert(0, str(SCRIPTS_DIR))
 sys.path.insert(0, str(SKILL_SCRIPTS))
 

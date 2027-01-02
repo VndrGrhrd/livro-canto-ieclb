@@ -14,8 +14,9 @@ from typing import Any
 
 # Ensure scripts/ is importable whether run as `python3 scripts/build_dataset.py` or module
 SCRIPTS_DIR = Path(__file__).resolve().parent
-if str(SCRIPTS_DIR) not in sys.path:
-    sys.path.insert(0, str(SCRIPTS_DIR))
+SKILL_SCRIPTS = SCRIPTS_DIR.parent / ".agents" / "skills" / "chordpro-ocr-skill" / "scripts"
+if str(SKILL_SCRIPTS) not in sys.path:
+    sys.path.insert(0, str(SKILL_SCRIPTS))
 
 from chord_extractor import extract_hymn_from_xml_pages, load_pdf_xml_cache
 from chord_extractor.confidence_report import HymnConfidence, write_confidence_reports

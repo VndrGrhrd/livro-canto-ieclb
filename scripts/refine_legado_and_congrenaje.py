@@ -16,7 +16,8 @@ from pathlib import Path
 
 ROOT = Path("/var/home/vando/Downloads/Livro de Canto da IECLB")
 SCRIPTS_DIR = ROOT / "livro-canto-ieclb/scripts"
-sys.path.insert(0, str(SCRIPTS_DIR))
+SKILL_SCRIPTS = ROOT / "livro-canto-ieclb/.agents/skills/chordpro-ocr-skill/scripts"
+sys.path.insert(0, str(SKILL_SCRIPTS))
 
 from chord_extractor.lyrics_reconciler import CanonicalSection, insert_chords_into_line  # type: ignore
 from chord_extractor.stanza_projector import _syllabify_clean_mapped, project_missing_stanzas  # type: ignore
